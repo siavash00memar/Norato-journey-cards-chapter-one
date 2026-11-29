@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-03",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 3,
+    "label": "قدم ۳"
+  },
+  "title": "شناخت علایق شغلی با آزمون هالند",
+  "intro": "علایق شغلی‌ات را بهتر بشناس؛ نتیجهٔ آزمون، ابزاری برای شناخت بیشتر است، نه پیش‌بینی قطعی آینده.",
+  "activities": [
+    {
+      "id": "key-lock",
+      "title": "هر کلیدی هر قفلی را باز نمی‌کند",
+      "body": "دانش‌آموز ابتدا ویدیوی «هر کلیدی هر قفلی را باز نمی‌کند» را مشاهده می‌کند. این ویدیو با استفاده از استعاره کلید و قفل، مفهوم تناسب ویژگی‌ها و علایق فردی با مشاغل مختلف را توضیح می‌دهد.",
+      "takeaway": "تناسب ویژگی‌ها و علایق فردی با مشاغل مختلف اهمیت دارد.",
+      "screenshot_id": "key-lock"
+    },
+    {
+      "id": "holland",
+      "title": "شرکت در آزمون علاقه‌سنجی هالند",
+      "body": "سپس دانش‌آموز در آزمون علاقه‌سنجی هالند شرکت می‌کند و نتایج خود را در شش زمینه علاقه شغلی مشاهده می‌کند.",
+      "takeaway": "شش زمینهٔ علاقهٔ شغلی خود را بشناس.",
+      "screenshot_id": "holland-chart"
+    },
+    {
+      "id": "test-limits",
+      "title": "تماشای ویدیوی «طالع‌بینی علمی»",
+      "body": "در ادامه، ویدیوی «طالع‌بینی علمی» نمایش داده می‌شود. این ویدیو تأکید می‌کند که آزمون‌های روان‌شناختی، با وجود پشتوانه علمی، ممکن است خطا داشته باشند و نتایج آن‌ها نباید به‌عنوان پیش‌بینی قطعی آینده یا تعیین‌کننده نهایی انتخاب‌های فرد در نظر گرفته شوند.",
+      "takeaway": "آزمون‌ها ابزار شناخت‌اند؛ نتیجهٔ آن‌ها پیش‌بینی قطعی آینده نیست.",
+      "screenshot_id": "scientific-fortune"
+    }
+  ],
+  "purpose": "هدف، کمک به دانش‌آموز برای شناخت بهتر علایق شغلی و آشنایی با مفهوم تناسب فرد و شغل است. درعین‌حال، دانش‌آموز می‌آموزد که نتایج آزمون‌ها ابزارهایی برای شناخت بیشتر هستند، نه پاسخ‌های قطعی درباره آینده.",
+  "output": "نتایج آزمون هالند و مشخص‌شدن زمینه‌های علاقه شغلی دانش‌آموز.",
+  "achievement": "شناخت بهتر علایق شغلی و شکل‌گیری نگاهی واقع‌بینانه و غیرقطعی به نتایج آزمون‌های روان‌شناختی.",
+  "counselor_use": "نتایج هالند به مشاور کمک می‌کند درباره علایق شغلی دانش‌آموز گفت‌وگو کند و در کنار سایر اطلاعات و تجربه‌های او، زمینه‌های علاقه را بهتر بشناسد.",
+  "figma_sources": [
+    {
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4007:9792",
+      "role": "matched_by_content_in_previous_file",
+      "figma_section_label": "Step 4 - Redesigned",
+      "display_step_number": 3
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "key-lock",
+      "role": "key-lock",
+      "local_path": "site/assets/journey/chapter-01-step-03/key-lock.png",
+      "alt": "نمای ویدیوی کدام قفل، کدام کلید در طرح اپ نوراتو",
+      "caption": "نمای ویدیوی کلید و قفل",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-11193",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4007:11193",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "holland-chart",
+      "role": "holland-chart",
+      "local_path": "site/assets/journey/chapter-01-step-03/holland-chart.png",
+      "alt": "نمودار شش زمینهٔ علاقهٔ هالند در طرح اپ؛ بدون نتیجهٔ شخصی",
+      "caption": "نمای شش زمینهٔ هالند در طرح اپ",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4012-14851",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4012:14851",
+      "width": 272,
+      "height": 221,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "scientific-fortune",
+      "role": "scientific-fortune",
+      "local_path": "site/assets/journey/chapter-01-step-03/scientific-fortune.png",
+      "alt": "نمای ویدیوی طالع‌بینی علمی در طرح اپ نوراتو",
+      "caption": "نمای ویدیوی طالع‌بینی علمی",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4131-761",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4131:761",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    }
+  ],
+  "hero_screenshot_id": "key-lock",
+  "paths": {
+    "web": "site/chapter-01-step-03.html",
+    "print_source": "site/print/chapter-01-step-03.html",
+    "pdf": "output/pdf/chapter-01-step-03.pdf",
+    "pdf_preview": "output/pdf/chapter-01-step-03-preview.png"
+  },
+  "publication": {
+    "public_base_url": null,
+    "public_url": null,
+    "status": "local_only"
+  },
+  "qr": {
+    "status": "pending_public_url",
+    "encoded_url": null,
+    "svg": null,
+    "png": null,
+    "decode_test": "not_run",
+    "print_scan_test": "not_run"
+  },
+  "template_version": "1.0",
+  "content_status": "ready",
+  "pdf_revision": 2,
+  "notes": [
+    "No new Figma URL was supplied. Matching key-lock, Holland and scientific-fortune screens were located in the same file used for previous steps. Figma section is named Step 4; user-supplied step number 3 takes precedence.",
+    "The Holland introduction contains placeholder text and full results contain Lorem Ipsum. Only the actual six-category chart group is used, explicitly as a design diagram without personal results.",
+    "Intro, activity headings and takeaways are presentation summaries. All seven supplied educational paragraphs are preserved verbatim."
+  ],
+  "print_stylesheet": "journey-card-compact.css",
+  "title_emphasis": "آزمون هالند",
+  "confirmed_figma_source": {
+    "step": 3,
+    "node_id": "4007:9792",
+    "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+    "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
+    "status": "user_corrected_source_pending_visual_verification"
+  },
+  "image_mode": "placeholder"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-09",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 9,
+    "label": "قدم ۹"
+  },
+  "title": "بررسی عملکرد تحصیلی؛ نمرات من چه می‌گویند؟",
+  "intro": "نمره‌هایت را کنار علایق و هدف‌هایت ببین؛ ثبت دقیق آن‌ها به شناخت مسیر مناسب‌تر کمک می‌کند.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "ثبت نمرات به تفکیک نوع آزمون",
+      "body": "دانش‌آموز در این قدم، نمرات تحصیلی خود را ثبت می‌کند. او ابتدا نوع آزمون را از میان آزمون‌های کلاسی، میان‌ترم، پایان‌ترم یا گزینه‌دو مشخص کرده و سپس نمرات مربوط به آن را وارد می‌کند.",
+      "screenshot_id": "screen-1"
+    },
+    {
+      "id": "activity-2",
+      "title": "نقش نمرات در پیشنهاد مسیر",
+      "body": "این نمرات در کنار سایر اطلاعات به‌دست‌آمده از ماجراجویی، در پیشنهاد نهایی رشته‌ها و شاخه‌های تحصیلی تأثیر دارند. بنابراین ثبت کامل و دقیق نمرات به ارائه پیشنهادهای متناسب‌تر با شرایط دانش‌آموز کمک می‌کند.",
+      "screenshot_id": "screen-2"
+    }
+  ],
+  "purpose": "هدف این است که دانش‌آموز علاوه بر شناخت علایق، ارزش‌ها و اهداف خود، به عملکرد تحصیلی‌اش نیز توجه کند. انتخاب آگاهانه مسیر تحصیلی نیازمند بررسی علاقه و توانمندی در کنار یکدیگر است.",
+  "output": "ثبت نمرات تحصیلی دانش‌آموز به تفکیک نوع آزمون، برای استفاده در فرایند پیشنهاد رشته و شاخه تحصیلی.",
+  "achievement": "توجه بیشتر دانش‌آموز به وضعیت تحصیلی خود و درک اهمیت عملکرد درسی در کنار علایق و اهداف فردی برای انتخاب مسیر آینده.",
+  "counselor_use": "بررسی نمرات ثبت‌شده در کنار رغبت‌های شغلی و انتخاب‌های دانش‌آموز، به مشاور کمک می‌کند شناخت جامع‌تری از شرایط او به دست آورد و درباره تناسب علاقه و عملکرد تحصیلی با مسیرهای موردنظر گفت‌وگو کند.",
+  "counselor_placeholder": null,
+  "confirmed_figma_source": {
+    "step": 9,
+    "node_id": "5018:1699",
+    "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+    "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
+    "status": "user_corrected_source_pending_visual_verification"
+  },
+  "figma_sources": [
+    {
+      "step": 9,
+      "node_id": "5018:1699",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
+      "status": "user_corrected_source_pending_visual_verification"
+    }
+  ],
+  "image_mode": "placeholder",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1"
+    },
+    {
+      "id": "screen-2"
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-compact.css",
+  "paths": {
+    "web": "site/chapter-01-step-09.html",
+    "print_source": "site/print/chapter-01-step-09.html",
+    "pdf": "output/pdf/chapter-01-step-09.pdf"
+  },
+  "content_status": "ready_with_requested_image_placeholders"
+}

@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-11-29",
+  "authority": "User corrected mapping; supersedes earlier supplied step links. Existing screenshot provenance retained until visual re-verification.",
+  "steps": [
+    {
+      "step": 3,
+      "node_id": "4007:9792",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 4,
+      "node_id": "4195:3627",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 5,
+      "node_id": "7339:20342",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=7339-20342",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 6,
+      "node_id": "4270:2003",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-2003",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 7,
+      "node_id": "4270:17893",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-17893",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 8,
+      "node_id": "5013:2675",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5013-2675",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 9,
+      "node_id": "5018:1699",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 10,
+      "node_id": "5109:390",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5109-390",
+      "status": "user_corrected_source_pending_visual_verification"
+    },
+    {
+      "step": 11,
+      "node_id": "5187:18965",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5187-18965",
+      "status": "user_corrected_source_pending_visual_verification"
+    }
+  ]
+}

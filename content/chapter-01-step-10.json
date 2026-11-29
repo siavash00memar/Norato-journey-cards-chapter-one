@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-10",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 10,
+    "label": "قدم ۱۰"
+  },
+  "title": "یک روز در محیط کار؛ از تصور تا تجربه واقعی",
+  "intro": "شغل دلخواهت را از نزدیک بشناس؛ برای بازدید برنامه بریز و تجربه و برداشت‌هایت را ثبت کن.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "خانه یا هتل؟ مسئولیت مسیر من",
+      "body": "دانش‌آموز ابتدا ویدیویی با استعاره «خانه یا هتل؟» مشاهده می‌کند. این ویدیو با مقایسه زندگی در خانه و اقامت در هتل، بر مسئولیت فرد در ساختن و پیش‌بردن مسیر تحصیلی و شغلی خود تأکید می‌کند.",
+      "screenshot_id": "screen-1"
+    },
+    {
+      "id": "activity-2",
+      "title": "انتخاب شغل و زمان بازدید",
+      "body": "سپس دانش‌آموز یکی از شغل‌های موردعلاقه خود را برای بازدید از محیط کار انتخاب می‌کند و بازه زمانی انجام آن را مشخص می‌سازد.",
+      "screenshot_id": "screen-2"
+    },
+    {
+      "id": "activity-3",
+      "title": "آشنایی نزدیک با محیط کار",
+      "body": "با استفاده از کتابچه راهنمای «یک روز در محل کار»، دانش‌آموز برای آشنایی با واقعیت‌های شغل موردنظر آماده می‌شود. او با بازدید از محیط کار یا گفت‌وگو با فردی شاغل در آن حرفه، فرصت پیدا می‌کند شرایط کاری، فعالیت‌ها و مسئولیت‌های آن شغل را از نزدیک بشناسد.",
+      "screenshot_id": "screen-3"
+    },
+    {
+      "id": "activity-4",
+      "title": "ثبت گزارش بازدید",
+      "body": "در پایان، دانش‌آموز فرم گزارش بازدید را تکمیل می‌کند و تجربه‌ها و برداشت‌های خود را ثبت می‌کند.",
+      "screenshot_id": "screen-4"
+    }
+  ],
+  "purpose": "هدف این است که دانش‌آموز شناخت خود از مشاغل را از تصورات ذهنی و اطلاعات غیرمستقیم فراتر ببرد و با واقعیت‌های یک شغل مواجه شود. همچنین درک کند که شناخت و ساختن مسیر آینده، نیازمند اقدام عملی و پذیرش مسئولیت فردی است.",
+  "output": "انتخاب شغل و زمان بازدید، انجام تجربه عملی یا گفت‌وگو با فرد شاغل و ثبت گزارش بازدید از محیط کار.",
+  "achievement": "شناخت واقع‌بینانه‌تر از شغل موردعلاقه، درک شرایط و مسئولیت‌های آن و بررسی میزان همخوانی واقعیت شغل با انتظارات و تصورات اولیه دانش‌آموز.",
+  "counselor_use": [
+    "گزارش بازدید فرصتی فراهم می‌کند تا مشاور درباره تجربه واقعی دانش‌آموز، تفاوت انتظارات اولیه با مشاهدات او و تأثیر این تجربه بر علاقه و انتخاب شغلی‌اش گفت‌وگو کند.",
+    "همچنین مشاور می‌تواند دانش‌آموزانی را که برای هماهنگی بازدید یا یافتن فردی برای مصاحبه با مشکل مواجه شده‌اند، در انجام این فعالیت همراهی کند."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": {
+    "step": 10,
+    "node_id": "5109:390",
+    "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+    "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5109-390",
+    "status": "user_corrected_source_pending_visual_verification"
+  },
+  "figma_sources": [
+    {
+      "step": 10,
+      "node_id": "5109:390",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5109-390",
+      "status": "user_corrected_source_pending_visual_verification"
+    }
+  ],
+  "image_mode": "placeholder",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1"
+    },
+    {
+      "id": "screen-2"
+    },
+    {
+      "id": "screen-3"
+    },
+    {
+      "id": "screen-4"
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-dense.css",
+  "paths": {
+    "web": "site/chapter-01-step-10.html",
+    "print_source": "site/print/chapter-01-step-10.html",
+    "pdf": "output/pdf/chapter-01-step-10.pdf"
+  },
+  "content_status": "ready_with_requested_image_placeholders"
+}

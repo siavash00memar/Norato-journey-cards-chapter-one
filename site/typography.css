@@ -1,0 +1,66 @@
+/* Shared Persian type scale. Product mockups keep their compact interface type. */
+:root{
+  --font-ui:"Vazirmatn",Tahoma,Arial,sans-serif;
+  --font-display:"Lalezar","Vazirmatn",Tahoma,sans-serif;
+  --type-body:16px;
+  --type-support:15px;
+  --type-action:15px;
+  --type-label:13px;
+  --type-h1:clamp(37px,4.2vw,56px);
+  --type-h2:clamp(28px,3vw,37px);
+  --type-h3:clamp(21px,2vw,24px);
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--font-ui);font-size:var(--type-body);line-height:1.8}
+button,input,select,textarea{font-family:var(--font-ui)}
+main h1,main h2,main h3,main h4{font-family:var(--font-display);font-weight:400!important;font-synthesis:none;letter-spacing:0;text-wrap:balance}
+main h1{line-height:1.27}
+main h2{line-height:1.34}
+main h3,main h4{line-height:1.4}
+.hero h1,.about-hero h1,.intro h1{font-size:var(--type-h1);line-height:1.27;letter-spacing:0}
+.section-heading h2,.section-title{font-size:var(--type-h2);line-height:1.34;letter-spacing:0}
+.section-heading p{font-size:var(--type-body);line-height:1.9}
+.hero-copy>p,.hero>p,.intro-copy>p{font-size:var(--type-body);line-height:1.95}
+.eyebrow,.advisor-label,.motion-kicker{font-size:var(--type-label)}
+.links{font-size:14px}.links a{line-height:1.5}
+.nav-cta,.button,.btn,.submit,.norato-cta-button,.advisor-link,.access-action{font-size:var(--type-action);line-height:1.55}
+.footer,.footer-links{font-size:14px}
+
+/* Home page: keep short labels compact, make explanatory copy readable. */
+.path-card h3,.grade-card h3,.audience-card h3{font-size:var(--type-h3)}
+.path-card p,.grade-card p,.tool-step p,.advisor-copy p,.norato-cta-copy p,.info-panel p{font-size:var(--type-support);line-height:1.85}
+.tool-step h3,.text-link,.tool-link,.advisor-benefits li{font-size:14px}
+.grade-note,.hero-mini{font-size:13px}
+
+/* About and contact: the same reading scale across editorial and form copy. */
+.step p,.audience-card p,.mission-copy p,.about-cta p,.form-panel>p,.details-panel>p{font-size:var(--type-support);line-height:1.9}
+.contact-item address{font-size:var(--type-support)}
+.field label,.contact-item strong{font-size:14px}
+.field input,.field select,.service-trigger,.service-option{font-size:16px}
+
+/* Selection page: separate explanatory text from deliberately small demo UI. */
+.backing p,.main-tool p,.side-tool p,.journey-step p,.support-card p,.library-item p,.why-card p,.access-intro,.access-features,.access-comparison p,.faq-list details p{font-size:var(--type-support);line-height:1.85}
+.access-intro{font-size:var(--type-support)!important}
+.access-features{font-size:14px!important}
+.access-comparison p{font-size:14px}
+.faq-list summary{font-size:16px;line-height:1.7}
+.quest-copy p,.library-disclaimer,.access-note{font-size:13px}
+
+@media(max-width:760px){
+  :root{--type-h1:clamp(35px,8vw,43px);--type-h2:clamp(27px,6vw,33px);--type-h3:22px}
+  .hero h1,.about-hero h1,.intro h1{font-size:var(--type-h1)}
+  .section-heading h2,.section-title{font-size:var(--type-h2)}
+  .hero-copy>p,.hero>p,.intro-copy>p,.section-heading p{font-size:16px}
+  .links.open,.links{font-size:15px}
+  .nav-cta{font-size:13px}
+  .path-card p{font-size:14px}
+  .grade-card p,.tool-step p,.side-tool p,.support-card p,.library-item p,.why-card p{font-size:14px}
+  .intro-art{margin-top:28px}
+  .intro-art:before{width:55%;left:22%;bottom:4%}
+}
+@media(max-width:420px){
+  :root{--type-h1:35px;--type-h2:28px}
+  .hero h1,.about-hero h1,.intro h1{font-size:var(--type-h1)}
+  .section-heading h2,.section-title{font-size:var(--type-h2)}
+  .nav-cta{font-size:12px}
+}

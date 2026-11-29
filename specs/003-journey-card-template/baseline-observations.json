@@ -1,0 +1,72 @@
+{
+  "recorded_at": "2026-11-25",
+  "scope": "template baseline only; not future pages",
+  "method": "headless Edge via CDP; rendered images inspected during design work",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "navBottom": 568,
+      "heroHeight": 436.125,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "navBottom": 640,
+      "heroHeight": 518.609375,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "navBottom": 667,
+      "heroHeight": 545.609375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "navBottom": 844,
+      "heroHeight": 714.609375,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "navBottom": 932,
+      "heroHeight": 802.609375,
+      "overflow": false
+    },
+    {
+      "width": 600,
+      "height": 1000,
+      "navBottom": 1000,
+      "heroHeight": 870.609375,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "navBottom": 885.15625,
+      "heroHeight": 717.765625,
+      "overflow": false
+    }
+  ],
+  "mobile_bottom_alignment_pass": true,
+  "horizontal_overflow_pass": true,
+  "pdf": {
+    "pages": 1,
+    "size_mm": [
+      148,
+      210
+    ],
+    "complete_paragraphs": 6,
+    "render_inspected": true
+  },
+  "physical_print": "not_run",
+  "physical_mobile_test": "not_run",
+  "public_url_test": "not_run",
+  "qr_decode_test": "not_run",
+  "qr_print_scan_test": "not_run"
+}

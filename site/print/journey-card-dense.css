@@ -1,0 +1,19 @@
+/* Long supplied copy: same A5 composition, no omitted paragraphs, 9pt minimum. */
+body{font-size:9pt;line-height:1.5}
+p,.outcomes p{font-size:9pt;line-height:1.5}
+.hero{padding-block:1.5mm}
+.hero:before{height:.7mm;margin-bottom:1.2mm}
+h1{font-size:16pt;line-height:1.5}
+h2{font-size:10pt;line-height:1.4;min-height:5mm}
+h3{font-size:9.2pt;line-height:1.4}
+.section-icon{width:5mm;height:5mm}
+.activities{padding-top:1.5mm}
+ol{margin-top:1.5mm;gap:1.5mm}
+li{grid-template-columns:5mm minmax(0,1fr);gap:2mm}
+.number{width:5mm;height:5mm;font-size:9pt}
+li p{margin-top:.7mm}
+.purpose,.outcomes,.counselor{margin-top:1.8mm;padding-top:1.8mm}
+.purpose p,.outcomes p,.counselor p{margin-top:1mm}
+.outcomes{gap:3mm}
+.achievement{padding-right:3mm}
+footer{padding-top:1.5mm}

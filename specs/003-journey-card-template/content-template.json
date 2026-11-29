@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "id": null,
+  "chapter": {
+    "number": null,
+    "label": null
+  },
+  "step": {
+    "number": null,
+    "label": null
+  },
+  "title": null,
+  "intro": null,
+  "activities": [
+    {
+      "id": null,
+      "title": null,
+      "body": null,
+      "takeaway": null,
+      "screenshot_id": null
+    }
+  ],
+  "purpose": null,
+  "output": null,
+  "achievement": null,
+  "counselor_use": null,
+  "figma_sources": [
+    {
+      "url": null,
+      "file_key": null,
+      "node_id": null,
+      "role": null
+    }
+  ],
+  "screenshots": [
+    {
+      "id": null,
+      "role": null,
+      "local_path": null,
+      "alt": null,
+      "caption": null,
+      "source_url": null,
+      "file_key": null,
+      "node_id": null,
+      "width": null,
+      "height": null,
+      "exported_at": null,
+      "review_status": "pending"
+    }
+  ],
+  "hero_screenshot_id": null,
+  "paths": {
+    "web": null,
+    "print_source": null,
+    "pdf": null,
+    "pdf_preview": null
+  },
+  "publication": {
+    "public_base_url": null,
+    "public_url": null,
+    "status": "local_only"
+  },
+  "qr": {
+    "status": "pending_public_url",
+    "encoded_url": null,
+    "svg": null,
+    "png": null,
+    "decode_test": "not_run",
+    "print_scan_test": "not_run"
+  },
+  "template_version": "1.0",
+  "content_status": "draft",
+  "pdf_revision": null,
+  "notes": []
+}

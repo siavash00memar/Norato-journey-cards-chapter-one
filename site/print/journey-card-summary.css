@@ -1,0 +1,3 @@
+@import url("journey-card-dense.css");
+/* Summary step: preserve all text and 9pt minimum, tighten section rhythm only. */
+.hero{padding-block:1mm}ol{gap:1mm;margin-top:1mm}.purpose,.outcomes,.counselor{margin-top:1.2mm;padding-top:1.2mm}.purpose p,.outcomes p,.counselor p{margin-top:.6mm}footer{padding-top:1mm}

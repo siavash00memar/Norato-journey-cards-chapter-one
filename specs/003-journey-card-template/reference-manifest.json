@@ -1,0 +1,114 @@
+{
+  "template_version": "1.0",
+  "captured_at": "2026-11-25",
+  "files": [
+    {
+      "source": "site/chapter-01-step-01.html",
+      "snapshot": "reference/site/chapter-01-step-01.html",
+      "sha256": "737bf5c2a425c77b9a3819f4987b3e446b6b2399ebffd95eea812bb6baa575e5",
+      "bytes": 9572
+    },
+    {
+      "source": "site/journey-guide.css",
+      "snapshot": "reference/site/journey-guide.css",
+      "sha256": "9563ea8723c1feb33f52623cf2081356cb3bc56eff3d0bbf0bb274f105ed3c50",
+      "bytes": 7108
+    },
+    {
+      "source": "site/journey-web.css",
+      "snapshot": "reference/site/journey-web.css",
+      "sha256": "ef68ba05488af40e5643f4a5057dd144ba904a21821469403ee57ddb77b9ff78",
+      "bytes": 17345
+    },
+    {
+      "source": "site/journey-web.js",
+      "snapshot": "reference/site/journey-web.js",
+      "sha256": "9e52357bcbd24376e5b135af64afedcac1d0a9e077e880bea4f5a747ad0eb80a",
+      "bytes": 3871
+    },
+    {
+      "source": "site/print/chapter-01-step-01.html",
+      "snapshot": "reference/site/print/chapter-01-step-01.html",
+      "sha256": "f5e143626c65df2cc58b946977cac68a9e6c9cc8c0e7e73258be239036505512",
+      "bytes": 4131
+    },
+    {
+      "source": "site/print/journey-card.css",
+      "snapshot": "reference/site/print/journey-card.css",
+      "sha256": "a086b181d9c7576b13f82697772b44e2c739577aa79b1ca5244c85730fab968a",
+      "bytes": 3125
+    },
+    {
+      "source": "output/pdf/chapter-01-step-01.pdf",
+      "snapshot": "reference/output/pdf/chapter-01-step-01.pdf",
+      "sha256": "2b1fa6853e8a4c16dd9b61ecf2f315d68d06834307d1053cf01d9365f0fb2ba7",
+      "bytes": 338949
+    },
+    {
+      "source": "output/pdf/chapter-01-step-01-preview.png",
+      "snapshot": "reference/output/pdf/chapter-01-step-01-preview.png",
+      "sha256": "67e8d25ae3ab927f927b834b264f6a27744fa26a41b8d1356ce0cb1566fb33ae",
+      "bytes": 123085
+    },
+    {
+      "source": "scripts/export-journey-card.cjs",
+      "snapshot": "reference/scripts/export-journey-card.cjs",
+      "sha256": "67eef071f0177dfaae8d8b6d2cf0e201310c3d6db2aaf734c54f18f59bc82e3c",
+      "bytes": 2841
+    },
+    {
+      "source": "scripts/verify-journey-card.py",
+      "snapshot": "reference/scripts/verify-journey-card.py",
+      "sha256": "3b6ea883f427bf42a4b04d0aae4f8da72c6ffde48769b19f9f00cdc0da595a59",
+      "bytes": 2384
+    },
+    {
+      "source": "site/assets/journey/quiz.png",
+      "snapshot": "reference/site/assets/journey/quiz.png",
+      "sha256": "dbf819993011d0b77160c00fddcceb83ab355517b2c98926126aaf29f0cb65cf",
+      "bytes": 397567
+    },
+    {
+      "source": "site/assets/journey/start.png",
+      "snapshot": "reference/site/assets/journey/start.png",
+      "sha256": "2ca100ca0a17892f99faa51fb13fbc5232782ca2cfb301670e2db725b9b7ce4d",
+      "bytes": 151601
+    },
+    {
+      "source": "site/assets/journey/video.png",
+      "snapshot": "reference/site/assets/journey/video.png",
+      "sha256": "510f4d4e90649e4d6c7d1e03a67645301356ee166920e3c0f4b5629e9ba58e97",
+      "bytes": 459386
+    },
+    {
+      "source": "site/assets/journey/icons/counselor.png",
+      "snapshot": "reference/site/assets/journey/icons/counselor.png",
+      "sha256": "2c03d5ca84c4f373cea411c187d07f58d9409835284d0ecadb9b6208a9f5b6dd",
+      "bytes": 26636
+    },
+    {
+      "source": "site/assets/journey/icons/output.png",
+      "snapshot": "reference/site/assets/journey/icons/output.png",
+      "sha256": "7655cd951448e700ee0b0ce84a653a288b616e4a213eec1a25f81dcf4e958f26",
+      "bytes": 29069
+    },
+    {
+      "source": "site/assets/journey/icons/result.png",
+      "snapshot": "reference/site/assets/journey/icons/result.png",
+      "sha256": "83390f61e8bdab2785ffc97855eb8e34fd7d89896c7045136811daa8d6a026ec",
+      "bytes": 24701
+    },
+    {
+      "source": "site/assets/journey/icons/route.png",
+      "snapshot": "reference/site/assets/journey/icons/route.png",
+      "sha256": "9eaf01fa365736a9054384d21c08933743fdbc196d77f7326e35dbd140639a81",
+      "bytes": 15981
+    },
+    {
+      "source": "site/assets/journey/icons/target.png",
+      "snapshot": "reference/site/assets/journey/icons/target.png",
+      "sha256": "c283d1d5dbfa5d2cf6f72586b62f1bb1c6fa0345c187e471fe4bbf5a6b088620",
+      "bytes": 34474
+    }
+  ]
+}

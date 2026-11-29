@@ -1,0 +1,9 @@
+/* Extra activity: recover space through rhythm, retaining the body type size. */
+body,p{line-height:1.7}
+.hero{padding-block:2.5mm}
+.hero:before{margin-bottom:2mm}
+.activities{padding-top:2.5mm}
+ol{margin-top:2.5mm;gap:2.5mm}
+.purpose,.outcomes,.counselor{margin-top:2.5mm;padding-top:2.5mm}
+.outcomes p{line-height:1.7}
+footer{padding-top:2mm}

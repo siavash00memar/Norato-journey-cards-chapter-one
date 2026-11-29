@@ -1,0 +1,749 @@
+{
+  "schema_version": "1.0",
+  "template_version": "1.0",
+  "public_base_url": null,
+  "public_base_url_status": "user_will_provide_later",
+  "updated_at": "2026-11-29",
+  "qr_sheet": {
+    "status": "pending_public_url",
+    "paper": "A4 portrait",
+    "path": null
+  },
+  "pages": [
+    {
+      "id": "chapter-01-step-01",
+      "chapter": 1,
+      "step": 1,
+      "title": "آغاز ماجراجویی؛ شناخت نقطه شروع",
+      "web_path": "/site/chapter-01-step-01.html",
+      "pdf_path": "/output/pdf/chapter-01-step-01.pdf",
+      "print_source_path": "/site/print/chapter-01-step-01.html",
+      "preview_path": "/output/pdf/chapter-01-step-01-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 5,
+      "publication_status": "local_only",
+      "figma_sources": [
+        {
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "section_node_id": "4218:983",
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4218-983"
+        }
+      ],
+      "screenshots": [
+        {
+          "role": "hero",
+          "node_id": "4218:1656",
+          "path": "site/assets/journey/video.png"
+        },
+        {
+          "role": "video_introduction",
+          "node_id": "4218:984",
+          "path": "site/assets/journey/start.png"
+        },
+        {
+          "role": "identity_test_introduction",
+          "node_id": "4218:7101",
+          "path": "site/assets/journey/quiz.png"
+        }
+      ],
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "digitally_checked",
+        "image_viewer": "digitally_checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_paragraphs": "complete",
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      }
+    },
+    {
+      "id": "chapter-01-step-02",
+      "chapter": 1,
+      "step": 2,
+      "title": "انتخاب‌کردن یا ساختن؟",
+      "web_path": "/site/chapter-01-step-02.html",
+      "pdf_path": "/output/pdf/chapter-01-step-02.pdf",
+      "print_source_path": "/site/print/chapter-01-step-02.html",
+      "preview_path": "/output/pdf/chapter-01-step-02-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "counselor_content_pending",
+      "counselor_content": "user_requested_placeholder_pending_text",
+      "figma_sources": [
+        {
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-1351",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4007:1351",
+          "role": "step_section"
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "choice-building",
+          "role": "hero",
+          "local_path": "site/assets/journey/chapter-01-step-02/choice-building.png",
+          "alt": "نمای طرح اپ نوراتو با عنوان انتخاب در برابر ساختن",
+          "caption": "نمای معرفی انتخاب و ساختن",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4874-2272",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4874:2272",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "pencil-video",
+          "role": "pencil-video",
+          "local_path": "site/assets/journey/chapter-01-step-02/pencil-video.png",
+          "alt": "نمای ویدیوی مداد و پاک‌کن در طرح اپ نوراتو",
+          "caption": "نمای ویدیوی مداد و پاک‌کن",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=3486-1028",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "3486:1028",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "artwork-choice",
+          "role": "artwork-choice",
+          "local_path": "site/assets/journey/chapter-01-step-02/artwork-choice.png",
+          "alt": "صفحهٔ انتخاب میان نقاشی شب پرستاره و تالار آینه در طرح اپ نوراتو",
+          "caption": "نمای انتخاب نقاشی موردعلاقه",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-7777",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4007:7777",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "career-question",
+          "role": "career-question",
+          "local_path": "site/assets/journey/chapter-01-step-02/career-question.png",
+          "alt": "صفحهٔ پرسش درباره نیازمندی‌های رسیدن به آیندهٔ شغلی در طرح اپ نوراتو",
+          "caption": "نمای پرسش پایانی این قدم",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4879-9050",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4879:9050",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        }
+      ],
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "all four touch-tested in emulation",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_paragraphs": "six supplied paragraphs plus one authorized placeholder complete",
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      }
+    },
+    {
+      "id": "chapter-01-step-03",
+      "chapter": 1,
+      "step": 3,
+      "title": "شناخت علایق شغلی با آزمون هالند",
+      "web_path": "/site/chapter-01-step-03.html",
+      "pdf_path": "/output/pdf/chapter-01-step-03.pdf",
+      "print_source_path": "/site/print/chapter-01-step-03.html",
+      "preview_path": "/output/pdf/chapter-01-step-03-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 2,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "figma_sources": [
+        {
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4007:9792",
+          "role": "matched_by_content_in_previous_file",
+          "figma_section_label": "Step 4 - Redesigned",
+          "display_step_number": 3
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "key-lock",
+          "role": "key-lock",
+          "local_path": "site/assets/journey/chapter-01-step-03/key-lock.png",
+          "alt": "نمای ویدیوی کدام قفل، کدام کلید در طرح اپ نوراتو",
+          "caption": "نمای ویدیوی کلید و قفل",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-11193",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4007:11193",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "holland-chart",
+          "role": "holland-chart",
+          "local_path": "site/assets/journey/chapter-01-step-03/holland-chart.png",
+          "alt": "نمودار شش زمینهٔ علاقهٔ هالند در طرح اپ؛ بدون نتیجهٔ شخصی",
+          "caption": "نمای شش زمینهٔ هالند در طرح اپ",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4012-14851",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4012:14851",
+          "width": 272,
+          "height": 221,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "scientific-fortune",
+          "role": "scientific-fortune",
+          "local_path": "site/assets/journey/chapter-01-step-03/scientific-fortune.png",
+          "alt": "نمای ویدیوی طالع‌بینی علمی در طرح اپ نوراتو",
+          "caption": "نمای ویدیوی طالع‌بینی علمی",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4131-761",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4131:761",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-25",
+          "review_status": "visually_reviewed"
+        }
+      ],
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "confirmed_figma_source": {
+        "step": 3,
+        "node_id": "4007:9792",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ]
+    },
+    {
+      "id": "chapter-01-step-04",
+      "chapter": 1,
+      "step": 4,
+      "title": "کوله‌پشتی من برای رسیدن به شغل دلخواه",
+      "web_path": "/site/chapter-01-step-04.html",
+      "pdf_path": "/output/pdf/chapter-01-step-04.pdf",
+      "print_source_path": "/site/print/chapter-01-step-04.html",
+      "preview_path": "/output/pdf/chapter-01-step-04-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 2,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "figma_sources": [
+        {
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4195:3627",
+          "role": "matched_by_screen_content",
+          "figma_section_label": "Step 5 - Redesigned",
+          "display_step_number": 4
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "priorities",
+          "role": "priorities",
+          "local_path": "site/assets/journey/chapter-01-step-04/priorities.png",
+          "alt": "صفحهٔ نمونهٔ اولویت‌بندی شغل‌ها در طرح اپ نوراتو",
+          "caption": "نمای اولویت‌بندی در طرح اپ",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-3715",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4214:3715",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-29",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "backpack-video",
+          "role": "backpack-video",
+          "local_path": "site/assets/journey/chapter-01-step-04/backpack-video.png",
+          "alt": "صفحهٔ کوله‌پشتی در طرح اپ نوراتو",
+          "caption": "نمای کوله‌پشتی در طرح اپ",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-4921",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4214:4921",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-29",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "skills",
+          "role": "skills",
+          "local_path": "site/assets/journey/chapter-01-step-04/skills.png",
+          "alt": "صفحهٔ ارزیابی داشته‌ها و مهارت‌ها در طرح اپ نوراتو",
+          "caption": "نمای ارزیابی داشته‌های کوله‌پشتی",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-9546",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4214:9546",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-29",
+          "review_status": "visually_reviewed"
+        }
+      ],
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ],
+      "confirmed_figma_source": {
+        "step": 4,
+        "node_id": "4195:3627",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder"
+    },
+    {
+      "id": "chapter-01-step-05",
+      "chapter": 1,
+      "step": 5,
+      "title": "همراهی خانواده؛ از بولینگ تا پینگ‌پنگ",
+      "web_path": "/site/chapter-01-step-05.html",
+      "pdf_path": "/output/pdf/chapter-01-step-05.pdf",
+      "print_source_path": "/site/print/chapter-01-step-05.html",
+      "preview_path": "/output/pdf/chapter-01-step-05-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 2,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "figma_sources": [
+        {
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4219-14986",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4219:14986",
+          "role": "matched_by_screen_content",
+          "figma_section_label": "Step 6 - Redesigned",
+          "display_step_number": 5
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "family",
+          "role": "family",
+          "local_path": "site/assets/journey/chapter-01-step-05/family.png",
+          "alt": "نمای تصویرسازی یک خانواده در طرح اپ نوراتو، نه عکس یک خانوادهٔ واقعی",
+          "caption": "نمای خانواده در طرح اپ",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-24284",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4256:24284",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-29",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "family-rating",
+          "role": "family-rating",
+          "local_path": "site/assets/journey/chapter-01-step-05/family-rating.png",
+          "alt": "بخش پرسش و امتیازدهی دربارهٔ همراهی والدین در طرح اپ نوراتو",
+          "caption": "نمای پرسش همراهی خانواده در طرح اپ",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5415-1699",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "5415:1699",
+          "width": 360,
+          "height": 166,
+          "exported_at": "2026-11-29",
+          "review_status": "visually_reviewed"
+        },
+        {
+          "id": "bowling-pingpong",
+          "role": "bowling-pingpong",
+          "local_path": "site/assets/journey/chapter-01-step-05/bowling-pingpong.png",
+          "alt": "صفحهٔ ویدیوی پینگ‌پنگ یا بولینگ در طرح اپ نوراتو",
+          "caption": "نمای ویدیوی بولینگ و پینگ‌پنگ",
+          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-31061",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "node_id": "4256:31061",
+          "width": 360,
+          "height": 650,
+          "exported_at": "2026-11-29",
+          "review_status": "visually_reviewed"
+        }
+      ],
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ],
+      "confirmed_figma_source": {
+        "step": 5,
+        "node_id": "7339:20342",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=7339-20342",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder"
+    },
+    {
+      "id": "chapter-01-step-06",
+      "chapter": 1,
+      "step": 6,
+      "title": "تجربه‌های مهم زندگی؛ قصه‌ای از من",
+      "web_path": "/site/chapter-01-step-06.html",
+      "pdf_path": "/output/pdf/chapter-01-step-06.pdf",
+      "print_source_path": "/site/print/chapter-01-step-06.html",
+      "preview_path": "/output/pdf/chapter-01-step-06-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "confirmed_figma_source": {
+        "step": 6,
+        "node_id": "4270:2003",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-2003",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ]
+    },
+    {
+      "id": "chapter-01-step-07",
+      "chapter": 1,
+      "step": 7,
+      "title": "از معنای زندگی تا ترسیم مسیر آینده",
+      "web_path": "/site/chapter-01-step-07.html",
+      "pdf_path": "/output/pdf/chapter-01-step-07.pdf",
+      "print_source_path": "/site/print/chapter-01-step-07.html",
+      "preview_path": "/output/pdf/chapter-01-step-07-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "confirmed_figma_source": {
+        "step": 7,
+        "node_id": "4270:17893",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-17893",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ]
+    },
+    {
+      "id": "chapter-01-step-08",
+      "chapter": 1,
+      "step": 8,
+      "title": "شناخت رشته‌های تحصیلی؛ جست‌وجو از همین‌جا آغاز می‌شود",
+      "web_path": "/site/chapter-01-step-08.html",
+      "pdf_path": "/output/pdf/chapter-01-step-08.pdf",
+      "print_source_path": "/site/print/chapter-01-step-08.html",
+      "preview_path": "/output/pdf/chapter-01-step-08-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "confirmed_figma_source": {
+        "step": 8,
+        "node_id": "5013:2675",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5013-2675",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation.",
+        "Counselor text was not supplied; section retained as a visibly incomplete placeholder, following prior user preference."
+      ]
+    },
+    {
+      "id": "chapter-01-step-09",
+      "chapter": 1,
+      "step": 9,
+      "title": "بررسی عملکرد تحصیلی؛ نمرات من چه می‌گویند؟",
+      "web_path": "/site/chapter-01-step-09.html",
+      "pdf_path": "/output/pdf/chapter-01-step-09.pdf",
+      "print_source_path": "/site/print/chapter-01-step-09.html",
+      "preview_path": "/output/pdf/chapter-01-step-09-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "confirmed_figma_source": {
+        "step": 9,
+        "node_id": "5018:1699",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ]
+    },
+    {
+      "id": "chapter-01-step-10",
+      "chapter": 1,
+      "step": 10,
+      "title": "یک روز در محیط کار؛ از تصور تا تجربه واقعی",
+      "web_path": "/site/chapter-01-step-10.html",
+      "pdf_path": "/output/pdf/chapter-01-step-10.pdf",
+      "print_source_path": "/site/print/chapter-01-step-10.html",
+      "preview_path": "/output/pdf/chapter-01-step-10-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "confirmed_figma_source": {
+        "step": 10,
+        "node_id": "5109:390",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5109-390",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ]
+    },
+    {
+      "id": "chapter-01-step-11",
+      "chapter": 1,
+      "step": 11,
+      "title": "جمع‌بندی فصل اول؛ روایت مسیر و بازنگری انتخاب‌ها",
+      "web_path": "/site/chapter-01-step-11.html",
+      "pdf_path": "/output/pdf/chapter-01-step-11.pdf",
+      "print_source_path": "/site/print/chapter-01-step-11.html",
+      "preview_path": "/output/pdf/chapter-01-step-11-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready_with_requested_image_placeholders",
+      "confirmed_figma_source": {
+        "step": 11,
+        "node_id": "5187:18965",
+        "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+        "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5187-18965",
+        "status": "user_corrected_source_pending_visual_verification"
+      },
+      "image_mode": "placeholder",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked",
+        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "navigation": "four destinations and reduced motion checked",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_render": "visually_checked",
+        "physical_print": "not_run",
+        "public_access": "not_run",
+        "text_zoom_200_percent": "not_run"
+      },
+      "notes": [
+        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
+        "All supplied educational copy retained; introductions and activity headings added for navigation."
+      ]
+    }
+  ]
+}

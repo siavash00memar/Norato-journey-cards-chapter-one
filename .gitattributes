@@ -1,0 +1,4 @@
+*.pdf binary
+*.png binary
+# Approved snapshots must retain their exact bytes and SHA-256 hashes.
+specs/003-journey-card-template/reference/** -text

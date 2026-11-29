@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-05",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 5,
+    "label": "قدم ۵"
+  },
+  "title": "همراهی خانواده؛ از بولینگ تا پینگ‌پنگ",
+  "intro": "در مسیر تحصیلی و شغلی، شنیدن و شنیده‌شدن چه نقشی دارد؟ همراهی خانواده و گفت‌وگوی دوسویه را بهتر بشناس.",
+  "activities": [
+    {
+      "id": "support-video",
+      "title": "شناخت نقش حمایت خانواده",
+      "body": "دانش‌آموز ابتدا ویدیویی مشاهده می‌کند که با استناد به یک پژوهش، نقش حمایت خانواده را در رضایت و موفقیت شغلی توضیح می‌دهد. در این ویدیو تأکید می‌شود افرادی که درباره تصمیم‌های شغلی خود با والدین گفت‌وگو و همفکری می‌کنند و از حمایت آن‌ها برخوردارند، می‌توانند مسیر موفقیت شغلی را با همراهی بیشتری طی کنند.",
+      "takeaway": "گفت‌وگو و همفکری با خانواده، بخشی از مسیر تصمیم‌گیری است.",
+      "screenshot_id": "family"
+    },
+    {
+      "id": "family-rating",
+      "title": "بررسی همراهی خانواده با شغل دلخواه",
+      "body": "سپس از دانش‌آموز پرسیده می‌شود که خانواده‌اش تا چه اندازه با شغل موردعلاقه او همراه و موافق هستند.",
+      "takeaway": "میزان همراهی خانواده از دیدگاه خود دانش‌آموز بیان می‌شود.",
+      "screenshot_id": "family-rating"
+    },
+    {
+      "id": "dialogue",
+      "title": "بولینگ یا پینگ‌پنگ؟",
+      "body": "در ادامه، ویدیویی با استعاره «بولینگ یا پینگ‌پنگ؟» نمایش داده می‌شود. در این ویدیو، ارتباط یک‌طرفه و بی‌توجه به نظرات دیگران به بازی بولینگ و گفت‌وگوی دوسویه، شنیدن نظرات و همفکری با خانواده به بازی پینگ‌پنگ تشبیه می‌شود. دانش‌آموز تشویق می‌شود درباره شیوه تعامل خود با خانواده تأمل کند.",
+      "takeaway": "به‌جای ارتباط یک‌طرفه، گفت‌وگوی دوسویه را تمرین کن.",
+      "screenshot_id": "bowling-pingpong"
+    }
+  ],
+  "purpose": "هدف این است که دانش‌آموز اهمیت حمایت خانواده در مسیر تحصیلی و شغلی را درک کند و به‌جای تصمیم‌گیری یک‌طرفه یا پذیرش منفعلانه نظر دیگران، گفت‌وگو و همفکری سازنده با خانواده را بیاموزد.",
+  "output": "مشخص‌شدن میزان همراهی و موافقت خانواده با شغل موردعلاقه دانش‌آموز، از دیدگاه خود او.",
+  "achievement": "درک اهمیت حمایت خانواده و شناخت تفاوت میان ارتباط یک‌طرفه و گفت‌وگوی دوسویه در تصمیم‌گیری‌های تحصیلی و شغلی.",
+  "counselor_use": "شناخت میزان همراهی خانواده از نگاه دانش‌آموز، به مشاور کمک می‌کند موانع احتمالی ناشی از اختلاف‌نظرهای خانوادگی را بهتر بررسی کند و در صورت نیاز، زمینه گفت‌وگوی سازنده میان دانش‌آموز و والدین را فراهم سازد.",
+  "figma_sources": [
+    {
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4219-14986",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4219:14986",
+      "role": "matched_by_screen_content",
+      "figma_section_label": "Step 6 - Redesigned",
+      "display_step_number": 5
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "family",
+      "role": "family",
+      "local_path": "site/assets/journey/chapter-01-step-05/family.png",
+      "alt": "نمای تصویرسازی یک خانواده در طرح اپ نوراتو، نه عکس یک خانوادهٔ واقعی",
+      "caption": "نمای خانواده در طرح اپ",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-24284",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4256:24284",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-29",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "family-rating",
+      "role": "family-rating",
+      "local_path": "site/assets/journey/chapter-01-step-05/family-rating.png",
+      "alt": "بخش پرسش و امتیازدهی دربارهٔ همراهی والدین در طرح اپ نوراتو",
+      "caption": "نمای پرسش همراهی خانواده در طرح اپ",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5415-1699",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "5415:1699",
+      "width": 360,
+      "height": 166,
+      "exported_at": "2026-11-29",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "bowling-pingpong",
+      "role": "bowling-pingpong",
+      "local_path": "site/assets/journey/chapter-01-step-05/bowling-pingpong.png",
+      "alt": "صفحهٔ ویدیوی پینگ‌پنگ یا بولینگ در طرح اپ نوراتو",
+      "caption": "نمای ویدیوی بولینگ و پینگ‌پنگ",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-31061",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4256:31061",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-29",
+      "review_status": "visually_reviewed"
+    }
+  ],
+  "hero_screenshot_id": "family",
+  "paths": {
+    "web": "site/chapter-01-step-05.html",
+    "print_source": "site/print/chapter-01-step-05.html",
+    "pdf": "output/pdf/chapter-01-step-05.pdf",
+    "pdf_preview": "output/pdf/chapter-01-step-05-preview.png"
+  },
+  "publication": {
+    "public_base_url": null,
+    "public_url": null,
+    "status": "local_only"
+  },
+  "qr": {
+    "status": "pending_public_url",
+    "encoded_url": null,
+    "svg": null,
+    "png": null,
+    "decode_test": "not_run",
+    "print_scan_test": "not_run"
+  },
+  "template_version": "1.0",
+  "content_status": "ready",
+  "pdf_revision": 2,
+  "notes": [
+    "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
+    "User-provided step number takes precedence over different Figma section numbering. Screenshots depict the design, not a live app.",
+    "Supplied section 4195:3627 is backpack; matching family content is in adjacent section 4219:14986.",
+    "Family image is the illustration already present in Figma; unrelated real-person sample photos were excluded. Rating image exports the original question group without photos.",
+    "The supplied research reference is preserved as supplied content, not presented as independently verified; no study citation or stronger causal claim is invented.",
+    "First activity uses the family illustration, not a mislabeled key-lock video thumbnail."
+  ],
+  "title_emphasis": "از بولینگ تا پینگ‌پنگ",
+  "print_stylesheet": "journey-card-balanced.css",
+  "confirmed_figma_source": {
+    "step": 5,
+    "node_id": "7339:20342",
+    "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+    "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=7339-20342",
+    "status": "user_corrected_source_pending_visual_verification"
+  },
+  "image_mode": "placeholder"
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-06",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 6,
+    "label": "قدم ۶"
+  },
+  "title": "تجربه‌های مهم زندگی؛ قصه‌ای از من",
+  "intro": "از یک تجربه مهم شروع کن؛ احساسات و آموخته‌هایت را مرور کن و قصه‌ای از زندگی خودت بساز.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "اهمیت تجربه‌های مهم زندگی",
+      "body": "دانش‌آموز ابتدا ویدیویی درباره اهمیت تجربه‌های مهم زندگی مشاهده می‌کند. در این ویدیو، با روایت نمونه‌هایی از تجربه‌های شخصی، به او نشان داده می‌شود که اتفاق‌های زندگی می‌توانند در شکل‌گیری هویت، ارزش‌ها و مسیر آینده افراد نقش داشته باشند.",
+      "screenshot_id": "screen-1"
+    },
+    {
+      "id": "activity-2",
+      "title": "مرور یک تجربه مهم زندگی",
+      "body": "سپس از دانش‌آموز خواسته می‌شود یکی از تجربه‌های مهم زندگی خود را به یاد آورد و درباره جزئیات آن، از جمله زمان و مکان، افراد حاضر، احساسات و آموخته‌هایش پاسخ دهد.",
+      "screenshot_id": "screen-2"
+    },
+    {
+      "id": "activity-3",
+      "title": "تجربه من در قالب داستان",
+      "body": "در ادامه، هوش مصنوعی با استفاده از پاسخ‌های دانش‌آموز، تجربه او را در قالب یک داستان شخصی بازنویسی می‌کند.",
+      "screenshot_id": "screen-3"
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز با مرور تجربه‌های مهم زندگی، شناخت عمیق‌تری از خود به دست آورد و متوجه شود گذشته، اتفاق‌ها و افراد اثرگذار چگونه در شکل‌گیری شخصیت، ارزش‌ها و نگاه او به آینده نقش داشته‌اند.",
+    "این فعالیت بخشی از شکل‌گیری هویت روایی دانش‌آموز است؛ یعنی شناخت خود از طریق پیوند دادن تجربه‌های گذشته با آنچه امروز برای او اهمیت دارد."
+  ],
+  "output": "روایت شخصی دانش‌آموز از یکی از تجربه‌های مهم زندگی، در قالب داستانی که با کمک هوش مصنوعی تولید شده است.",
+  "achievement": "تأمل درباره تجربه‌های شخصی، شناخت تأثیر آن‌ها بر هویت و ارزش‌های فردی و تقویت توانایی روایت‌کردن داستان زندگی خود.",
+  "counselor_use": "روایت تجربه مهم زندگی می‌تواند به مشاور کمک کند با اتفاق‌ها، احساسات، آموخته‌ها و افراد اثرگذار در زندگی دانش‌آموز بیشتر آشنا شود و از آن‌ها برای گفت‌وگویی عمیق‌تر درباره هویت و ارزش‌های او استفاده کند.",
+  "counselor_placeholder": null,
+  "confirmed_figma_source": {
+    "step": 6,
+    "node_id": "4270:2003",
+    "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+    "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-2003",
+    "status": "user_corrected_source_pending_visual_verification"
+  },
+  "figma_sources": [
+    {
+      "step": 6,
+      "node_id": "4270:2003",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-2003",
+      "status": "user_corrected_source_pending_visual_verification"
+    }
+  ],
+  "image_mode": "placeholder",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1"
+    },
+    {
+      "id": "screen-2"
+    },
+    {
+      "id": "screen-3"
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-dense.css",
+  "paths": {
+    "web": "site/chapter-01-step-06.html",
+    "print_source": "site/print/chapter-01-step-06.html",
+    "pdf": "output/pdf/chapter-01-step-06.pdf"
+  },
+  "content_status": "ready_with_requested_image_placeholders"
+}

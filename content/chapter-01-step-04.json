@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-04",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 4,
+    "label": "قدم ۴"
+  },
+  "title": "کوله‌پشتی من برای رسیدن به شغل دلخواه",
+  "intro": "برای رسیدن به شغل دلخواهت به چه چیزهایی نیاز داری و کدام‌یک را همین حالا در کوله‌پشتی‌ات داری؟",
+  "activities": [
+    {
+      "id": "priorities",
+      "title": "بازنگری و اولویت‌بندی شغل‌ها",
+      "body": "ابتدا از دانش‌آموز خواسته می‌شود شغل‌هایی را که تا این مرحله به آن‌ها علاقه دارد، دوباره انتخاب و اولویت‌بندی کند. این فرصت بازنگری به این دلیل فراهم می‌شود که ممکن است شناخت و تجربه‌های جدید، علایق و انتخاب‌های او را تغییر داده باشند.",
+      "takeaway": "شناخت و تجربه‌های جدید می‌توانند انتخاب‌ها را تغییر دهند.",
+      "screenshot_id": "priorities"
+    },
+    {
+      "id": "backpack",
+      "title": "تماشای ویدیوی «کوله‌پشتی»",
+      "body": "سپس دانش‌آموز ویدیویی با استعاره «کوله‌پشتی» مشاهده می‌کند. در این ویدیو، وسایل موردنیاز یک سفر به‌عنوان نمادی از ملزومات رسیدن به یک شغل معرفی می‌شوند.",
+      "takeaway": "رسیدن به شغل دلخواه هم به ملزوماتی نیاز دارد.",
+      "screenshot_id": "backpack-video"
+    },
+    {
+      "id": "skills",
+      "title": "شناخت نیازها و داشته‌های کوله‌پشتی",
+      "body": "دانش‌آموز بررسی می‌کند که برای رسیدن به شغل موردعلاقه‌اش به چه چیزهایی نیاز دارد و کدام‌یک از آن‌ها را در حال حاضر در کوله‌پشتی خود دارد.",
+      "takeaway": "نیازها و داشته‌های فعلی‌ات را کنار هم ببین.",
+      "screenshot_id": "skills"
+    },
+    {
+      "id": "guidance",
+      "title": "دریافت مشاوره برای ادامهٔ مسیر",
+      "body": "در پایان، با درنظرگرفتن نتایج آزمون هالند، شغل موردعلاقه و داشته‌های کوله‌پشتی، یک مشاوره متناسب با شرایط دانش‌آموز ارائه می‌شود تا بداند برای نزدیک‌شدن به شغل دلخواه خود، در ادامه چه مسیری را باید طی کند.",
+      "takeaway": "مسیر بعدی با توجه به شرایط خود دانش‌آموز مشخص می‌شود.",
+      "screenshot_id": null
+    }
+  ],
+  "purpose": "هدف این است که دانش‌آموز از علاقه و انتخاب اولیه فراتر برود و به پیش‌نیازهای واقعی رسیدن به شغل موردنظر فکر کند. همچنین با شناخت داشته‌ها و نیازهای خود، تصویر روشن‌تری از مسیر پیش رو به دست آورد.",
+  "output": "فهرست اولویت‌بندی‌شده شغل‌های موردعلاقه، شناسایی نیازمندی‌ها و داشته‌های دانش‌آموز و دریافت مشاوره برای ادامه مسیر رسیدن به شغل دلخواه.",
+  "achievement": "درک فاصله میان وضعیت فعلی و شغل مطلوب، شناخت پیش‌نیازهای رسیدن به آن و آگاهی بیشتر از اقداماتی که برای پیشرفت در این مسیر ضرورت دارند.",
+  "counselor_use": "مشاور با بررسی انتخاب‌های شغلی، نتایج هالند، داشته‌ها و نیازهای دانش‌آموز و مشاوره ارائه‌شده در این قدم، می‌تواند گفت‌وگوی دقیق‌تری درباره میزان آمادگی او و اقدامات لازم برای رسیدن به شغل موردعلاقه داشته باشد.",
+  "figma_sources": [
+    {
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4195:3627",
+      "role": "matched_by_screen_content",
+      "figma_section_label": "Step 5 - Redesigned",
+      "display_step_number": 4
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "priorities",
+      "role": "priorities",
+      "local_path": "site/assets/journey/chapter-01-step-04/priorities.png",
+      "alt": "صفحهٔ نمونهٔ اولویت‌بندی شغل‌ها در طرح اپ نوراتو",
+      "caption": "نمای اولویت‌بندی در طرح اپ",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-3715",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4214:3715",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-29",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "backpack-video",
+      "role": "backpack-video",
+      "local_path": "site/assets/journey/chapter-01-step-04/backpack-video.png",
+      "alt": "صفحهٔ کوله‌پشتی در طرح اپ نوراتو",
+      "caption": "نمای کوله‌پشتی در طرح اپ",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-4921",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4214:4921",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-29",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "skills",
+      "role": "skills",
+      "local_path": "site/assets/journey/chapter-01-step-04/skills.png",
+      "alt": "صفحهٔ ارزیابی داشته‌ها و مهارت‌ها در طرح اپ نوراتو",
+      "caption": "نمای ارزیابی داشته‌های کوله‌پشتی",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-9546",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4214:9546",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-29",
+      "review_status": "visually_reviewed"
+    }
+  ],
+  "hero_screenshot_id": "backpack-video",
+  "paths": {
+    "web": "site/chapter-01-step-04.html",
+    "print_source": "site/print/chapter-01-step-04.html",
+    "pdf": "output/pdf/chapter-01-step-04.pdf",
+    "pdf_preview": "output/pdf/chapter-01-step-04-preview.png"
+  },
+  "publication": {
+    "public_base_url": null,
+    "public_url": null,
+    "status": "local_only"
+  },
+  "qr": {
+    "status": "pending_public_url",
+    "encoded_url": null,
+    "svg": null,
+    "png": null,
+    "decode_test": "not_run",
+    "print_scan_test": "not_run"
+  },
+  "template_version": "1.0",
+  "content_status": "ready",
+  "pdf_revision": 2,
+  "notes": [
+    "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
+    "User-provided step number takes precedence over different Figma section numbering. Screenshots depict the design, not a live app.",
+    "Supplied section 4007:9792 is Holland; matching backpack content is in adjacent section 4195:3627.",
+    "Consultation frame 4256:20457 contains Lorem Ipsum; the fourth activity intentionally has no screenshot. Repeated job/skill labels in selected frames are design examples, not student data."
+  ],
+  "title_emphasis": "کوله‌پشتی من",
+  "print_stylesheet": "journey-card-dense.css",
+  "confirmed_figma_source": {
+    "step": 4,
+    "node_id": "4195:3627",
+    "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+    "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
+    "status": "user_corrected_source_pending_visual_verification"
+  },
+  "image_mode": "placeholder"
+}

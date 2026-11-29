@@ -1,0 +1,77 @@
+{
+  "step": "chapter-01-step-03",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "navBottom": 568,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "navBottom": 640,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "navBottom": 667,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "navBottom": 844,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "navBottom": 932,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 600,
+      "height": 1000,
+      "navBottom": 1000,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 850,
+      "height": 1000,
+      "navBottom": 815,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "navBottom": 885.15625,
+      "overflow": false,
+      "imagesLoaded": true,
+      "activities": 3
+    }
+  ],
+  "checks": {
+    "paragraphs": "all supplied paragraphs present verbatim",
+    "download": "correct step PDF",
+    "imageViewer": "all 4 images: touch open, Escape close, focus/scroll restored",
+    "navigation": "four destinations active and not hidden under sticky bar",
+    "reducedMotion": "instant navigation",
+    "runtimeErrors": []
+  }
+}

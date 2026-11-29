@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-01-step-02",
+  "chapter": {
+    "number": 1,
+    "label": "فصل اول"
+  },
+  "step": {
+    "number": 2,
+    "label": "قدم ۲"
+  },
+  "title": "انتخاب‌کردن یا ساختن؟",
+  "intro": "انتخاب‌ها قابل تغییرند؛ اما ساختن یک هدف به مهارت، تمرین، زمان و تلاش نیاز دارد.",
+  "activities": [
+    {
+      "id": "pencil",
+      "title": "انتخاب‌ها با مداد نوشته می‌شوند",
+      "body": "دانش‌آموز ابتدا ویدیویی با استعاره مداد و پاک‌کن مشاهده می‌کند. در این ویدیو توضیح داده می‌شود که انتخاب‌های او در ماجراجویی مانند نوشته‌هایی با مداد هستند؛ می‌تواند آن‌ها را تغییر دهد، اصلاح کند و دوباره بنویسد. بنابراین نباید از انتخاب اشتباه نگران باشد.",
+      "takeaway": "انتخاب‌ها قابل بازنگری و اصلاح هستند.",
+      "screenshot_id": "pencil-video"
+    },
+    {
+      "id": "artwork",
+      "title": "انتخاب نقاشی و شناخت مسیر ساختن",
+      "body": "سپس دو نقاشی از ون‌گوگ و کمال‌الملک به دانش‌آموز نمایش داده می‌شود تا اثر موردعلاقه خود را انتخاب کند. در ادامه، تفاوت میان انتخاب یک اثر هنری و توانایی خلق آن مطرح می‌شود. انتخاب‌کردن آسان است، اما ساختن آن به مهارت، تمرین، زمان و تلاش نیاز دارد.",
+      "takeaway": "ساختن به مهارت، تمرین، زمان و تلاش نیاز دارد.",
+      "screenshot_id": "artwork-choice"
+    },
+    {
+      "id": "career",
+      "title": "برای شغل انتخابی‌ات چه نیاز داری؟",
+      "body": "در پایان از دانش‌آموز پرسیده می‌شود که برای رسیدن به شغل انتخابی خود به چه چیزهایی نیاز دارد.",
+      "takeaway": "نیازمندی‌های رسیدن به شغل انتخابی‌ات را بنویس.",
+      "screenshot_id": "career-question"
+    }
+  ],
+  "purpose": "این قدم دو پیام اساسی دارد: نخست اینکه انتخاب‌ها قابل بازنگری و اصلاح هستند؛ دوم اینکه انتخاب یک رشته یا شغل به‌تنهایی کافی نیست و فرد باید برای رسیدن به آن، آمادگی تلاش و پرداخت بهای مسیر را داشته باشد.",
+  "output": "انتخاب نقاشی موردعلاقه و پاسخ دانش‌آموز درباره نیازمندی‌های رسیدن به شغل انتخابی.",
+  "achievement": "کاهش نگرانی از انتخاب‌های اشتباه و درک تفاوت میان علاقه‌داشتن به یک هدف و آمادگی برای تلاش در مسیر تحقق آن.",
+  "counselor_use": null,
+  "figma_sources": [
+    {
+      "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-1351",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4007:1351",
+      "role": "step_section"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "choice-building",
+      "role": "hero",
+      "local_path": "site/assets/journey/chapter-01-step-02/choice-building.png",
+      "alt": "نمای طرح اپ نوراتو با عنوان انتخاب در برابر ساختن",
+      "caption": "نمای معرفی انتخاب و ساختن",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4874-2272",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4874:2272",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "pencil-video",
+      "role": "pencil-video",
+      "local_path": "site/assets/journey/chapter-01-step-02/pencil-video.png",
+      "alt": "نمای ویدیوی مداد و پاک‌کن در طرح اپ نوراتو",
+      "caption": "نمای ویدیوی مداد و پاک‌کن",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=3486-1028",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "3486:1028",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "artwork-choice",
+      "role": "artwork-choice",
+      "local_path": "site/assets/journey/chapter-01-step-02/artwork-choice.png",
+      "alt": "صفحهٔ انتخاب میان نقاشی شب پرستاره و تالار آینه در طرح اپ نوراتو",
+      "caption": "نمای انتخاب نقاشی موردعلاقه",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-7777",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4007:7777",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    },
+    {
+      "id": "career-question",
+      "role": "career-question",
+      "local_path": "site/assets/journey/chapter-01-step-02/career-question.png",
+      "alt": "صفحهٔ پرسش درباره نیازمندی‌های رسیدن به آیندهٔ شغلی در طرح اپ نوراتو",
+      "caption": "نمای پرسش پایانی این قدم",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4879-9050",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "4879:9050",
+      "width": 360,
+      "height": 650,
+      "exported_at": "2026-11-25",
+      "review_status": "visually_reviewed"
+    }
+  ],
+  "hero_screenshot_id": "choice-building",
+  "paths": {
+    "web": "site/chapter-01-step-02.html",
+    "print_source": "site/print/chapter-01-step-02.html",
+    "pdf": "output/pdf/chapter-01-step-02.pdf",
+    "pdf_preview": "output/pdf/chapter-01-step-02-preview.png"
+  },
+  "publication": {
+    "public_base_url": null,
+    "public_url": null,
+    "status": "local_only"
+  },
+  "qr": {
+    "status": "pending_public_url",
+    "encoded_url": null,
+    "svg": null,
+    "png": null,
+    "decode_test": "not_run",
+    "print_scan_test": "not_run"
+  },
+  "template_version": "1.0",
+  "content_status": "counselor_content_pending",
+  "pdf_revision": 1,
+  "notes": [
+    "Intro, activity headings and takeaways are presentation summaries of the supplied text. Original activity paragraphs, purpose, output and achievement are preserved verbatim.",
+    "Counselor placeholder explicitly requested by the user; substantive content remains null.",
+    "Screenshots are Figma design screens, not live app captures. The final question contains a first-name salutation in the design."
+  ],
+  "counselor_placeholder": "متن این بخش بعداً تکمیل می‌شود.",
+  "print_stylesheet": "journey-card-compact.css"
+}

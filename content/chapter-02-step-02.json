@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-02",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 2,
+    "label": "قدم ۲"
+  },
+  "title": "شناخت سبک‌های رفتاری با آزمون DISC",
+  "intro": "با ویژگی‌های رفتاری خود بر اساس این مدل آشنا می‌شود.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "شرکت در آزمون رفتارشناسی DISC",
+      "body": [
+        "دانش‌آموز در آزمون رفتارشناسی DISC شرکت می‌کند و پس از پاسخ به پرسش‌ها، با ویژگی‌های رفتاری خود بر اساس این مدل آشنا می‌شود."
+      ],
+      "screenshot_id": "screen-1"
+    },
+    {
+      "id": "activity-2",
+      "title": "آشنایی با چهار تیپ رفتاری",
+      "body": [
+        "در ادامه، ویژگی‌های چهار تیپ رفتاری DISC در قالب ویدیو به دانش‌آموز معرفی می‌شوند تا شناخت بیشتری از تفاوت‌های رفتاری افراد، شیوه تعامل آن‌ها با دیگران و ویژگی‌های رفتاری خودش به دست آورد."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز علاوه بر شناخت علایق و توانمندی‌های خود، با ویژگی‌های رفتاری و تفاوت‌های فردی نیز آشنا شود.",
+    "این شناخت به او کمک می‌کند رفتارهای خود و دیگران را بهتر درک کند و متوجه شود افراد ممکن است در موقعیت‌های مشابه، شیوه‌های متفاوتی برای تعامل و تصمیم‌گیری داشته باشند."
+  ],
+  "output": [
+    "نتیجه آزمون DISC و آشنایی با ویژگی‌های چهار تیپ رفتاری این مدل."
+  ],
+  "achievement": [
+    "شناخت بهتر ویژگی‌های رفتاری خود، درک تفاوت‌های فردی و افزایش آگاهی نسبت به شیوه‌های مختلف رفتار و تعامل با دیگران."
+  ],
+  "counselor_use": [
+    "نتایج آزمون DISC به مشاور کمک می‌کند شناخت بیشتری از ویژگی‌های رفتاری دانش‌آموز به دست آورد و درباره نحوه تعامل او با دیگران، نقاط قوت رفتاری و زمینه‌های قابل بهبود گفت‌وگو کند.",
+    "این نتایج باید در کنار سایر شناخت‌ها و تجربه‌های دانش‌آموز بررسی شوند و به‌تنهایی مبنای قضاوت قطعی درباره شخصیت یا توانایی‌های او قرار نگیرند."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-2",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-02/disc-result-no-scores.png",
+      "width": 1092,
+      "height": 1201,
+      "role": "result-screen",
+      "alt": "نمای خالی نتیجهٔ DISC؛ بدون نمودار امتیاز فردی",
+      "caption": "نمای طرح نتیجهٔ DISC؛ نمرهٔ فردی نمایش داده نشده است",
+      "source_sheet": {
+        "file_name": "Step 2 - 2.jpg",
+        "sha256": "60b93fa9f64bc05484f3a209be0867c544a5327262c62d9e216cd11b5b2822c3",
+        "dimensions": [
+          2312,
+          13412
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        430,
+        0,
+        1900,
+        1850
+      ],
+      "post_edit_crop_px": [
+        6,
+        244,
+        1098,
+        1445
+      ],
+      "review_status": "imagegen_edited_remove_lorem_sample_bars; visually_reviewed_no_scores",
+      "crop_method": "ImageGen edit of user-sheet result crop; removed Lorem Ipsum, qualitative sample labels and fabricated bars; neutral empty graph retained."
+    },
+    {
+      "id": "screen-2",
+      "local_path": "site/assets/journey/chapter-02-step-02/disc-conversation-illustration.jpg",
+      "width": 460,
+      "height": 615,
+      "role": "behavior-illustration",
+      "alt": "تصویر تعامل میان دو نفر در شیت قدم DISC",
+      "caption": "تصویر همراه آزمون رفتارشناسی",
+      "source_sheet": {
+        "file_name": "Step 2.jpg",
+        "sha256": "d030b9215b9d1f39f4960f6e0c758e26df5e59676dda68fc965f06eff878d189",
+        "dimensions": [
+          28548,
+          4452
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        519,
+        1245,
+        2076,
+        4100
+      ],
+      "post_edit_crop_px": [
+        15,
+        75,
+        475,
+        690
+      ],
+      "review_status": "textless_illustration_crop_reviewed",
+      "crop_method": "Direct crop refined from user sheet; no sample answers or result labels retained."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-summary.css",
+  "paths": {
+    "web": "site/chapter-02-step-02.html",
+    "print_source": "site/print/chapter-02-step-02.html",
+    "pdf": "output/pdf/chapter-02-step-02.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند.",
+    "تصویر نتیجه از Step 2 - 2.jpg بازسازی تصویری شد؛ نمره‌ها و متن نمونه حذف شدند و هیچ نتیجهٔ فردی نمایش داده نمی‌شود."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-02/disc-result-no-scores.png",
+      "source_sheet": "Step 2 - 2.jpg",
+      "source_sha256": "60b93fa9f64bc05484f3a209be0867c544a5327262c62d9e216cd11b5b2822c3",
+      "source_crop_box_px": [
+        430,
+        0,
+        1900,
+        1850
+      ],
+      "post_edit_crop_px": [
+        6,
+        244,
+        1098,
+        1445
+      ],
+      "output_dimensions_px": [
+        1092,
+        1201
+      ],
+      "method": "ImageGen edit of user-sheet result crop; removed Lorem Ipsum, qualitative sample labels and fabricated bars; neutral empty graph retained.",
+      "review_status": "imagegen_edited_remove_lorem_sample_bars; visually_reviewed_no_scores"
+    },
+    {
+      "asset": "site/assets/journey/chapter-02-step-02/disc-conversation-illustration.jpg",
+      "source_sheet": "Step 2.jpg",
+      "source_sha256": "d030b9215b9d1f39f4960f6e0c758e26df5e59676dda68fc965f06eff878d189",
+      "source_crop_box_px": [
+        519,
+        1245,
+        2076,
+        4100
+      ],
+      "post_edit_crop_px": [
+        15,
+        75,
+        475,
+        690
+      ],
+      "output_dimensions_px": [
+        460,
+        615
+      ],
+      "method": "Direct crop refined from user sheet; no sample answers or result labels retained.",
+      "review_status": "textless_illustration_crop_reviewed"
+    }
+  ]
+}

@@ -1223,6 +1223,102 @@
         "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
       ]
+    },
+    {
+      "id": "chapter-02-step-02",
+      "chapter": 2,
+      "step": 2,
+      "title": "شناخت سبک‌های رفتاری با آزمون DISC",
+      "web_path": "/site/chapter-02-step-02.html",
+      "pdf_path": "/output/pdf/chapter-02-step-02.pdf",
+      "print_source_path": "/site/print/chapter-02-step-02.html",
+      "preview_path": "/output/pdf/chapter-02-step-02-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready",
+      "confirmed_figma_source": null,
+      "image_mode": "user_sheet_crops",
+      "counselor_content": "included_from_source",
+      "figma_sources": [],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "result-screen",
+          "path": "site/assets/journey/chapter-02-step-02/disc-result-no-scores.png",
+          "alt": "نمای خالی نتیجهٔ DISC؛ بدون نمودار امتیاز فردی",
+          "caption": "نمای طرح نتیجهٔ DISC؛ نمرهٔ فردی نمایش داده نشده است",
+          "source_sheet": "Step 2 - 2.jpg",
+          "source_sha256": "60b93fa9f64bc05484f3a209be0867c544a5327262c62d9e216cd11b5b2822c3",
+          "source_crop_box_px": [
+            430,
+            0,
+            1900,
+            1850
+          ],
+          "post_edit_crop_px": [
+            6,
+            244,
+            1098,
+            1445
+          ],
+          "method": "ImageGen edit of user-sheet result crop; removed Lorem Ipsum, qualitative sample labels and fabricated bars; neutral empty graph retained.",
+          "review_status": "imagegen_edited_remove_lorem_sample_bars; visually_reviewed_no_scores"
+        },
+        {
+          "id": "screen-2",
+          "role": "behavior-illustration",
+          "path": "site/assets/journey/chapter-02-step-02/disc-conversation-illustration.jpg",
+          "alt": "تصویر تعامل میان دو نفر در شیت قدم DISC",
+          "caption": "تصویر همراه آزمون رفتارشناسی",
+          "source_sheet": "Step 2.jpg",
+          "source_sha256": "d030b9215b9d1f39f4960f6e0c758e26df5e59676dda68fc965f06eff878d189",
+          "source_crop_box_px": [
+            519,
+            1245,
+            2076,
+            4100
+          ],
+          "post_edit_crop_px": [
+            15,
+            75,
+            475,
+            690
+          ],
+          "method": "Direct crop refined from user sheet; no sample answers or result labels retained.",
+          "review_status": "textless_illustration_crop_reviewed"
+        }
+      ],
+      "crop_manifest_path": "/content/chapter-02-step-02.json#crop_manifest",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "2 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
+        "user_test": "not_run",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      },
+      "notes": [
+        "دامنه عمومی هنوز از سوی کاربر تعیین نشده؛ QR نهایی ساخته نشده است.",
+        "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
+        "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد.",
+        "نتیجهٔ DISC در تصویر مکمل به‌صورت نمودار خالی نمایش داده می‌شود؛ هیچ امتیاز، برچسب تفسیری یا نتیجهٔ فردی ساخته نشده است."
+      ]
     }
   ]
 }

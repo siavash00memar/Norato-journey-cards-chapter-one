@@ -59,16 +59,16 @@
     {
       "id": "priorities",
       "role": "priorities",
-      "local_path": "site/assets/journey/chapter-01-step-04/priorities-edited.png",
-      "alt": "نمای ویرایش‌شدهٔ اولویت‌بندی شغل‌ها در طرح اپ؛ گزینه‌های پزشکی، مهندسی کامپیوتر و آموزگاری",
-      "caption": "نمونهٔ نمایشی اولویت‌بندی شغل‌ها، با متن اصلاح‌شده",
+      "local_path": "site/assets/journey/chapter-01-step-04/priorities-clean.png",
+      "alt": "نمای فرم اولویت‌بندی شغل‌ها با ردیف‌های خالی و بدون انتخاب نمونه",
+      "caption": "فرم خالی اولویت‌بندی شغل‌ها",
       "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-3715",
       "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
       "node_id": "4214:3715",
       "width": 933,
-      "height": 1685,
+      "height": 1686,
       "exported_at": "2026-11-30",
-      "review_status": "edited_design_example_imagegen_text_corrected",
+      "review_status": "imagegen_cleared_sample_choices_visual_reviewed",
       "source_sheet": {
         "file_name": "Step 4.jpg",
         "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
@@ -94,9 +94,11 @@
           6040,
           3288
         ],
-        "method": "OpenAI imagegen replaced only repeated sample occupation labels with three distinct neutral career labels; layout and remaining UI preserved to best effort; reconstructed screen example, not live app or student data."
+        "method": "ImageGen edit of a user-sheet crop; removed sample career choices; no answer data retained.",
+        "note": "نام‌های انتخاب‌شدهٔ نمونه پاک شدند و فرم خالی مانده است."
       },
-      "rendered_output_sha256": "a645cc81225840faa2f4f4fbf1b5fbbed008649e85776eb36eb4910197e5ae44"
+      "rendered_output_sha256": "7bb0ddf94ceb8daa3b1daa76eb6c35f53c5f3294f118904a0f6b278ee2bf3463",
+      "crop_method": "ImageGen edit of a user-sheet crop; removed sample career choices; no answer data retained."
     },
     {
       "id": "backpack-video",
@@ -194,13 +196,15 @@
   },
   "template_version": "1.0",
   "content_status": "ready",
-  "pdf_revision": 4,
+  "pdf_revision": 6,
   "notes": [
     "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
     "User-provided step number takes precedence over different Figma section numbering. Screenshots depict the design, not a live app.",
     "Consultation frame 4256:20457 contains Lorem Ipsum; the fourth activity intentionally has no screenshot. Repeated job/skill labels in selected frames are design examples, not student data.",
     "2026-11-30: three crops from user-supplied Step 4.jpg replace earlier images. Backpack introduction, sample job priorities and skill ratings selected. Consultation output contains Lorem Ipsum and is excluded; consultation activity stays text-only. Loading and feedback screens are excluded. Repeated job labels and skill ratings are design examples, not real student results.",
-    "2026-11-30: screenshot cleanup: priority rows now show distinct illustrative occupations and self-assessment stars are empty; personal sample feedback and repeated draft items were removed. Both screens were edited with imagegen and reviewed as design examples, not student records. This alters the displayed composition from the source sheet; source and edited-output hashes are documented."
+    "2026-11-30: screenshot cleanup: priority rows now show distinct illustrative occupations and self-assessment stars are empty; personal sample feedback and repeated draft items were removed. Both screens were edited with imagegen and reviewed as design examples, not student records. This alters the displayed composition from the source sheet; source and edited-output hashes are documented.",
+    "ممیزی قاب‌ها: محتوای نمونهٔ نامرتبط پاکسازی شد؛ نسخهٔ پاکسازی‌شده با ImageGen و با بازبینی بصری جایگزین شد. این قاب‌ها داده یا نتیجهٔ واقعی کاربر نیستند.",
+    "ممیزی قاب: نسخهٔ پاکسازی‌شده با ImageGen از شیت کاربر ساخته و از نظر حفظ متن نمونه/دادهٔ انتخاب‌شده بازبینی شد؛ تصویر، نمونهٔ طراحی است و دادهٔ واقعی دانش‌آموز نیست."
   ],
   "title_emphasis": "کوله‌پشتی من",
   "print_stylesheet": "journey-card-dense.css",
@@ -211,5 +215,33 @@
     "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
     "status": "matched_to_user_supplied_step_04_sheet"
   },
-  "image_mode": "screenshots"
+  "image_mode": "screenshots",
+  "crop_manifest": {
+    "priorities": {
+      "source_sheet": {
+        "file_name": "Step 4.jpg",
+        "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
+        "dimensions": [
+          30664,
+          9060
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30",
+        "method": "rectangular crop of original sheet, Lanczos downsampling; no reconstruction"
+      },
+      "source_crop_box_px": [
+        4600,
+        688,
+        6040,
+        3288
+      ],
+      "output_px": [
+        933,
+        1686
+      ],
+      "crop_method": "ImageGen edit of a user-sheet crop; removed sample career choices; no answer data retained.",
+      "review_status": "imagegen_cleared_sample_choices_visual_reviewed",
+      "rendered_output_sha256": "7bb0ddf94ceb8daa3b1daa76eb6c35f53c5f3294f118904a0f6b278ee2bf3463"
+    }
+  }
 }

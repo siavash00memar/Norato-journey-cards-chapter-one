@@ -1,0 +1,39 @@
+{
+  "step": "chapter-01-step-04",
+  "source": {
+    "file_name": "Step 4.jpg",
+    "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
+    "dimensions": [
+      30664,
+      9060
+    ],
+    "provided_by": "user",
+    "received_at": "2026-11-30",
+    "method": "rectangular crop of original sheet, Lanczos downsampling; no reconstruction"
+  },
+  "crops": {
+    "priorities": [
+      4600,
+      688,
+      6040,
+      3288
+    ],
+    "backpack-video": [
+      6780,
+      688,
+      8220,
+      3288
+    ],
+    "skills": [
+      10912,
+      688,
+      12352,
+      3288
+    ]
+  },
+  "coordinates": "[left,top,right,bottom], original sheet pixels",
+  "output_max_size": [
+    720,
+    1300
+  ]
+}

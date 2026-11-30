@@ -334,7 +334,7 @@
       "pdf_public_url": null,
       "pdf_revision": 2,
       "publication_status": "local_only",
-      "content_status": "ready_with_requested_image_placeholders",
+      "content_status": "ready",
       "figma_sources": [
         {
           "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
@@ -349,44 +349,95 @@
         {
           "id": "priorities",
           "role": "priorities",
-          "local_path": "site/assets/journey/chapter-01-step-04/priorities.png",
+          "local_path": "site/assets/journey/chapter-01-step-04/priorities-sheet.png",
           "alt": "صفحهٔ نمونهٔ اولویت‌بندی شغل‌ها در طرح اپ نوراتو",
           "caption": "نمای اولویت‌بندی در طرح اپ",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-3715",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4214:3715",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-29",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 4.jpg",
+            "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
+            "dimensions": [
+              30664,
+              9060
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "rectangular crop of original sheet, Lanczos downsampling; no reconstruction"
+          },
+          "source_crop_box_px": [
+            4600,
+            688,
+            6040,
+            3288
+          ]
         },
         {
           "id": "backpack-video",
           "role": "backpack-video",
-          "local_path": "site/assets/journey/chapter-01-step-04/backpack-video.png",
+          "local_path": "site/assets/journey/chapter-01-step-04/backpack-video-sheet.png",
           "alt": "صفحهٔ کوله‌پشتی در طرح اپ نوراتو",
           "caption": "نمای کوله‌پشتی در طرح اپ",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-4921",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4214:4921",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-29",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 4.jpg",
+            "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
+            "dimensions": [
+              30664,
+              9060
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "rectangular crop of original sheet, Lanczos downsampling; no reconstruction"
+          },
+          "source_crop_box_px": [
+            6780,
+            688,
+            8220,
+            3288
+          ]
         },
         {
           "id": "skills",
           "role": "skills",
-          "local_path": "site/assets/journey/chapter-01-step-04/skills.png",
+          "local_path": "site/assets/journey/chapter-01-step-04/skills-sheet.png",
           "alt": "صفحهٔ ارزیابی داشته‌ها و مهارت‌ها در طرح اپ نوراتو",
           "caption": "نمای ارزیابی داشته‌های کوله‌پشتی",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-9546",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4214:9546",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-29",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 4.jpg",
+            "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
+            "dimensions": [
+              30664,
+              9060
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "rectangular crop of original sheet, Lanczos downsampling; no reconstruction"
+          },
+          "source_crop_box_px": [
+            10912,
+            688,
+            12352,
+            3288
+          ]
         }
       ],
       "qr": {
@@ -399,27 +450,30 @@
       },
       "checks": {
         "web_viewports": "8 digitally checked",
-        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "image_viewer": "4 placements: touch open, Escape close, focus and scroll restored",
         "navigation": "four destinations and reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
         "pdf_render": "visually_checked",
         "physical_print": "not_run",
         "public_access": "not_run",
-        "text_zoom_200_percent": "not_run"
+        "text_zoom_200_percent": "not_run",
+        "web_render": "mobile and desktop captured; mobile visually reviewed"
       },
       "notes": [
-        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
-        "All supplied educational copy retained; introductions and activity headings added for navigation."
+        "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
+        "User-provided step number takes precedence over different Figma section numbering. Screenshots depict the design, not a live app.",
+        "Consultation frame 4256:20457 contains Lorem Ipsum; the fourth activity intentionally has no screenshot. Repeated job/skill labels in selected frames are design examples, not student data.",
+        "2026-11-30: three crops from user-supplied Step 4.jpg replace earlier images. Backpack introduction, sample job priorities and skill ratings selected. Consultation output contains Lorem Ipsum and is excluded; consultation activity stays text-only. Loading and feedback screens are excluded. Repeated job labels and skill ratings are design examples, not real student results."
       ],
       "confirmed_figma_source": {
         "step": 4,
         "node_id": "4195:3627",
         "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
-        "status": "user_corrected_source_pending_visual_verification"
+        "status": "matched_to_user_supplied_step_04_sheet"
       },
-      "image_mode": "placeholder"
+      "image_mode": "screenshots"
     },
     {
       "id": "chapter-01-step-05",

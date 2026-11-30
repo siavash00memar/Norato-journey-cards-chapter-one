@@ -1092,9 +1092,9 @@
       "preview_path": "/output/pdf/chapter-01-step-11-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 1,
+      "pdf_revision": 2,
       "publication_status": "local_only",
-      "content_status": "ready_with_requested_image_placeholders",
+      "content_status": "ready",
       "confirmed_figma_source": {
         "step": 11,
         "node_id": "5187:18965",
@@ -1102,7 +1102,7 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5187-18965",
         "status": "user_corrected_source_pending_visual_verification"
       },
-      "image_mode": "placeholder",
+      "image_mode": "screenshots",
       "qr": {
         "status": "pending_public_url",
         "encoded_url": null,
@@ -1112,19 +1112,44 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked",
-        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
-        "navigation": "four destinations and reduced motion checked",
+        "web_viewports": "8 digitally checked; no horizontal overflow",
+        "image_viewer": "open/close/escape/focus/scroll restore checked",
+        "navigation": "4 destinations and reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
         "pdf_render": "visually_checked",
         "physical_print": "not_run",
         "public_access": "not_run",
         "text_zoom_200_percent": "not_run"
       },
       "notes": [
-        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
-        "All supplied educational copy retained; introductions and activity headings added for navigation."
+        "2026-11-30: inspected Step 11.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+      ],
+      "figma_sources": [
+        {
+          "step": 11,
+          "node_id": "5187:18965",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5187-18965",
+          "status": "matched_to_user_corrected_step_link"
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "chapter-journey-illustration",
+          "path": "site/assets/journey/chapter-01-step-11/chapter-journey.png",
+          "source_sheet": "Step 11.jpg",
+          "source_sheet_sha256": "7a7efbbcc55342c0ec2fb5db1dbc116d613e7a6f1a92afc37c26d4e7310b4df8",
+          "source_crop_box_px": [
+            2320,
+            3170,
+            2960,
+            3780
+          ],
+          "review_status": "user_sheet_crop_reviewed_textless_crop"
+        }
       ]
     }
   ]

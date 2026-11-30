@@ -21,14 +21,12 @@
     {
       "id": "activity-2",
       "title": "دریافت پیشنهادهای تحصیلی",
-      "body": "سپس بر اساس اطلاعات جمع‌آوری‌شده در طول ماجراجویی، رشته‌ها و مسیرهای تحصیلی‌ای که با علایق، توانمندی‌ها و شرایط دانش‌آموز هم‌راستایی بیشتری دارند، به او پیشنهاد می‌شوند.",
-      "screenshot_id": "screen-2"
+      "body": "سپس بر اساس اطلاعات جمع‌آوری‌شده در طول ماجراجویی، رشته‌ها و مسیرهای تحصیلی‌ای که با علایق، توانمندی‌ها و شرایط دانش‌آموز هم‌راستایی بیشتری دارند، به او پیشنهاد می‌شوند."
     },
     {
       "id": "activity-3",
       "title": "بازنگری پاسخ به چهار سؤال",
-      "body": "در پایان، چهار سؤال اساسی هدایت تحصیلی نوراتو بار دیگر از دانش‌آموز پرسیده می‌شود تا با توجه به شناخت و تجربه‌های جدید، درباره مسیر آینده خود تصمیم بگیرد.",
-      "screenshot_id": "screen-3"
+      "body": "در پایان، چهار سؤال اساسی هدایت تحصیلی نوراتو بار دیگر از دانش‌آموز پرسیده می‌شود تا با توجه به شناخت و تجربه‌های جدید، درباره مسیر آینده خود تصمیم بگیرد."
     }
   ],
   "purpose": [
@@ -51,7 +49,7 @@
     "node_id": "5187:18965",
     "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
     "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5187-18965",
-    "status": "user_corrected_source_pending_visual_verification"
+    "status": "matched_to_user_corrected_step_link"
   },
   "figma_sources": [
     {
@@ -59,28 +57,75 @@
       "node_id": "5187:18965",
       "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
       "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5187-18965",
-      "status": "user_corrected_source_pending_visual_verification"
+      "status": "matched_to_user_corrected_step_link"
     }
   ],
-  "image_mode": "placeholder",
+  "image_mode": "screenshots",
   "hero_screenshot_id": "screen-1",
   "screenshots": [
     {
-      "id": "screen-1"
-    },
-    {
-      "id": "screen-2"
-    },
-    {
-      "id": "screen-3"
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-01-step-11/chapter-journey.png",
+      "width": 640,
+      "height": 610,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 11.jpg",
+        "sha256": "7a7efbbcc55342c0ec2fb5db1dbc116d613e7a6f1a92afc37c26d4e7310b4df8",
+        "dimensions": [
+          12128,
+          32768
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2320,
+        3170,
+        2960,
+        3780
+      ],
+      "review_status": "user_sheet_crop_reviewed_textless_crop",
+      "rendered_output_sha256": "ff57f46d01d36c748b0a615ecdd803ae18525d39bbb9724c0223deea8f7a21d9",
+      "role": "chapter-journey-illustration",
+      "alt": "تصویر سفر در کتابچهٔ فصل اول",
+      "caption": "تصویر سفر در کتابچهٔ فصل اول"
     }
   ],
-  "pdf_revision": 1,
+  "pdf_revision": 2,
   "print_stylesheet": "journey-card-summary.css",
   "paths": {
     "web": "site/chapter-01-step-11.html",
     "print_source": "site/print/chapter-01-step-11.html",
     "pdf": "output/pdf/chapter-01-step-11.pdf"
   },
-  "content_status": "ready_with_requested_image_placeholders"
+  "content_status": "ready",
+  "crop_manifest": {
+    "chapter-journey": {
+      "source_sheet": {
+        "file_name": "Step 11.jpg",
+        "sha256": "7a7efbbcc55342c0ec2fb5db1dbc116d613e7a6f1a92aafc37c26d4e7310b4df8",
+        "dimensions": [
+          12128,
+          32768
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2320,
+        3170,
+        2960,
+        3780
+      ],
+      "output_px": [
+        640,
+        610
+      ],
+      "crop_method": "direct crop from the user-provided sheet; no in-image text or sample results retained"
+    }
+  },
+  "notes": [
+    "2026-11-30: inspected Step 11.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+  ]
 }

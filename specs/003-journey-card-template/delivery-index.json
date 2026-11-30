@@ -766,9 +766,9 @@
       "preview_path": "/output/pdf/chapter-01-step-07-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 1,
+      "pdf_revision": 3,
       "publication_status": "local_only",
-      "content_status": "ready_with_requested_image_placeholders",
+      "content_status": "ready",
       "confirmed_figma_source": {
         "step": 7,
         "node_id": "4270:17893",
@@ -776,7 +776,7 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-17893",
         "status": "user_corrected_source_pending_visual_verification"
       },
-      "image_mode": "placeholder",
+      "image_mode": "screenshots",
       "qr": {
         "status": "pending_public_url",
         "encoded_url": null,
@@ -786,19 +786,70 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked",
-        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
-        "navigation": "four destinations and reduced motion checked",
+        "web_viewports": "8 digitally checked; no horizontal overflow",
+        "image_viewer": "open/close/escape/focus/scroll restore checked",
+        "navigation": "4 destinations; reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
         "pdf_render": "visually_checked",
         "physical_print": "not_run",
         "public_access": "not_run",
         "text_zoom_200_percent": "not_run"
       },
       "notes": [
-        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
-        "All supplied educational copy retained; introductions and activity headings added for navigation."
+        "2026-11-30: selected a destination video, four-question form and mission form. The four-question screen was edited with imagegen to remove Lorem Ipsum and repeated career chips and to show exactly the four questions supplied in this step, with blank responses; no student answers were invented. It is a reconstructed design example, not a live app screen.",
+        "2026-11-30: cropped only the video thumbnail area from Step 7.jpg; excluded the blue banner because it contained incorrect sample text. A generated replacement was rejected because it changed the original composition. This crop is a design example, not a live screen."
+      ],
+      "figma_sources": [
+        {
+          "step": 7,
+          "node_id": "4270:17893",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-17893",
+          "status": "matched_to_user_corrected_step_07_link"
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "destination-video-thumbnail",
+          "path": "site/assets/journey/chapter-01-step-07/destination-video-frame.png",
+          "source_sheet": "Step 7.jpg",
+          "source_crop_box_px": [
+            660,
+            1150,
+            2100,
+            1930
+          ],
+          "review_status": "sheet_crop_reviewed_invalid_banner_excluded"
+        },
+        {
+          "id": "screen-2",
+          "role": "four-questions-form",
+          "path": "site/assets/journey/chapter-01-step-07/four-questions-form-sheet.png",
+          "source_sheet": "Step 7.jpg",
+          "source_crop_box_px": [
+            2692,
+            150,
+            4132,
+            3000
+          ],
+          "review_status": "edited_design_example_imagegen_text_corrected"
+        },
+        {
+          "id": "screen-3",
+          "role": "mission-form",
+          "path": "site/assets/journey/chapter-01-step-07/mission-form-sheet.png",
+          "source_sheet": "Step 7.jpg",
+          "source_crop_box_px": [
+            9332,
+            150,
+            10772,
+            3000
+          ],
+          "review_status": "user_sheet_crop_reviewed"
+        }
       ]
     },
     {

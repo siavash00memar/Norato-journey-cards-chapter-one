@@ -1,0 +1,67 @@
+{
+  "step": "chapter-01-step-07",
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": false,
+      "navBottom": 568,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "navBottom": 640,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "navBottom": 667,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "navBottom": 844,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 430,
+      "overflow": false,
+      "navBottom": 932,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 600,
+      "overflow": false,
+      "navBottom": 1000,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 850,
+      "overflow": false,
+      "navBottom": 697.390625,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "navBottom": 767.390625,
+      "images": true,
+      "sections": 3
+    }
+  ],
+  "sourceCopy": "complete",
+  "navigation": "4 sections",
+  "counselor": "included",
+  "imageViewer": "4 placements: open, Escape, focus and scroll restored",
+  "reducedMotion": "instant navigation",
+  "runtimeErrors": []
+}

@@ -47,7 +47,7 @@
     "node_id": "4270:17893",
     "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
     "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-17893",
-    "status": "user_corrected_source_pending_visual_verification"
+    "status": "matched_to_user_corrected_step_07_link"
   },
   "figma_sources": [
     {
@@ -55,28 +55,201 @@
       "node_id": "4270:17893",
       "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
       "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4270-17893",
-      "status": "user_corrected_source_pending_visual_verification"
+      "status": "matched_to_user_corrected_step_07_link"
     }
   ],
-  "image_mode": "placeholder",
+  "image_mode": "screenshots",
   "hero_screenshot_id": "screen-1",
   "screenshots": [
     {
-      "id": "screen-1"
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-01-step-07/destination-video-frame.png",
+      "width": 720,
+      "height": 390,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 7.jpg",
+        "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+        "dimensions": [
+          30664,
+          7084
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        660,
+        1150,
+        2100,
+        1930
+      ],
+      "review_status": "sheet_crop_reviewed_invalid_banner_excluded",
+      "rendered_output_sha256": "deb2611d5014ee09a44143a7dc056ca5bd5e0a87de5f45a74209a1121515b6b3",
+      "role": "destination-video-thumbnail",
+      "alt": "تصویر ویدیوی معرفیِ شناخت مقصد، بدون نوار دارای متن نمونه",
+      "caption": "تصویر ویدیوی آغاز قدم، بدون متن نمونهٔ روی قاب"
     },
     {
-      "id": "screen-2"
+      "id": "screen-2",
+      "local_path": "site/assets/journey/chapter-01-step-07/four-questions-form-sheet.png",
+      "width": 657,
+      "height": 1300,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 7.jpg",
+        "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+        "dimensions": [
+          30664,
+          7084
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2692,
+        150,
+        4132,
+        3000
+      ],
+      "review_status": "edited_design_example_imagegen_text_corrected",
+      "rendered_output_sha256": "4fd3761db8ad5c0b40d145de1f56da5967eaaa787f926fa3abe38437fd112e41",
+      "edited_from": {
+        "source_sheet": {
+          "file_name": "Step 7.jpg",
+          "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+          "dimensions": [
+            30664,
+            7084
+          ],
+          "provided_by": "user",
+          "received_at": "2026-11-30"
+        },
+        "source_crop_box_px": [
+          2692,
+          150,
+          4132,
+          3000
+        ],
+        "output_px": [
+          657,
+          1300
+        ],
+        "method": "built-in OpenAI imagegen edited the cropped screen; removed Lorem Ipsum and duplicate job chips, inserted only the four source-supplied questions, and left answers blank; reconstructed example screen."
+      },
+      "role": "four-questions-form",
+      "alt": "فرم چهار سؤال اساسی هدایت تحصیلی با پاسخ‌های خالی و بدون متن نمونه",
+      "caption": "نمونهٔ فرم چهار سؤال، بدون پاسخ دانش‌آموز"
     },
     {
-      "id": "screen-3"
+      "id": "screen-3",
+      "local_path": "site/assets/journey/chapter-01-step-07/mission-form-sheet.png",
+      "width": 657,
+      "height": 1300,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 7.jpg",
+        "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+        "dimensions": [
+          30664,
+          7084
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        9332,
+        150,
+        10772,
+        3000
+      ],
+      "review_status": "user_sheet_crop_reviewed",
+      "rendered_output_sha256": "737dc676389a03b6e471fc3c14755fe46714a89084ff62b86dab607a0f675b24",
+      "role": "mission-form",
+      "alt": "فرم خالی مأموریت و چشم‌انداز در طرح اپ نوراتو",
+      "caption": "نمای فرم تدوین مأموریت و چشم‌انداز"
     }
   ],
-  "pdf_revision": 1,
+  "pdf_revision": 3,
   "print_stylesheet": "journey-card-dense.css",
   "paths": {
     "web": "site/chapter-01-step-07.html",
     "print_source": "site/print/chapter-01-step-07.html",
     "pdf": "output/pdf/chapter-01-step-07.pdf"
   },
-  "content_status": "ready_with_requested_image_placeholders"
+  "content_status": "ready",
+  "notes": [
+    "2026-11-30: selected a destination video, four-question form and mission form. The four-question screen was edited with imagegen to remove Lorem Ipsum and repeated career chips and to show exactly the four questions supplied in this step, with blank responses; no student answers were invented. It is a reconstructed design example, not a live app screen.",
+    "2026-11-30: cropped only the video thumbnail area from Step 7.jpg; excluded the blue banner because it contained incorrect sample text. A generated replacement was rejected because it changed the original composition. This crop is a design example, not a live screen."
+  ],
+  "crop_manifest": {
+    "destination-video": {
+      "source_sheet": {
+        "file_name": "Step 7.jpg",
+        "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+        "dimensions": [
+          30664,
+          7084
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        660,
+        1150,
+        2100,
+        1930
+      ],
+      "output_px": [
+        720,
+        390
+      ],
+      "method": "direct rectangular crop from the user sheet, excluding the blue banner with incorrect sample text; Lanczos downsampling"
+    },
+    "four-questions-form": {
+      "source_sheet": {
+        "file_name": "Step 7.jpg",
+        "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+        "dimensions": [
+          30664,
+          7084
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2692,
+        150,
+        4132,
+        3000
+      ],
+      "output_px": [
+        657,
+        1300
+      ],
+      "method": "built-in OpenAI imagegen edited the cropped screen; removed Lorem Ipsum and duplicate job chips, inserted only the four source-supplied questions, and left answers blank; reconstructed example screen."
+    },
+    "mission-form": {
+      "source_sheet": {
+        "file_name": "Step 7.jpg",
+        "sha256": "a232bbc36a638b912df7375e3ff557d7131c5e223ca2736ed1a147627663c793",
+        "dimensions": [
+          30664,
+          7084
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        9332,
+        150,
+        10772,
+        3000
+      ],
+      "output_px": [
+        657,
+        1300
+      ],
+      "method": "rectangular crop of user-provided sheet; Lanczos downsampling, no text reconstruction"
+    }
+  }
 }

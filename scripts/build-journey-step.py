@@ -41,8 +41,7 @@ elif '؛ ' in title:
     title = f'{first}؛ <span>{second}</span>'
 chapter_label = escape(data['chapter']['label'])
 step_label = escape(data['step']['label'])
-counselor = data.get('counselor_use') or data.get('counselor_placeholder')
-assert counselor, 'Missing counselor content requires an explicitly authorized placeholder.'
+counselor = data.get('counselor_use')
 
 def substitute(pattern, replacement, text):
     result, count = re.subn(pattern, lambda match: replacement(match) if callable(replacement) else replacement,
@@ -90,6 +89,11 @@ if not args.print_only:
     web = web.replace('دو تجربه برای برداشتن اولین قدم در ماجراجویی تحصیلی.',
                       f'{count_label} فعالیت برای {step_label} ماجراجویی تحصیلی.')
     for class_name, key in [('purpose', 'purpose'), ('result', 'output'), ('achievement', 'achievement'), ('counselor', None)]:
+        if key is None and not counselor:
+            web = substitute(r'<aside class="counselor".*?</aside>', '', web)
+            web = substitute(r'<a href="#counselor-title".*?</a>', '', web)
+            web = web.replace('</head>', '<style>.section-nav{grid-template-columns:repeat(3,minmax(0,1fr))}</style>\n</head>')
+            continue
         value = counselor if key is None else data[key]
         web = substitute(rf'(<(?:section|aside) class="{class_name}".*?<p>).*?(</p>)',
                          lambda m, value=value: m[1] + copy_html(value) + m[2], web)
@@ -107,6 +111,9 @@ items = ''.join(f'<li><span class="number" aria-hidden="true">{digits(n)}</span>
                 for n, a in enumerate(data['activities'], 1))
 printed = substitute(r'<ol>.*?</ol>', f'<ol>{items}</ol>', printed)
 for class_name, key in [('purpose', 'purpose'), ('output', 'output'), ('achievement', 'achievement'), ('counselor', None)]:
+    if key is None and not counselor:
+        printed = substitute(r'<aside class="counselor".*?</aside>', '', printed)
+        continue
     value = counselor if key is None else data[key]
     printed = substitute(rf'(<(?:section|div|aside) class="{class_name}".*?<p>).*?(</p>)',
                          lambda m, value=value: m[1] + copy_html(value) + m[2], printed)

@@ -1,0 +1,72 @@
+{
+  "step": "chapter-01-step-08",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "navBottom": 568,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "overflow": false,
+      "navBottom": 640,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "overflow": false,
+      "navBottom": 667,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "navBottom": 844,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "navBottom": 932,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 600,
+      "height": 1000,
+      "overflow": false,
+      "navBottom": 1000,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 850,
+      "height": 1000,
+      "overflow": false,
+      "navBottom": 697.390625,
+      "navItems": 3,
+      "counselor": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "navBottom": 767.390625,
+      "navItems": 3,
+      "counselor": false
+    }
+  ],
+  "text": "complete",
+  "navigation": "3 targets passed",
+  "errors": []
+}

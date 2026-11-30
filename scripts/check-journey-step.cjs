@@ -54,7 +54,7 @@ const data = JSON.parse(fs.readFileSync(path.join(root, `content/${stepId}.json`
         fs.writeFileSync(path.join(output, `web-${width}.png`), Buffer.from(screenshot.data, 'base64'));
       }
     }
-    const paragraphs = data.activities.flatMap(a => [a.body,...(a.questions||[])]).concat(data.purpose, data.output, data.achievement, data.counselor_use || data.counselor_placeholder).flat();
+    const paragraphs = data.activities.flatMap(a => [a.body,...(a.questions||[])]).concat(data.purpose, data.output, data.achievement, data.counselor_use || []).flat();
     const text = await evaluate('document.body.innerText');
     assert.ok(paragraphs.every(paragraph => text.includes(paragraph)));
     results.checks.paragraphs = 'all supplied paragraphs present verbatim';
@@ -79,13 +79,16 @@ const data = JSON.parse(fs.readFileSync(path.join(root, `content/${stepId}.json`
       assert.ok(Math.abs(await evaluate('scrollY') - before) < 2);
     }
     results.checks.imageViewer = imageSelectors.length ? `all ${imageSelectors.length} images: touch open, Escape close, focus/scroll restored` : 'not applicable: gray placeholders requested';
-    for (const hash of ['#activities-title','#purpose-title','#output-title','#counselor-title']) {
+    const destinations = ['#activities-title','#purpose-title','#output-title', ...(data.counselor_use ? ['#counselor-title'] : [])];
+    assert.equal(await evaluate('document.querySelectorAll(".section-nav a").length'), destinations.length);
+    assert.equal(await evaluate('!!document.querySelector(".counselor")'), !!data.counselor_use);
+    for (const hash of destinations) {
       await evaluate(`document.querySelector('.section-nav a[href="${hash}"]').click()`);
       await wait(1100);
       assert.equal(await evaluate('document.querySelector(".section-nav [aria-current]").hash'), hash);
       assert.ok(await evaluate(`document.querySelector('${hash}').getBoundingClientRect().top>=document.querySelector('.section-nav').getBoundingClientRect().bottom-2`));
     }
-    results.checks.navigation = 'four destinations active and not hidden under sticky bar';
+    results.checks.navigation = `${destinations.length} destinations active and not hidden under sticky bar`;
     await call('Emulation.setEmulatedMedia', { features:[{name:'prefers-reduced-motion',value:'reduce'}] });
     await evaluate('document.querySelector(".section-nav a").click()');
     await wait(80);

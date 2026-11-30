@@ -125,13 +125,12 @@
     "print_scan_test": "not_run"
   },
   "template_version": "1.0",
-  "content_status": "counselor_content_pending",
-  "pdf_revision": 1,
+  "content_status": "ready",
+  "pdf_revision": 2,
   "notes": [
     "Intro, activity headings and takeaways are presentation summaries of the supplied text. Original activity paragraphs, purpose, output and achievement are preserved verbatim.",
-    "Counselor placeholder explicitly requested by the user; substantive content remains null.",
-    "Screenshots are Figma design screens, not live app captures. The final question contains a first-name salutation in the design."
+    "Screenshots are Figma design screens, not live app captures. The final question contains a first-name salutation in the design.",
+    "2026-11-30: user revoked counselor placeholder; no counselor section or navigation item when source counselor text is absent."
   ],
-  "counselor_placeholder": "متن این بخش بعداً تکمیل می‌شود.",
   "print_stylesheet": "journey-card-compact.css"
 }

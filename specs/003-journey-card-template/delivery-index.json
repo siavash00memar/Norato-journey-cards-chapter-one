@@ -77,9 +77,9 @@
       "preview_path": "/output/pdf/chapter-01-step-02-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 1,
+      "pdf_revision": 2,
       "publication_status": "local_only",
-      "content_status": "counselor_content_pending",
+      "content_status": "ready",
       "counselor_content": "user_requested_placeholder_pending_text",
       "figma_sources": [
         {
@@ -158,15 +158,19 @@
       "checks": {
         "web_viewports": "8 digitally checked",
         "image_viewer": "all four touch-tested in emulation",
-        "navigation": "four destinations and reduced motion checked",
+        "navigation": "3 destinations checked at 8 viewports",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
         "pdf_paragraphs": "six supplied paragraphs plus one authorized placeholder complete",
-        "pdf_render": "visually_checked",
+        "pdf_render": "visually_checked_after_counselor_removal",
         "physical_print": "not_run",
         "public_access": "not_run",
         "text_zoom_200_percent": "not_run"
-      }
+      },
+      "counselor_status": "omitted_no_source_text",
+      "notes": [
+        "2026-11-30 user instruction: omit missing counselor section, including navigation and PDF; no substitute copy."
+      ]
     },
     {
       "id": "chapter-01-step-03",
@@ -734,7 +738,7 @@
       "preview_path": "/output/pdf/chapter-01-step-08-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 1,
+      "pdf_revision": 2,
       "publication_status": "local_only",
       "content_status": "ready_with_requested_image_placeholders",
       "confirmed_figma_source": {
@@ -756,10 +760,10 @@
       "checks": {
         "web_viewports": "8 digitally checked",
         "image_viewer": "not applicable: user requested non-interactive gray placeholders",
-        "navigation": "four destinations and reduced motion checked",
+        "navigation": "3 destinations checked at 8 viewports",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
-        "pdf_render": "visually_checked",
+        "pdf_render": "visually_checked_after_counselor_removal",
         "physical_print": "not_run",
         "public_access": "not_run",
         "text_zoom_200_percent": "not_run"
@@ -767,8 +771,9 @@
       "notes": [
         "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
         "All supplied educational copy retained; introductions and activity headings added for navigation.",
-        "Counselor text was not supplied; section retained as a visibly incomplete placeholder, following prior user preference."
-      ]
+        "2026-11-30 user instruction: omit missing counselor section, including navigation and PDF; no substitute copy."
+      ],
+      "counselor_status": "omitted_no_source_text"
     },
     {
       "id": "chapter-01-step-09",

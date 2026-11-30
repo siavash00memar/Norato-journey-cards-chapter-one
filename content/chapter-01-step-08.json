@@ -29,7 +29,6 @@
   "output": "آشنایی بیشتر با رشته‌های تحصیلی انتخابی و شناخت روش‌های ساده برای کسب اطلاعات تکمیلی درباره رشته‌ها و مشاغل.",
   "achievement": "تقویت روحیه جست‌وجوگری و مسئولیت‌پذیری دانش‌آموز در شناخت مسیر آینده و افزایش تمایل او به تحقیق و پرس‌وجوی مستقل درباره رشته‌ها و مشاغل.",
   "counselor_use": null,
-  "counselor_placeholder": "متن این بخش بعداً تکمیل می‌شود.",
   "confirmed_figma_source": {
     "step": 8,
     "node_id": "5013:2675",
@@ -56,12 +55,15 @@
       "id": "screen-2"
     }
   ],
-  "pdf_revision": 1,
+  "pdf_revision": 2,
   "print_stylesheet": "journey-card-compact.css",
   "paths": {
     "web": "site/chapter-01-step-08.html",
     "print_source": "site/print/chapter-01-step-08.html",
     "pdf": "output/pdf/chapter-01-step-08.pdf"
   },
-  "content_status": "ready_with_requested_image_placeholders"
+  "content_status": "ready_with_requested_image_placeholders",
+  "notes": [
+    "2026-11-30: user revoked counselor placeholder; no counselor section or navigation item when source counselor text is absent."
+  ]
 }

@@ -1,0 +1,39 @@
+{
+  "step": "chapter-01-step-05",
+  "source": {
+    "file_name": "Step 5.jpg",
+    "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
+    "dimensions": [
+      18868,
+      4748
+    ],
+    "provided_by": "user",
+    "received_at": "2026-11-30",
+    "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
+  },
+  "crops": {
+    "family": [
+      4588,
+      688,
+      6028,
+      3288
+    ],
+    "family-rating": [
+      11944,
+      1576,
+      13248,
+      2220
+    ],
+    "bowling-pingpong": [
+      14092,
+      688,
+      15532,
+      3288
+    ]
+  },
+  "coordinates": "[left,top,right,bottom], original sheet pixels",
+  "output_max_size": [
+    720,
+    1300
+  ]
+}

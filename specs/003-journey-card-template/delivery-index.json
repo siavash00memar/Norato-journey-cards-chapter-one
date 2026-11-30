@@ -488,7 +488,7 @@
       "pdf_public_url": null,
       "pdf_revision": 2,
       "publication_status": "local_only",
-      "content_status": "ready_with_requested_image_placeholders",
+      "content_status": "ready",
       "figma_sources": [
         {
           "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4219-14986",
@@ -503,44 +503,95 @@
         {
           "id": "family",
           "role": "family",
-          "local_path": "site/assets/journey/chapter-01-step-05/family.png",
+          "local_path": "site/assets/journey/chapter-01-step-05/family-sheet.png",
           "alt": "نمای تصویرسازی یک خانواده در طرح اپ نوراتو، نه عکس یک خانوادهٔ واقعی",
           "caption": "نمای خانواده در طرح اپ",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-24284",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4256:24284",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-29",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 5.jpg",
+            "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
+            "dimensions": [
+              18868,
+              4748
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
+          },
+          "source_crop_box_px": [
+            4588,
+            688,
+            6028,
+            3288
+          ]
         },
         {
           "id": "family-rating",
           "role": "family-rating",
-          "local_path": "site/assets/journey/chapter-01-step-05/family-rating.png",
-          "alt": "بخش پرسش و امتیازدهی دربارهٔ همراهی والدین در طرح اپ نوراتو",
-          "caption": "نمای پرسش همراهی خانواده در طرح اپ",
+          "local_path": "site/assets/journey/chapter-01-step-05/family-rating-sheet.png",
+          "alt": "نمونهٔ سؤال همراهی والدین با شغل ترشی‌فروشی در طرح اپ، با امتیاز خالی و بدون عکس افراد",
+          "caption": "نمونهٔ پرسش همراهی خانواده در طرح اپ",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5415-1699",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "5415:1699",
-          "width": 360,
-          "height": 166,
-          "exported_at": "2026-11-29",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 356,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 5.jpg",
+            "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
+            "dimensions": [
+              18868,
+              4748
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
+          },
+          "source_crop_box_px": [
+            11944,
+            1576,
+            13248,
+            2220
+          ]
         },
         {
           "id": "bowling-pingpong",
           "role": "bowling-pingpong",
-          "local_path": "site/assets/journey/chapter-01-step-05/bowling-pingpong.png",
+          "local_path": "site/assets/journey/chapter-01-step-05/bowling-pingpong-sheet.png",
           "alt": "صفحهٔ ویدیوی پینگ‌پنگ یا بولینگ در طرح اپ نوراتو",
           "caption": "نمای ویدیوی بولینگ و پینگ‌پنگ",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-31061",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4256:31061",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-29",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 5.jpg",
+            "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
+            "dimensions": [
+              18868,
+              4748
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
+          },
+          "source_crop_box_px": [
+            14092,
+            688,
+            15532,
+            3288
+          ]
         }
       ],
       "qr": {
@@ -553,27 +604,32 @@
       },
       "checks": {
         "web_viewports": "8 digitally checked",
-        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "image_viewer": "4 placements: touch open, Escape close, focus and scroll restored",
         "navigation": "four destinations and reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
         "pdf_render": "visually_checked",
         "physical_print": "not_run",
         "public_access": "not_run",
-        "text_zoom_200_percent": "not_run"
+        "text_zoom_200_percent": "not_run",
+        "web_render": "mobile and desktop captured; mobile visually reviewed"
       },
       "notes": [
-        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
-        "All supplied educational copy retained; introductions and activity headings added for navigation."
+        "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
+        "User-provided step number takes precedence over different Figma section numbering. Screenshots depict the design, not a live app.",
+        "Family image is the illustration already present in Figma; unrelated real-person sample photos were excluded. Rating image exports the original question group without photos.",
+        "The supplied research reference is preserved as supplied content, not presented as independently verified; no study citation or stronger causal claim is invented.",
+        "First activity uses the family illustration, not a mislabeled key-lock video thumbnail.",
+        "2026-11-30: images cropped from user-provided Step 5.jpg. Family illustration and bowling/ping-pong video selected. Rating crop includes only the sample question and empty stars, excludes underlying real-person sample photo, and is explicitly captioned as an example. Unrelated key-lock video, photo-upload UI, and sample personal photos are excluded. Source research claim is preserved, not independently verified."
       ],
       "confirmed_figma_source": {
         "step": 5,
         "node_id": "7339:20342",
         "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=7339-20342",
-        "status": "user_corrected_source_pending_visual_verification"
+        "status": "matched_to_user_supplied_step_05_sheet"
       },
-      "image_mode": "placeholder"
+      "image_mode": "screenshots"
     },
     {
       "id": "chapter-01-step-06",

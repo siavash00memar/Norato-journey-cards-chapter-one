@@ -1,0 +1,39 @@
+{
+  "step": "chapter-01-step-03",
+  "source": {
+    "file_name": "Step 3.jpg",
+    "sha256": "a098cc7226a20442f787d7127eaee6d460aa141625733703f58d269dff4ac28b",
+    "dimensions": [
+      31098,
+      8256
+    ],
+    "provided_by": "user",
+    "received_at": "2026-11-30",
+    "method": "lossless rectangular crop of user sheet; downsampled with Lanczos; no content reconstruction"
+  },
+  "crops": {
+    "key-lock": [
+      1626,
+      400,
+      3066,
+      3000
+    ],
+    "holland-chart": [
+      9698,
+      900,
+      10898,
+      1870
+    ],
+    "scientific-fortune": [
+      16022,
+      400,
+      17462,
+      3000
+    ]
+  },
+  "coordinates": "[left,top,right,bottom], original sheet pixels",
+  "output_max_size": [
+    720,
+    1300
+  ]
+}

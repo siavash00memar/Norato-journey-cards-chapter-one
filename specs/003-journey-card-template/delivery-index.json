@@ -3,7 +3,7 @@
   "template_version": "1.0",
   "public_base_url": null,
   "public_base_url_status": "user_will_provide_later",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "qr_sheet": {
     "status": "pending_public_url",
     "paper": "A4 portrait",
@@ -181,7 +181,7 @@
       "pdf_public_url": null,
       "pdf_revision": 2,
       "publication_status": "local_only",
-      "content_status": "ready_with_requested_image_placeholders",
+      "content_status": "ready",
       "figma_sources": [
         {
           "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
@@ -196,44 +196,95 @@
         {
           "id": "key-lock",
           "role": "key-lock",
-          "local_path": "site/assets/journey/chapter-01-step-03/key-lock.png",
+          "local_path": "site/assets/journey/chapter-01-step-03/key-lock-sheet.png",
           "alt": "نمای ویدیوی کدام قفل، کدام کلید در طرح اپ نوراتو",
           "caption": "نمای ویدیوی کلید و قفل",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-11193",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4007:11193",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-25",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 3.jpg",
+            "sha256": "a098cc7226a20442f787d7127eaee6d460aa141625733703f58d269dff4ac28b",
+            "dimensions": [
+              31098,
+              8256
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "lossless rectangular crop of user sheet; downsampled with Lanczos; no content reconstruction"
+          },
+          "source_crop_box_px": [
+            1626,
+            400,
+            3066,
+            3000
+          ]
         },
         {
           "id": "holland-chart",
           "role": "holland-chart",
-          "local_path": "site/assets/journey/chapter-01-step-03/holland-chart.png",
+          "local_path": "site/assets/journey/chapter-01-step-03/holland-chart-sheet.png",
           "alt": "نمودار شش زمینهٔ علاقهٔ هالند در طرح اپ؛ بدون نتیجهٔ شخصی",
           "caption": "نمای شش زمینهٔ هالند در طرح اپ",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4012-14851",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4012:14851",
-          "width": 272,
-          "height": 221,
-          "exported_at": "2026-11-25",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 582,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 3.jpg",
+            "sha256": "a098cc7226a20442f787d7127eaee6d460aa141625733703f58d269dff4ac28b",
+            "dimensions": [
+              31098,
+              8256
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "lossless rectangular crop of user sheet; downsampled with Lanczos; no content reconstruction"
+          },
+          "source_crop_box_px": [
+            9698,
+            900,
+            10898,
+            1870
+          ]
         },
         {
           "id": "scientific-fortune",
           "role": "scientific-fortune",
-          "local_path": "site/assets/journey/chapter-01-step-03/scientific-fortune.png",
+          "local_path": "site/assets/journey/chapter-01-step-03/scientific-fortune-sheet.png",
           "alt": "نمای ویدیوی طالع‌بینی علمی در طرح اپ نوراتو",
           "caption": "نمای ویدیوی طالع‌بینی علمی",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4131-761",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4131:761",
-          "width": 360,
-          "height": 650,
-          "exported_at": "2026-11-25",
-          "review_status": "visually_reviewed"
+          "width": 720,
+          "height": 1300,
+          "exported_at": "2026-11-30",
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "source_sheet": {
+            "file_name": "Step 3.jpg",
+            "sha256": "a098cc7226a20442f787d7127eaee6d460aa141625733703f58d269dff4ac28b",
+            "dimensions": [
+              31098,
+              8256
+            ],
+            "provided_by": "user",
+            "received_at": "2026-11-30",
+            "method": "lossless rectangular crop of user sheet; downsampled with Lanczos; no content reconstruction"
+          },
+          "source_crop_box_px": [
+            16022,
+            400,
+            17462,
+            3000
+          ]
         }
       ],
       "qr": {
@@ -246,26 +297,28 @@
       },
       "checks": {
         "web_viewports": "8 digitally checked",
-        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
+        "image_viewer": "4 placements: touch open, Escape close, focus and scroll restored",
         "navigation": "four destinations and reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
         "pdf_render": "visually_checked",
         "physical_print": "not_run",
         "public_access": "not_run",
-        "text_zoom_200_percent": "not_run"
+        "text_zoom_200_percent": "not_run",
+        "web_render": "mobile and desktop captured; mobile visually reviewed"
       },
       "confirmed_figma_source": {
         "step": 3,
         "node_id": "4007:9792",
         "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4007-9792",
-        "status": "user_corrected_source_pending_visual_verification"
+        "status": "matched_to_user_supplied_step_03_sheet"
       },
-      "image_mode": "placeholder",
+      "image_mode": "screenshots",
       "notes": [
-        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
-        "All supplied educational copy retained; introductions and activity headings added for navigation."
+        "The Holland introduction contains placeholder text and full results contain Lorem Ipsum. Only the actual six-category chart group is used, explicitly as a design diagram without personal results.",
+        "Intro, activity headings and takeaways are presentation summaries. All seven supplied educational paragraphs are preserved verbatim.",
+        "2026-11-30: user supplied Step 3.jpg replaces prior image sources. Only the key-lock video, six-category empty chart, and scientific-fortune video are cropped. Lorem Ipsum questions, sample EAI results, repeated jobs, feedback dialogs and illustration prompts are excluded. Hero intentionally reuses the relevant key-lock video; the Holland portrait with draft label is not used."
       ]
     },
     {

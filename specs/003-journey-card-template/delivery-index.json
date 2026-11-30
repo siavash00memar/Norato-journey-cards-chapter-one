@@ -1775,6 +1775,79 @@
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد.",
         "چهارخانهٔ جوهری بدون نمونه‌ویژگی یا تفسیر تکمیلی نگه داشته شد."
       ]
+    },
+    {
+      "id": "chapter-02-step-09",
+      "chapter": 2,
+      "step": 9,
+      "title": "تجربه غرقگی؛ کشف علاقه از مسیر تجربه",
+      "web_path": "/site/chapter-02-step-09.html",
+      "pdf_path": "/output/pdf/chapter-02-step-09.pdf",
+      "print_source_path": "/site/print/chapter-02-step-09.html",
+      "preview_path": "/output/pdf/chapter-02-step-09-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready",
+      "confirmed_figma_source": null,
+      "image_mode": "user_sheet_crops",
+      "counselor_content": "included_from_source",
+      "figma_sources": [],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "activity",
+          "path": "site/assets/journey/chapter-02-step-09/project-experience.jpg",
+          "alt": "تصویر محیط فعالیت از شیت قدم",
+          "caption": "تصویر محیط فعالیت از شیت قدم",
+          "source_sheet": "Step 9.jpg",
+          "source_sha256": "0e99b5ce6e0e71e211de89fcffbb7fcf7a4827554d711ce2c0e88b6798e7eeda",
+          "source_crop_box_px": [
+            686,
+            1180,
+            2113,
+            3567
+          ],
+          "post_edit_crop_px": [
+            20,
+            155,
+            500,
+            720
+          ],
+          "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+          "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+        }
+      ],
+      "crop_manifest_path": "/content/chapter-02-step-09.json#crop_manifest",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "1 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
+        "user_test": "not_run",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      },
+      "notes": [
+        "دامنه عمومی هنوز از سوی کاربر تعیین نشده؛ QR نهایی ساخته نشده است.",
+        "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
+        "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد.",
+        "پرسش بازتابی گذر زمان به‌صورت خنثی و مطابق موضوع ورودی تنظیم شد؛ این پرسش‌ها آزمون استاندارد معرفی نمی‌شوند."
+      ]
     }
   ]
 }

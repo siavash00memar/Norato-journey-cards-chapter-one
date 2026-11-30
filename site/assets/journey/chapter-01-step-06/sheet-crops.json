@@ -1,0 +1,74 @@
+{
+  "step": "chapter-01-step-06",
+  "crops": {
+    "video": {
+      "source_sheet": {
+        "file_name": "Step 6.jpg",
+        "sha256": "6f2d096c8496b8a89be7dc14aa113d2e0dc55188a7726b66cb33276754333dfb",
+        "dimensions": [
+          30664,
+          4588
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        660,
+        200,
+        2100,
+        2800
+      ],
+      "output_px": [
+        720,
+        1300
+      ],
+      "crop_method": "rectangular sheet crop with Lanczos downsampling"
+    },
+    "experience-form": {
+      "source_sheet": {
+        "file_name": "Step 6.jpg",
+        "sha256": "6f2d096c8496b8a89be7dc14aa113d2e0dc55188a7726b66cb33276754333dfb",
+        "dimensions": [
+          30664,
+          4588
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2692,
+        300,
+        4132,
+        3100
+      ],
+      "output_px": [
+        668,
+        1300
+      ],
+      "crop_method": "sheet crop edited using built-in OpenAI imagegen; text removed/replaced; reconstructed design example, then resampled"
+    },
+    "story-output": {
+      "source_sheet": {
+        "file_name": "Step 6.jpg",
+        "sha256": "6f2d096c8496b8a89be7dc14aa113d2e0dc55188a7726b66cb33276754333dfb",
+        "dimensions": [
+          30664,
+          4588
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        6112,
+        300,
+        7552,
+        3100
+      ],
+      "output_px": [
+        668,
+        1300
+      ],
+      "crop_method": "sheet crop edited using built-in OpenAI imagegen; text removed/replaced; reconstructed design example, then resampled"
+    }
+  }
+}

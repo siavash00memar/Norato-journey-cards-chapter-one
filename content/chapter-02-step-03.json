@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-03",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 3,
+    "label": "قدم ۳"
+  },
+  "title": "شناخت سبک‌های ارتباطی",
+  "intro": "اهمیت روابط و مهارت‌های ارتباطی در زندگی شخصی و آینده شغلی دانش‌آموز روشن می‌شود.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "آشنایی با اهمیت روابط انسانی",
+      "body": [
+        "دانش‌آموز ابتدا با یافته‌های یک پژوهش ۸۰ساله دانشگاه هاروارد درباره نقش کیفیت روابط انسانی در سلامت و رضایت از زندگی آشنا می‌شود. این محتوا اهمیت روابط و مهارت‌های ارتباطی را در زندگی شخصی و آینده شغلی دانش‌آموز روشن می‌کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "شناخت سبک‌های ارتباطی",
+      "body": [
+        "سپس دانش‌آموز با انجام آزمون سبک‌های ارتباطی، درصد هر یک از سبک‌ها و سبک غالب خود را مشاهده می‌کند و با پیشنهادهایی برای بهبود شیوه ارتباطی خود آشنا می‌شود."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-3",
+      "title": "تمرین و بهبود شیوه ارتباطی",
+      "body": [
+        "در ادامه، با انجام تمرین‌های مرتبط با سبک‌های ارتباطی، فرصت پیدا می‌کند درباره نحوه تعامل خود با دیگران تأمل کند و راهکارهایی برای بهبود آن بیاموزد."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز اهمیت کیفیت روابط انسانی را درک کند، سبک ارتباطی خود را بهتر بشناسد و متوجه شود که شیوه ارتباط با دیگران قابل یادگیری و بهبود است.",
+    "همچنین با شناخت تفاوت‌های ارتباطی افراد، برای یادگیری مهارت‌های گفت‌وگوی مؤثر در قدم بعدی آماده شود."
+  ],
+  "output": [
+    "نتیجه آزمون سبک‌های ارتباطی",
+    "دریافت پیشنهادهایی برای بهبود سبک ارتباطی",
+    "انجام تمرین‌های مرتبط با سبک‌های ارتباطی"
+  ],
+  "achievement": [
+    "شناخت بهتر سبک ارتباطی خود، آگاهی از نقاط قوت و زمینه‌های قابل بهبود در تعامل با دیگران و درک اهمیت مهارت‌های ارتباطی در زندگی شخصی و شغلی."
+  ],
+  "counselor_use": [
+    "نتایج آزمون سبک‌های ارتباطی به مشاور کمک می‌کند شیوه تعامل دانش‌آموز با دیگران را بهتر بشناسد و درباره نقاط قوت و زمینه‌های قابل بهبود در روابط او گفت‌وگو کند.",
+    "این شناخت می‌تواند در بررسی نحوه بیان خواسته‌ها، تعامل با خانواده و مواجهه با اختلاف‌نظرها در تصمیم‌گیری‌های تحصیلی کاربرد داشته باشد."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-03/communication-styles.png",
+      "width": 402,
+      "height": 190,
+      "role": "types",
+      "alt": "نمادهای چهار سبک",
+      "caption": "نمادهای چهار سبک؛ درصد، برچسب و نتیجه نمونه بریده شده",
+      "source_sheet": {
+        "file_name": "Step 3.jpg",
+        "sha256": "0ea3d2bef13248a7bf515ff9a7a99a11caedc1bd49bd1dc32a69a06865a705df",
+        "dimensions": [
+          32768,
+          7780
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        11379,
+        387,
+        12571,
+        2681
+      ],
+      "post_edit_crop_px": [
+        38,
+        195,
+        440,
+        385
+      ],
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable",
+      "crop_method": "Direct crop from user-provided sheet, refined to isolate relevant visual."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-summary.css",
+  "paths": {
+    "web": "site/chapter-02-step-03.html",
+    "print_source": "site/print/chapter-02-step-03.html",
+    "pdf": "output/pdf/chapter-02-step-03.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-03/communication-styles.png",
+      "source_sheet": "Step 3.jpg",
+      "source_sha256": "0ea3d2bef13248a7bf515ff9a7a99a11caedc1bd49bd1dc32a69a06865a705df",
+      "source_crop_box_px": [
+        11379,
+        387,
+        12571,
+        2681
+      ],
+      "post_edit_crop_px": [
+        38,
+        195,
+        440,
+        385
+      ],
+      "output_dimensions_px": [
+        402,
+        190
+      ],
+      "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+    }
+  ]
+}

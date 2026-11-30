@@ -1319,6 +1319,78 @@
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد.",
         "نتیجهٔ DISC در تصویر مکمل به‌صورت نمودار خالی نمایش داده می‌شود؛ هیچ امتیاز، برچسب تفسیری یا نتیجهٔ فردی ساخته نشده است."
       ]
+    },
+    {
+      "id": "chapter-02-step-03",
+      "chapter": 2,
+      "step": 3,
+      "title": "شناخت سبک‌های ارتباطی",
+      "web_path": "/site/chapter-02-step-03.html",
+      "pdf_path": "/output/pdf/chapter-02-step-03.pdf",
+      "print_source_path": "/site/print/chapter-02-step-03.html",
+      "preview_path": "/output/pdf/chapter-02-step-03-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready",
+      "confirmed_figma_source": null,
+      "image_mode": "user_sheet_crops",
+      "counselor_content": "included_from_source",
+      "figma_sources": [],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "types",
+          "path": "site/assets/journey/chapter-02-step-03/communication-styles.png",
+          "alt": "نمادهای چهار سبک",
+          "caption": "نمادهای چهار سبک؛ درصد، برچسب و نتیجه نمونه بریده شده",
+          "source_sheet": "Step 3.jpg",
+          "source_sha256": "0ea3d2bef13248a7bf515ff9a7a99a11caedc1bd49bd1dc32a69a06865a705df",
+          "source_crop_box_px": [
+            11379,
+            387,
+            12571,
+            2681
+          ],
+          "post_edit_crop_px": [
+            38,
+            195,
+            440,
+            385
+          ],
+          "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+          "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+        }
+      ],
+      "crop_manifest_path": "/content/chapter-02-step-03.json#crop_manifest",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "1 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
+        "user_test": "not_run",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      },
+      "notes": [
+        "دامنه عمومی هنوز از سوی کاربر تعیین نشده؛ QR نهایی ساخته نشده است.",
+        "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
+        "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
+      ]
     }
   ]
 }

@@ -1874,5 +1874,48 @@
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
       ]
     }
+  ],
+  "chapter_audits": [
+    {
+      "chapter": 1,
+      "status": "reviewed_and_pushed",
+      "date": "2026-11-30",
+      "scope": "steps 03–11 image audit follow-up",
+      "notes": [
+        "All steps had at least one relevant image; added a clean recommendation screen for step 08 and an empty grade-entry screen for step 09.",
+        "Removed sample career picks from step 04; replaced the unrelated sample occupation in step 05; selected step 09 empty-state form instead of screens with sample scores.",
+        "Step 08 screenshots containing the unrelated sample occupation and step 09 screenshots with entered sample scores were excluded.",
+        "Two image edits are explicitly recorded as revised design examples and not live student data."
+      ],
+      "commits": [
+        "2462d3a",
+        "92555d5",
+        "658f806",
+        "61a7011"
+      ],
+      "unrun": [
+        "200% text zoom",
+        "physical print",
+        "user test"
+      ]
+    },
+    {
+      "chapter": 2,
+      "status": "complete_and_pushed",
+      "date": "2026-11-30",
+      "steps": 10,
+      "notes": [
+        "Ten mobile-first web pages and ten independent A5 one-page PDFs are available locally.",
+        "Step 02 supplemental DISC chart contains no score or individual result; its empty state is labelled as a design frame.",
+        "No Figma links were provided for chapter 02; source sheets are recorded with hashes and crop manifests.",
+        "No QR was made because the public base URL is still pending."
+      ],
+      "unrun": [
+        "200% text zoom",
+        "physical print",
+        "user test",
+        "public access and QR scans"
+      ]
+    }
   ]
 }

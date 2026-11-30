@@ -16,7 +16,7 @@
       "id": "activity-1",
       "title": "ثبت نمرات به تفکیک نوع آزمون",
       "body": "دانش‌آموز در این قدم، نمرات تحصیلی خود را ثبت می‌کند. او ابتدا نوع آزمون را از میان آزمون‌های کلاسی، میان‌ترم، پایان‌ترم یا گزینه‌دو مشخص کرده و سپس نمرات مربوط به آن را وارد می‌کند.",
-      "screenshot_id": "screen-1"
+      "screenshot_id": "screen-2"
     },
     {
       "id": "activity-2",
@@ -75,9 +75,41 @@
       "role": "student-studying-without-sample-grade",
       "alt": "تصویر همراه ثبت و بررسی عملکرد تحصیلی",
       "caption": "تصویر همراه ثبت و بررسی عملکرد تحصیلی"
+    },
+    {
+      "id": "screen-2",
+      "role": "empty-grade-entry-screen",
+      "local_path": "site/assets/journey/chapter-01-step-09/grade-entry-empty.png",
+      "alt": "فرم انتخاب درس برای ثبت نمره؛ بدون نمره یا آزمون ثبت‌شده",
+      "caption": "فرم خالی انتخاب درس برای ثبت نمره",
+      "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
+      "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+      "node_id": "5018:1699",
+      "width": 1698,
+      "height": 2830,
+      "exported_at": "2026-11-30",
+      "review_status": "user_sheet_crop_reviewed_empty_form_no_sample_scores",
+      "source_sheet": {
+        "file_name": "Step 9.jpg",
+        "sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
+        "dimensions": [
+          17420,
+          5348
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        6217,
+        1493,
+        7915,
+        4323
+      ],
+      "crop_method": "Direct crop from user-provided sheet; blank course selection form and empty state; no sample scores or selected subjects retained.",
+      "rendered_output_sha256": "99e558076275693c53ab9111a811c20ef68172aaec7ad7cff8352e58d4d672a8"
     }
   ],
-  "pdf_revision": 2,
+  "pdf_revision": 3,
   "print_stylesheet": "journey-card-compact.css",
   "paths": {
     "web": "site/chapter-01-step-09.html",
@@ -108,9 +140,35 @@
         614
       ],
       "crop_method": "direct crop from the user-provided sheet; no in-image text or sample results retained"
+    },
+    "grade-entry-empty": {
+      "source_sheet": {
+        "file_name": "Step 9.jpg",
+        "sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
+        "dimensions": [
+          17420,
+          5348
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        6217,
+        1493,
+        7915,
+        4323
+      ],
+      "output_px": [
+        1698,
+        2830
+      ],
+      "crop_method": "Direct crop from user-provided sheet; blank course selection form and empty state; no sample scores or selected subjects retained.",
+      "review_status": "user_sheet_crop_reviewed_empty_form_no_sample_scores",
+      "rendered_output_sha256": "99e558076275693c53ab9111a811c20ef68172aaec7ad7cff8352e58d4d672a8"
     }
   },
   "notes": [
-    "2026-11-30: inspected Step 9.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+    "2026-11-30: inspected Step 9.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content.",
+    "فرم ثبت نمرهٔ خالی از شیت انتخاب شد؛ قاب‌های حاوی نمره‌های نمونه کنار گذاشته شدند."
   ]
 }

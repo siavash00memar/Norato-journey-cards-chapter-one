@@ -868,7 +868,7 @@
       "preview_path": "/output/pdf/chapter-01-step-09-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 2,
+      "pdf_revision": 3,
       "publication_status": "local_only",
       "content_status": "ready",
       "confirmed_figma_source": {
@@ -878,7 +878,7 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
         "status": "user_corrected_source_pending_visual_verification"
       },
-      "image_mode": "screenshots",
+      "image_mode": "user_sheet_crops_with_reviewed_edits",
       "qr": {
         "status": "pending_public_url",
         "encoded_url": null,
@@ -888,19 +888,22 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked; no horizontal overflow",
-        "image_viewer": "open/close/escape/focus/scroll restore checked",
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "2 placements: open, Escape, focus and scroll restored",
         "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
         "pdf_text": "complete; unclipped",
         "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
         "physical_print": "not_run",
-        "public_access": "not_run",
-        "text_zoom_200_percent": "not_run"
+        "public_access": "not_run"
       },
       "notes": [
-        "2026-11-30: inspected Step 9.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+        "2026-11-30: inspected Step 9.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content.",
+        "بازبینی شیت فصل اول: متن نمونهٔ نامرتبط از قاب‌ها حذف/کنار گذاشته شد؛ روش و هش محتوایی ثبت است.",
+        "فرم خالی ثبت نمره افزوده شد؛ هیچ نمره یا آزمون نمونه در قاب نیست."
       ],
       "figma_sources": [
         {
@@ -916,17 +919,40 @@
           "id": "screen-1",
           "role": "student-studying-without-sample-grade",
           "path": "site/assets/journey/chapter-01-step-09/grades-reflection.png",
+          "alt": "تصویر همراه ثبت و بررسی عملکرد تحصیلی",
+          "caption": "تصویر همراه ثبت و بررسی عملکرد تحصیلی",
           "source_sheet": "Step 9.jpg",
-          "source_sheet_sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
+          "source_sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
           "source_crop_box_px": [
             4565,
             1720,
             5480,
             2500
           ],
-          "review_status": "user_sheet_crop_reviewed_textless_crop"
+          "method": null,
+          "review_status": "user_sheet_crop_reviewed_textless_crop",
+          "rendered_output_sha256": "46ac941e3ccbb878ea9621b045072ac1dff4a50dd7795bcd40b21d046503aaaa"
+        },
+        {
+          "id": "screen-2",
+          "role": "empty-grade-entry-screen",
+          "path": "site/assets/journey/chapter-01-step-09/grade-entry-empty.png",
+          "alt": "فرم انتخاب درس برای ثبت نمره؛ بدون نمره یا آزمون ثبت‌شده",
+          "caption": "فرم خالی انتخاب درس برای ثبت نمره",
+          "source_sheet": "Step 9.jpg",
+          "source_sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
+          "source_crop_box_px": [
+            6217,
+            1493,
+            7915,
+            4323
+          ],
+          "method": "Direct crop from user-provided sheet; blank course selection form and empty state; no sample scores or selected subjects retained.",
+          "review_status": "user_sheet_crop_reviewed_empty_form_no_sample_scores",
+          "rendered_output_sha256": "99e558076275693c53ab9111a811c20ef68172aaec7ad7cff8352e58d4d672a8"
         }
-      ]
+      ],
+      "crop_manifest_path": "/content/chapter-01-step-09.json#crop_manifest"
     },
     {
       "id": "chapter-01-step-10",

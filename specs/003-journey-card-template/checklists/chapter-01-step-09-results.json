@@ -63,5 +63,29 @@
   "counselor": "included",
   "imageViewer": "2 placements: open, Escape, focus and scroll restored",
   "reducedMotion": "instant navigation",
-  "runtimeErrors": []
+  "runtimeErrors": [],
+  "pdf": {
+    "pages": 1,
+    "page_size_mm": [
+      148.0,
+      210.0
+    ],
+    "text_chars": 1254,
+    "preview_dimensions_px": [
+      840,
+      1191
+    ]
+  },
+  "visual_review": {
+    "web_view": "digitally_checked",
+    "pdf_preview": "visually_checked",
+    "screenshots": "sample content removed or excluded; updated assets visually reviewed"
+  },
+  "unrun_checks": [
+    "200% text zoom",
+    "physical print",
+    "user test",
+    "public access",
+    "QR decode/print scan"
+  ]
 }

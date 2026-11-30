@@ -3,75 +3,89 @@
   "viewports": [
     {
       "width": 320,
-      "height": 568,
-      "navBottom": 568,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 568,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 360,
-      "height": 640,
-      "navBottom": 640,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 640,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 375,
-      "height": 667,
-      "navBottom": 667,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 667,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 390,
-      "height": 844,
-      "navBottom": 844,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 844,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 430,
-      "height": 932,
-      "navBottom": 932,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 932,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 600,
-      "height": 1000,
-      "navBottom": 1000,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 1000,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 850,
-      "height": 1000,
-      "navBottom": 815,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 815,
+      "images": true,
+      "sections": 3
     },
     {
       "width": 1440,
-      "height": 1000,
-      "navBottom": 885.15625,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 3
+      "navBottom": 885.15625,
+      "images": true,
+      "sections": 3
     }
   ],
-  "checks": {
-    "paragraphs": "all supplied paragraphs present verbatim",
-    "download": "correct step PDF",
-    "imageViewer": "all 4 images: touch open, Escape close, focus/scroll restored",
-    "navigation": "four destinations active and not hidden under sticky bar",
-    "reducedMotion": "instant navigation",
-    "runtimeErrors": []
-  }
+  "sourceCopy": "complete",
+  "navigation": "4 sections",
+  "counselor": "included",
+  "imageViewer": "4 placements: open, Escape, focus and scroll restored",
+  "reducedMotion": "instant navigation",
+  "runtimeErrors": [],
+  "pdf": {
+    "pages": 1,
+    "page_size_mm": [
+      148.0,
+      210.0
+    ],
+    "text_chars": 1572,
+    "preview_dimensions_px": [
+      840,
+      1191
+    ]
+  },
+  "visual_review": {
+    "web_view": "digitally_checked",
+    "pdf_preview": "visually_checked",
+    "screenshots": "sample content removed or excluded; updated assets visually reviewed"
+  },
+  "unrun_checks": [
+    "200% text zoom",
+    "physical print",
+    "user test",
+    "public access",
+    "QR decode/print scan"
+  ]
 }

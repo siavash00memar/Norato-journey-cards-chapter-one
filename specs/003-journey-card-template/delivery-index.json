@@ -456,7 +456,7 @@
       "preview_path": "/output/pdf/chapter-01-step-05-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 2,
+      "pdf_revision": 4,
       "publication_status": "local_only",
       "content_status": "ready",
       "figma_sources": [
@@ -473,95 +473,56 @@
         {
           "id": "family",
           "role": "family",
-          "local_path": "site/assets/journey/chapter-01-step-05/family-sheet.png",
+          "path": "site/assets/journey/chapter-01-step-05/family-sheet.png",
           "alt": "نمای تصویرسازی یک خانواده در طرح اپ نوراتو، نه عکس یک خانوادهٔ واقعی",
           "caption": "نمای خانواده در طرح اپ",
-          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-24284",
-          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
-          "node_id": "4256:24284",
-          "width": 720,
-          "height": 1300,
-          "exported_at": "2026-11-30",
-          "review_status": "visually_reviewed_user_sheet_crop",
-          "source_sheet": {
-            "file_name": "Step 5.jpg",
-            "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
-            "dimensions": [
-              18868,
-              4748
-            ],
-            "provided_by": "user",
-            "received_at": "2026-11-30",
-            "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
-          },
+          "source_sheet": "Step 5.jpg",
+          "source_sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
           "source_crop_box_px": [
             4588,
             688,
             6028,
             3288
-          ]
+          ],
+          "method": null,
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "rendered_output_sha256": null
         },
         {
           "id": "family-rating",
           "role": "family-rating",
-          "local_path": "site/assets/journey/chapter-01-step-05/family-rating-sheet.png",
-          "alt": "نمونهٔ سؤال همراهی والدین با شغل ترشی‌فروشی در طرح اپ، با امتیاز خالی و بدون عکس افراد",
-          "caption": "نمونهٔ پرسش همراهی خانواده در طرح اپ",
-          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5415-1699",
-          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
-          "node_id": "5415:1699",
-          "width": 720,
-          "height": 356,
-          "exported_at": "2026-11-30",
-          "review_status": "visually_reviewed_user_sheet_crop",
-          "source_sheet": {
-            "file_name": "Step 5.jpg",
-            "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
-            "dimensions": [
-              18868,
-              4748
-            ],
-            "provided_by": "user",
-            "received_at": "2026-11-30",
-            "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
-          },
+          "path": "site/assets/journey/chapter-01-step-05/family-rating-clean.png",
+          "alt": "پرسش میزان همراهی خانواده با شغل موردعلاقه؛ امتیازدهی خالی",
+          "caption": "فرم خالی میزان همراهی خانواده",
+          "source_sheet": "Step 5.jpg",
+          "source_sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
           "source_crop_box_px": [
             11944,
             1576,
             13248,
             2220
-          ]
+          ],
+          "method": "ImageGen edit of a user-sheet crop; replaced the unrelated sample occupation with general wording aligned with the step.",
+          "review_status": "imagegen_replaced_sample_occupation_visual_reviewed",
+          "rendered_output_sha256": "6cfbcd7a1eedb3f302a147cec403a93e9ffb02af00dee87e71f3d716d7335276"
         },
         {
           "id": "bowling-pingpong",
           "role": "bowling-pingpong",
-          "local_path": "site/assets/journey/chapter-01-step-05/bowling-pingpong-sheet.png",
+          "path": "site/assets/journey/chapter-01-step-05/bowling-pingpong-sheet.png",
           "alt": "صفحهٔ ویدیوی پینگ‌پنگ یا بولینگ در طرح اپ نوراتو",
           "caption": "نمای ویدیوی بولینگ و پینگ‌پنگ",
-          "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4256-31061",
-          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
-          "node_id": "4256:31061",
-          "width": 720,
-          "height": 1300,
-          "exported_at": "2026-11-30",
-          "review_status": "visually_reviewed_user_sheet_crop",
-          "source_sheet": {
-            "file_name": "Step 5.jpg",
-            "sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
-            "dimensions": [
-              18868,
-              4748
-            ],
-            "provided_by": "user",
-            "received_at": "2026-11-30",
-            "method": "rectangular crop of original sheet; Lanczos downsampling; no reconstruction"
-          },
+          "source_sheet": "Step 5.jpg",
+          "source_sha256": "478472df19259e964fd585ac394ff9b855325d6aefec867c445ad3cfe6e0a5b7",
           "source_crop_box_px": [
             14092,
             688,
             15532,
             3288
-          ]
+          ],
+          "method": null,
+          "review_status": "visually_reviewed_user_sheet_crop",
+          "rendered_output_sha256": null
         }
       ],
       "qr": {
@@ -573,16 +534,17 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked",
-        "image_viewer": "4 placements: touch open, Escape close, focus and scroll restored",
-        "navigation": "four destinations and reduced motion checked",
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "4 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
         "pdf_render": "visually_checked",
-        "physical_print": "not_run",
-        "public_access": "not_run",
         "text_zoom_200_percent": "not_run",
-        "web_render": "mobile and desktop captured; mobile visually reviewed"
+        "physical_print": "not_run",
+        "public_access": "not_run"
       },
       "notes": [
         "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
@@ -590,7 +552,8 @@
         "Family image is the illustration already present in Figma; unrelated real-person sample photos were excluded. Rating image exports the original question group without photos.",
         "The supplied research reference is preserved as supplied content, not presented as independently verified; no study citation or stronger causal claim is invented.",
         "First activity uses the family illustration, not a mislabeled key-lock video thumbnail.",
-        "2026-11-30: images cropped from user-provided Step 5.jpg. Family illustration and bowling/ping-pong video selected. Rating crop includes only the sample question and empty stars, excludes underlying real-person sample photo, and is explicitly captioned as an example. Unrelated key-lock video, photo-upload UI, and sample personal photos are excluded. Source research claim is preserved, not independently verified."
+        "2026-11-30: images cropped from user-provided Step 5.jpg. Family illustration and bowling/ping-pong video selected. Rating crop includes only the sample question and empty stars, excludes underlying real-person sample photo, and is explicitly captioned as an example. Unrelated key-lock video, photo-upload UI, and sample personal photos are excluded. Source research claim is preserved, not independently verified.",
+        "بازبینی شیت فصل اول: متن نمونهٔ نامرتبط از قاب‌ها حذف/کنار گذاشته شد؛ روش و هش محتوایی ثبت است."
       ],
       "confirmed_figma_source": {
         "step": 5,
@@ -599,7 +562,8 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=7339-20342",
         "status": "matched_to_user_supplied_step_05_sheet"
       },
-      "image_mode": "screenshots"
+      "image_mode": "user_sheet_crops_with_reviewed_edits",
+      "crop_manifest_path": "/content/chapter-01-step-05.json#crop_manifest"
     },
     {
       "id": "chapter-01-step-06",

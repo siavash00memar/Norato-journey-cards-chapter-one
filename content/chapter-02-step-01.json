@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-01",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 1,
+    "label": "قدم ۱"
+  },
+  "title": "آغاز فصل دوم؛ مروری بر مسیر طی‌شده و همراهی خانواده",
+  "intro": "بازخورد خود را درباره تجربه فصل اول ارائه می‌دهد.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "ارائه بازخورد درباره تجربه فصل اول",
+      "body": [
+        "دانش‌آموز در آغاز فصل دوم ماجراجویی، در نظرسنجی نوراتو شرکت می‌کند و بازخورد خود را درباره تجربه فصل اول ارائه می‌دهد."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "به‌اشتراک‌گذاری جمع‌بندی با خانواده",
+      "body": [
+        "همچنین جمع‌بندی فصل اول ماجراجویی برای پدر یا مادر دانش‌آموز ارسال می‌شود. این جمع‌بندی فرصتی فراهم می‌کند تا خانواده با مسیری که فرزندشان طی کرده، شناخت‌هایی که به دست آورده و انتخاب‌ها و نتایج او آشنا شود."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-3",
+      "title": "مرور تجربه و آغاز فصل دوم",
+      "body": [
+        "به این ترتیب، فصل دوم با مروری بر تجربه‌های فصل اول و فراهم‌کردن زمینه مشارکت بیشتر خانواده در ادامه مسیر آغاز می‌شود."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف از نظرسنجی، دریافت بازخورد دانش‌آموز درباره تجربه ماجراجویی و شناسایی فرصت‌های بهبود آن است.",
+    "از سوی دیگر، با به‌اشتراک‌گذاشتن جمع‌بندی فصل اول، تلاش می‌کنیم خانواده نیز در جریان شناخت‌ها و انتخاب‌های دانش‌آموز قرار بگیرد و زمینه گفت‌وگو و همراهی مؤثرتر در ادامه مسیر هدایت تحصیلی فراهم شود."
+  ],
+  "output": [
+    "ثبت بازخورد دانش‌آموز درباره تجربه فصل اول ماجراجویی",
+    "ارسال جمع‌بندی فصل اول برای پدر یا مادر دانش‌آموز"
+  ],
+  "achievement": [
+    "مرور تجربه فصل اول و فراهم‌شدن زمینه گفت‌وگوی آگاهانه‌تر دانش‌آموز با خانواده درباره شناخت‌ها، علایق و انتخاب‌های تحصیلی و شغلی."
+  ],
+  "counselor_use": [
+    "به‌اشتراک‌گذاشتن جمع‌بندی فصل اول با خانواده، فرصتی برای مشاور فراهم می‌کند تا والدین را در ادامه فرایند هدایت تحصیلی همراه کند و زمینه گفت‌وگوهای مشترک درباره شناخت‌ها و انتخاب‌های دانش‌آموز را تقویت کند."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-01/chapter-review.jpg",
+      "width": 271,
+      "height": 440,
+      "role": "hero",
+      "alt": "مرور و بازخورد فصل اول",
+      "caption": "مرور و بازخورد فصل اول؛ تصویر آغازین از شیت کاربر",
+      "source_sheet": {
+        "file_name": "Step 1.jpg",
+        "sha256": "45073bea3830fcc4215606b0487b885813bcd647e1de734a3bf1bfa427a0d6f8",
+        "dimensions": [
+          32768,
+          4200
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        238,
+        238,
+        1668,
+        2770
+      ],
+      "post_edit_crop_px": [
+        20,
+        35,
+        291,
+        475
+      ],
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable",
+      "crop_method": "Direct crop from user-provided sheet, refined to isolate relevant visual."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-summary.css",
+  "paths": {
+    "web": "site/chapter-02-step-01.html",
+    "print_source": "site/print/chapter-02-step-01.html",
+    "pdf": "output/pdf/chapter-02-step-01.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-01/chapter-review.jpg",
+      "source_sheet": "Step 1.jpg",
+      "source_sha256": "45073bea3830fcc4215606b0487b885813bcd647e1de734a3bf1bfa427a0d6f8",
+      "source_crop_box_px": [
+        238,
+        238,
+        1668,
+        2770
+      ],
+      "post_edit_crop_px": [
+        20,
+        35,
+        291,
+        475
+      ],
+      "output_dimensions_px": [
+        271,
+        440
+      ],
+      "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "step": "chapter-02-step-07",
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": false,
+      "navBottom": 568,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "navBottom": 640,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "navBottom": 667,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "navBottom": 844,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 430,
+      "overflow": false,
+      "navBottom": 932,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 600,
+      "overflow": false,
+      "navBottom": 1000,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 850,
+      "overflow": false,
+      "navBottom": 697.390625,
+      "images": true,
+      "sections": 3
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "navBottom": 767.390625,
+      "images": true,
+      "sections": 3
+    }
+  ],
+  "sourceCopy": "complete",
+  "navigation": "4 sections",
+  "counselor": "included",
+  "imageViewer": "1 placements: open, Escape, focus and scroll restored",
+  "reducedMotion": "instant navigation",
+  "runtimeErrors": [],
+  "pdf": {
+    "pages": 1,
+    "page_size_mm": [
+      148.0,
+      210.0
+    ],
+    "text_chars": 1484,
+    "preview_dimensions_px": [
+      840,
+      1191
+    ]
+  },
+  "visual_review": {
+    "web_contact_sheet": "visually_checked",
+    "pdf_contact_sheet": "visually_checked",
+    "selected_detail": "contact sheet"
+  },
+  "unrun_checks": [
+    "200% text zoom",
+    "physical print",
+    "user test",
+    "public access",
+    "QR decode/print scan"
+  ]
+}

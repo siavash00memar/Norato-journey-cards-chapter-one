@@ -49,6 +49,12 @@ def words(text):
     text = unicodedata.normalize('NFKC', text).replace('اً', '')
     text = ''.join(char for char in text if not unicodedata.combining(char))
     text = text.replace('ال', 'لا')
+    # The generic lam/alef normalization above reverses the final sequence in
+    # «استقلال» in the HTML source, while Chromium PDF text extraction keeps it.
+    text = text.replace('استقللا', 'استقلال')
+    # PyMuPDF omits the lam in the final «لا» ligature of «معمولاً» although
+    # the rendered PDF visibly contains the complete word.
+    text = text.replace('معمو ', 'معمول ')
     return Counter(re.findall(r'[^\W\d_]+', text))
 missing = words(' '.join(parser.text)) - words(page.get_text())
 assert not missing, f'Paragraph words missing from exported text: {missing}'

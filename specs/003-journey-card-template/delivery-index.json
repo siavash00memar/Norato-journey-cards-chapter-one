@@ -1848,6 +1848,73 @@
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد.",
         "پرسش بازتابی گذر زمان به‌صورت خنثی و مطابق موضوع ورودی تنظیم شد؛ این پرسش‌ها آزمون استاندارد معرفی نمی‌شوند."
       ]
+    },
+    {
+      "id": "chapter-02-step-10",
+      "chapter": 2,
+      "step": 10,
+      "title": "پایان ماجراجویی؛ جمع‌بندی شناخت‌ها و انتخاب مسیر آینده",
+      "web_path": "/site/chapter-02-step-10.html",
+      "pdf_path": "/output/pdf/chapter-02-step-10.pdf",
+      "print_source_path": "/site/print/chapter-02-step-10.html",
+      "preview_path": "/output/pdf/chapter-02-step-10-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready",
+      "confirmed_figma_source": null,
+      "image_mode": "user_sheet_crops",
+      "counselor_content": "included_from_source",
+      "figma_sources": [],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "pathway-illustration",
+          "path": "site/assets/journey/chapter-02-step-10/journey-pyramid.jpg",
+          "alt": "تصویر نمادین جایگاه‌های مسیر تحصیلی",
+          "caption": "تصویر همراه جمع‌بندی مسیر",
+          "source_sheet": "Step 10.jpg",
+          "source_sha256": "43024d683026d1f8f361c38326230cfb8077fcc0243a4597e251bdf4fe484d7a",
+          "source_crop_box_px": [
+            13314,
+            450,
+            14196,
+            975
+          ],
+          "post_edit_crop_px": null,
+          "method": "Direct crop from the user-provided Step 10 sheet; headings, answer choices and fake result text excluded.",
+          "review_status": "illustration_crop_no_sample_text"
+        }
+      ],
+      "crop_manifest_path": "/content/chapter-02-step-10.json#crop_manifest",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "1 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
+        "user_test": "not_run",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      },
+      "notes": [
+        "دامنه عمومی هنوز از سوی کاربر تعیین نشده؛ QR نهایی ساخته نشده است.",
+        "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
+        "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
+      ]
     }
   ]
 }

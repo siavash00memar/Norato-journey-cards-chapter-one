@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-10",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 10,
+    "label": "قدم ۱۰"
+  },
+  "title": "پایان ماجراجویی؛ جمع‌بندی شناخت‌ها و انتخاب مسیر آینده",
+  "intro": "دریافت کتابچه‌ای که مسیر طی‌شده، تجربه‌ها، انتخاب‌ها و نتایج او را در این فصل روایت می‌کند.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "دریافت کتابچه جمع‌بندی",
+      "body": [
+        "دانش‌آموز در پایان فصل دوم، کتابچه‌ای دریافت می‌کند که مسیر طی‌شده، تجربه‌ها، انتخاب‌ها و نتایج او را در این فصل روایت می‌کند. در این کتابچه، به‌ویژه شناخت‌هایی که از طریق تعامل با خانواده و دیگران، بررسی ویژگی‌های فردی و تجربه‌های عملی به دست آورده، در کنار یکدیگر قرار می‌گیرند تا تصویر منسجم‌تری از خود و مسیر آینده‌اش داشته باشد."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "دریافت پیشنهادهای تحصیلی",
+      "body": [
+        "سپس با توجه به اطلاعات جمع‌آوری‌شده در هر دو فصل ماجراجویی، رشته‌ها و شاخه‌های تحصیلی‌ای که با علایق، توانمندی‌ها، عملکرد تحصیلی و انتخاب‌های دانش‌آموز هم‌راستایی بیشتری دارند، به‌عنوان پیشنهادهای نهایی ارائه می‌شوند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-3",
+      "title": "ثبت پاسخ‌های نهایی",
+      "body": [
+        "در ادامه، چهار سؤال اساسی هدایت تحصیلی بار دیگر از او پرسیده می‌شود تا با درنظرگرفتن تمام شناخت‌ها و تجربه‌های ماجراجویی، پاسخ‌های نهایی خود را ثبت کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-4",
+      "title": "خودارزیابی پایانی",
+      "body": [
+        "در پایان، دانش‌آموز میزان پیشرفت خود را در زمینه‌هایی مانند خودشناسی، مهارت‌های ارتباطی، تعامل با خانواده و آمادگی برای انتخاب مسیر تحصیلی ارزیابی می‌کند."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز با مرور روایت کامل ماجراجویی، ارتباط میان شناخت‌های فردی، تجربه‌ها، روابط و انتخاب‌های خود را درک کند و با دیدگاهی جامع‌تر درباره آینده تصمیم بگیرد."
+  ],
+  "output": [
+    "دریافت کتابچه جمع‌بندی فصل دوم ماجراجویی",
+    "دریافت پیشنهادهای نهایی رشته‌ها و شاخه‌های تحصیلی",
+    "پاسخ مجدد به چهار سؤال اساسی هدایت تحصیلی",
+    "ثبت خودارزیابی پایانی دانش‌آموز"
+  ],
+  "achievement": [
+    "دستیابی به شناختی منسجم‌تر از خود و مسیر آینده، درک تغییرات دیدگاه‌ها و انتخاب‌ها در طول ماجراجویی و افزایش آمادگی برای تصمیم‌گیری آگاهانه و مسئولانه درباره مسیر تحصیلی."
+  ],
+  "counselor_use": [
+    "کتابچه نهایی و پیشنهادهای تحصیلی به مشاور کمک می‌کنند مجموعه شناخت‌ها، انتخاب‌ها و تجربه‌های دانش‌آموز را در کنار یکدیگر بررسی کند.",
+    "همچنین با مقایسه پاسخ‌های چهار سؤال اساسی در مراحل مختلف ماجراجویی و بررسی خودارزیابی پایانی دانش‌آموز، می‌تواند تغییرات دیدگاه او، میزان آمادگی برای انتخاب و موضوعات نیازمند گفت‌وگو یا بررسی بیشتر را شناسایی کند."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-10/journey-pyramid.jpg",
+      "width": 882,
+      "height": 525,
+      "role": "pathway-illustration",
+      "alt": "تصویر نمادین جایگاه‌های مسیر تحصیلی",
+      "caption": "تصویر همراه جمع‌بندی مسیر",
+      "source_sheet": {
+        "file_name": "Step 10.jpg",
+        "sha256": "43024d683026d1f8f361c38326230cfb8077fcc0243a4597e251bdf4fe484d7a",
+        "dimensions": [
+          22302,
+          32768
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        13314,
+        450,
+        14196,
+        975
+      ],
+      "review_status": "illustration_crop_no_sample_text",
+      "crop_method": "Direct crop from the user-provided Step 10 sheet; headings, answer choices and fake result text excluded.",
+      "post_edit_crop_px": null
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-chapter2-compact.css",
+  "paths": {
+    "web": "site/chapter-02-step-10.html",
+    "print_source": "site/print/chapter-02-step-10.html",
+    "pdf": "output/pdf/chapter-02-step-10.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند.",
+    "Removed explicit four-question wording; the Chapter 2 source only references returning to the four established questions and did not reproduce them."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-10/journey-pyramid.jpg",
+      "source_sheet": "Step 10.jpg",
+      "source_sha256": "43024d683026d1f8f361c38326230cfb8077fcc0243a4597e251bdf4fe484d7a",
+      "source_crop_box_px": [
+        13314,
+        450,
+        14196,
+        975
+      ],
+      "post_edit_crop_px": null,
+      "output_dimensions_px": [
+        882,
+        525
+      ],
+      "method": "Direct crop from the user-provided Step 10 sheet; headings, answer choices and fake result text excluded.",
+      "review_status": "illustration_crop_no_sample_text"
+    }
+  ]
+}

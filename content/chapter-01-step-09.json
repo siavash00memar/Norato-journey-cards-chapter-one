@@ -21,8 +21,7 @@
     {
       "id": "activity-2",
       "title": "نقش نمرات در پیشنهاد مسیر",
-      "body": "این نمرات در کنار سایر اطلاعات به‌دست‌آمده از ماجراجویی، در پیشنهاد نهایی رشته‌ها و شاخه‌های تحصیلی تأثیر دارند. بنابراین ثبت کامل و دقیق نمرات به ارائه پیشنهادهای متناسب‌تر با شرایط دانش‌آموز کمک می‌کند.",
-      "screenshot_id": "screen-2"
+      "body": "این نمرات در کنار سایر اطلاعات به‌دست‌آمده از ماجراجویی، در پیشنهاد نهایی رشته‌ها و شاخه‌های تحصیلی تأثیر دارند. بنابراین ثبت کامل و دقیق نمرات به ارائه پیشنهادهای متناسب‌تر با شرایط دانش‌آموز کمک می‌کند."
     }
   ],
   "purpose": "هدف این است که دانش‌آموز علاوه بر شناخت علایق، ارزش‌ها و اهداف خود، به عملکرد تحصیلی‌اش نیز توجه کند. انتخاب آگاهانه مسیر تحصیلی نیازمند بررسی علاقه و توانمندی در کنار یکدیگر است.",
@@ -35,7 +34,7 @@
     "node_id": "5018:1699",
     "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
     "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
-    "status": "user_corrected_source_pending_visual_verification"
+    "status": "matched_to_user_corrected_step_link"
   },
   "figma_sources": [
     {
@@ -43,25 +42,75 @@
       "node_id": "5018:1699",
       "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
       "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5018-1699",
-      "status": "user_corrected_source_pending_visual_verification"
+      "status": "matched_to_user_corrected_step_link"
     }
   ],
-  "image_mode": "placeholder",
+  "image_mode": "screenshots",
   "hero_screenshot_id": "screen-1",
   "screenshots": [
     {
-      "id": "screen-1"
-    },
-    {
-      "id": "screen-2"
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-01-step-09/grades-reflection.png",
+      "width": 720,
+      "height": 614,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 9.jpg",
+        "sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
+        "dimensions": [
+          17420,
+          5348
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        4565,
+        1720,
+        5480,
+        2500
+      ],
+      "review_status": "user_sheet_crop_reviewed_textless_crop",
+      "rendered_output_sha256": "46ac941e3ccbb878ea9621b045072ac1dff4a50dd7795bcd40b21d046503aaaa",
+      "role": "student-studying-without-sample-grade",
+      "alt": "تصویر همراه ثبت و بررسی عملکرد تحصیلی",
+      "caption": "تصویر همراه ثبت و بررسی عملکرد تحصیلی"
     }
   ],
-  "pdf_revision": 1,
+  "pdf_revision": 2,
   "print_stylesheet": "journey-card-compact.css",
   "paths": {
     "web": "site/chapter-01-step-09.html",
     "print_source": "site/print/chapter-01-step-09.html",
     "pdf": "output/pdf/chapter-01-step-09.pdf"
   },
-  "content_status": "ready_with_requested_image_placeholders"
+  "content_status": "ready",
+  "crop_manifest": {
+    "grades-reflection": {
+      "source_sheet": {
+        "file_name": "Step 9.jpg",
+        "sha256": "d434d9268ef6488929d90380ee17a583a6e0b75618f0c5e9ef32db1913a21465",
+        "dimensions": [
+          17420,
+          5348
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        4565,
+        1720,
+        5480,
+        2500
+      ],
+      "output_px": [
+        720,
+        614
+      ],
+      "crop_method": "direct crop from the user-provided sheet; no in-image text or sample results retained"
+    }
+  },
+  "notes": [
+    "2026-11-30: inspected Step 9.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+  ]
 }

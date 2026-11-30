@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-05",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 5,
+    "label": "قدم ۵"
+  },
+  "title": "گفت‌وگو با خانواده؛ از یادگیری تا تجربه واقعی",
+  "intro": "درباره آینده و انتخاب‌های مهم زندگی خود با خانواده گفت‌وگو کند.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "آمادگی برای گفت‌وگو با خانواده",
+      "body": [
+        "دانش‌آموز در قدم قبلی، با شرکت در دوره «حرف بزن!» مهارت‌هایی برای گفت‌وگو و تعامل مؤثر آموخته است. اکنون قرار است این آموخته‌ها را در یک موقعیت واقعی به کار بگیرد و درباره آینده و انتخاب‌های مهم زندگی خود با خانواده گفت‌وگو کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "چهار موضوع گفت‌وگو",
+      "body": [
+        "چهار موضوع اصلی این گفت‌وگو، همان چهار سؤال اساسی هدایت تحصیلی نوراتو هستند: معنای زندگی، شغل آینده، رشته دانشگاهی و رشته دوره دوم متوسطه."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-3",
+      "title": "پیش‌بردن گفت‌وگویی سازنده",
+      "body": [
+        "ابتدا راهنمایی‌هایی برای شروع و پیش‌بردن گفت‌وگویی سازنده در اختیار دانش‌آموز قرار می‌گیرد تا بتواند دیدگاه‌های خود را مطرح کند، نظرات خانواده را بشنود و درباره تفاوت دیدگاه‌ها گفت‌وگو کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-4",
+      "title": "ثبت تجربه و تأمل",
+      "body": [
+        "پس از گفت‌وگو با خانواده، دانش‌آموز تجربه خود را گزارش می‌کند و درباره نکات تازه‌ای که آموخته و تأثیر این گفت‌وگو بر دیدگاه‌هایش تأمل می‌کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-5",
+      "title": "بازنگری پاسخ‌های چهار سؤال",
+      "body": [
+        "در پایان، بار دیگر به چهار سؤال اساسی هدایت تحصیلی بازمی‌گردد تا با درنظرگرفتن شناخت‌ها و دیدگاه‌های جدید، پاسخ‌های خود را بازنگری کند."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز مهارت‌های ارتباطی آموخته‌شده در قدم قبلی را در یک موقعیت واقعی تمرین کند و اهمیت گفت‌وگو و همفکری با خانواده را در تصمیم‌گیری‌های مهم زندگی تجربه کند.",
+    "همچنین بیاموزد که می‌توان ضمن شنیدن و درنظرگرفتن دیدگاه دیگران، استقلال و مسئولیت تصمیم‌گیری شخصی را نیز حفظ کرد."
+  ],
+  "output": [
+    "ثبت گزارش تجربه گفت‌وگو با خانواده",
+    "بازنگری پاسخ‌های چهار سؤال اساسی هدایت تحصیلی با توجه به شناخت‌های جدید"
+  ],
+  "achievement": [
+    "به‌کارگیری عملی مهارت‌های گفت‌وگو، تقویت تعامل سازنده با خانواده، درک بهتر دیدگاه‌های متفاوت و افزایش توانایی تصمیم‌گیری آگاهانه با حفظ استقلال و مسئولیت فردی."
+  ],
+  "counselor_use": [
+    "گزارش گفت‌وگو با خانواده و پاسخ‌های بازنگری‌شده به مشاور کمک می‌کند میزان همراهی خانواده، تفاوت دیدگاه‌های دانش‌آموز و والدین و تأثیر این تعامل بر انتخاب‌های تحصیلی و شغلی را بهتر بشناسد.",
+    "این اطلاعات می‌توانند مبنایی برای گفت‌وگو درباره اختلاف‌نظرهای احتمالی و کمک به شکل‌گیری تعامل سازنده‌تر میان دانش‌آموز و خانواده باشند."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-05/family-dialogue.jpg",
+      "width": 468,
+      "height": 256,
+      "role": "video",
+      "alt": "قاب گفت‌وگوی ویدیویی",
+      "caption": "قاب گفت‌وگوی ویدیویی؛ متن نوار آبی خارج از برش است",
+      "source_sheet": {
+        "file_name": "Step 5.jpg",
+        "sha256": "eeb19c6b7a50b3abaafb17f8d8719caab97d38d7313e4e04338b1dba0604c0f7",
+        "dimensions": [
+          19404,
+          13772
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2199,
+        222,
+        3798,
+        2110
+      ],
+      "post_edit_crop_px": [
+        16,
+        264,
+        484,
+        520
+      ],
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable",
+      "crop_method": "Direct crop from user-provided sheet, refined to isolate relevant visual."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-chapter2-compact.css",
+  "paths": {
+    "web": "site/chapter-02-step-05.html",
+    "print_source": "site/print/chapter-02-step-05.html",
+    "pdf": "output/pdf/chapter-02-step-05.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند.",
+    "Removed explicit four-question wording; the Chapter 2 source only references returning to the four established questions and did not reproduce them."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-05/family-dialogue.jpg",
+      "source_sheet": "Step 5.jpg",
+      "source_sha256": "eeb19c6b7a50b3abaafb17f8d8719caab97d38d7313e4e04338b1dba0604c0f7",
+      "source_crop_box_px": [
+        2199,
+        222,
+        3798,
+        2110
+      ],
+      "post_edit_crop_px": [
+        16,
+        264,
+        484,
+        520
+      ],
+      "output_dimensions_px": [
+        468,
+        256
+      ],
+      "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+    }
+  ]
+}

@@ -21,20 +21,18 @@
     {
       "id": "activity-2",
       "title": "انتخاب شغل و زمان بازدید",
-      "body": "سپس دانش‌آموز یکی از شغل‌های موردعلاقه خود را برای بازدید از محیط کار انتخاب می‌کند و بازه زمانی انجام آن را مشخص می‌سازد.",
-      "screenshot_id": "screen-2"
+      "body": "سپس دانش‌آموز یکی از شغل‌های موردعلاقه خود را برای بازدید از محیط کار انتخاب می‌کند و بازه زمانی انجام آن را مشخص می‌سازد."
     },
     {
       "id": "activity-3",
       "title": "آشنایی نزدیک با محیط کار",
       "body": "با استفاده از کتابچه راهنمای «یک روز در محل کار»، دانش‌آموز برای آشنایی با واقعیت‌های شغل موردنظر آماده می‌شود. او با بازدید از محیط کار یا گفت‌وگو با فردی شاغل در آن حرفه، فرصت پیدا می‌کند شرایط کاری، فعالیت‌ها و مسئولیت‌های آن شغل را از نزدیک بشناسد.",
-      "screenshot_id": "screen-3"
+      "screenshot_id": "screen-2"
     },
     {
       "id": "activity-4",
       "title": "ثبت گزارش بازدید",
-      "body": "در پایان، دانش‌آموز فرم گزارش بازدید را تکمیل می‌کند و تجربه‌ها و برداشت‌های خود را ثبت می‌کند.",
-      "screenshot_id": "screen-4"
+      "body": "در پایان، دانش‌آموز فرم گزارش بازدید را تکمیل می‌کند و تجربه‌ها و برداشت‌های خود را ثبت می‌کند."
     }
   ],
   "purpose": "هدف این است که دانش‌آموز شناخت خود از مشاغل را از تصورات ذهنی و اطلاعات غیرمستقیم فراتر ببرد و با واقعیت‌های یک شغل مواجه شود. همچنین درک کند که شناخت و ساختن مسیر آینده، نیازمند اقدام عملی و پذیرش مسئولیت فردی است.",
@@ -50,7 +48,7 @@
     "node_id": "5109:390",
     "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
     "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5109-390",
-    "status": "user_corrected_source_pending_visual_verification"
+    "status": "matched_to_user_corrected_step_link"
   },
   "figma_sources": [
     {
@@ -58,31 +56,126 @@
       "node_id": "5109:390",
       "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
       "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5109-390",
-      "status": "user_corrected_source_pending_visual_verification"
+      "status": "matched_to_user_corrected_step_link"
     }
   ],
-  "image_mode": "placeholder",
+  "image_mode": "screenshots",
   "hero_screenshot_id": "screen-1",
   "screenshots": [
     {
-      "id": "screen-1"
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-01-step-10/home-hotel-video.png",
+      "width": 720,
+      "height": 425,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 10.jpg",
+        "sha256": "b34259676a31d877c6348e86aa62a7b8e4a79e4208150d48cc847caae133a150",
+        "dimensions": [
+          32768,
+          4341
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        430,
+        1228,
+        1230,
+        1653
+      ],
+      "review_status": "user_sheet_crop_reviewed_textless_crop",
+      "rendered_output_sha256": "401a4f7bf2d18601e8ce539ff613bfd17d7118696db889c42c4116fd4381e576",
+      "role": "step-introduction-video",
+      "alt": "قاب ویدیوی آغاز قدم بدون نوار متن نمونه",
+      "caption": "قاب ویدیوی آغاز قدم بدون نوار متن نمونه"
     },
     {
-      "id": "screen-2"
-    },
-    {
-      "id": "screen-3"
-    },
-    {
-      "id": "screen-4"
+      "id": "screen-2",
+      "local_path": "site/assets/journey/chapter-01-step-10/workplace-library.png",
+      "width": 495,
+      "height": 1300,
+      "exported_at": "2026-11-30",
+      "source_sheet": {
+        "file_name": "Step 10.jpg",
+        "sha256": "b34259676a31d877c6348e86aa62a7b8e4a79e4208150d48cc847caae133a150",
+        "dimensions": [
+          32768,
+          4341
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        10510,
+        900,
+        11075,
+        2385
+      ],
+      "review_status": "user_sheet_crop_reviewed_textless_crop",
+      "rendered_output_sha256": "af179bb6faf420bf25d5a879742a33f2514faed30a1f2c9d7f8f2f22ad1a433c",
+      "role": "workplace-illustration",
+      "alt": "نمونهٔ تصویری محیط کاری از شیت قدم",
+      "caption": "نمونهٔ تصویری محیط کاری از شیت قدم"
     }
   ],
-  "pdf_revision": 1,
+  "pdf_revision": 2,
   "print_stylesheet": "journey-card-dense.css",
   "paths": {
     "web": "site/chapter-01-step-10.html",
     "print_source": "site/print/chapter-01-step-10.html",
     "pdf": "output/pdf/chapter-01-step-10.pdf"
   },
-  "content_status": "ready_with_requested_image_placeholders"
+  "content_status": "ready",
+  "crop_manifest": {
+    "home-hotel-video": {
+      "source_sheet": {
+        "file_name": "Step 10.jpg",
+        "sha256": "b34259676a31d877c6348e86aa62a7b8e4a79e4208150d48cc847caae133a150",
+        "dimensions": [
+          32768,
+          4341
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        430,
+        1228,
+        1230,
+        1653
+      ],
+      "output_px": [
+        720,
+        425
+      ],
+      "crop_method": "direct crop from the user-provided sheet; no in-image text or sample results retained"
+    },
+    "workplace-library": {
+      "source_sheet": {
+        "file_name": "Step 10.jpg",
+        "sha256": "b34259676a31d877c6348e86aa62a7b8e4a79e4208150d48cc847caae133a150",
+        "dimensions": [
+          32768,
+          4341
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        10510,
+        900,
+        11075,
+        2385
+      ],
+      "output_px": [
+        495,
+        1300
+      ],
+      "crop_method": "direct crop from the user-provided sheet; no in-image text or sample results retained"
+    }
+  },
+  "notes": [
+    "2026-11-30: inspected Step 10.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+  ]
 }

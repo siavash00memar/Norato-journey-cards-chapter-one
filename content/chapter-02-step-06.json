@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-06",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 6,
+    "label": "قدم ۶"
+  },
+  "title": "دبیرستان یا هنرستان؛ شناخت مسیرهای پیش رو",
+  "intro": "با ویژگی‌ها و تفاوت‌های دو مسیر دبیرستان و هنرستان آشنا می‌شود.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "آشنایی با دو مسیر تحصیلی",
+      "body": [
+        "دانش‌آموز ابتدا از طریق پادکست‌های آموزشی با دو مسیر دبیرستان و هنرستان، ویژگی‌ها و تفاوت‌های آن‌ها آشنا می‌شود. این محتوا به او کمک می‌کند شناخت روشن‌تری از مسیرهای تحصیلی پیش رو و فرصت‌های هرکدام به دست آورد."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "انتخاب مسیر و رشته",
+      "body": [
+        "سپس دانش‌آموز با توجه به شناخت‌ها، علایق و اهداف خود، مسیر دبیرستان یا هنرستان را انتخاب می‌کند و در ادامه، رشته یا شاخه موردنظرش را در همان مسیر مشخص می‌کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-3",
+      "title": "ارزیابی میزان شناخت",
+      "body": [
+        "در پایان، به پرسش‌هایی درباره میزان شناخت خود از مسیرهای تحصیلی پاسخ می‌دهد تا مشخص شود تا چه اندازه احساس می‌کند با گزینه‌های پیش روی خود آشنا شده است."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز تفاوت مسیرهای دبیرستان و هنرستان را بهتر بشناسد و انتخاب خود را صرفاً بر اساس تصورات اولیه یا نظر دیگران انجام ندهد.",
+    "همچنین با بررسی میزان شناخت خود، متوجه شود برای تصمیم‌گیری آگاهانه‌تر به چه اطلاعات بیشتری نیاز دارد."
+  ],
+  "output": [
+    "انتخاب مسیر دبیرستان یا هنرستان",
+    "انتخاب رشته یا شاخه موردنظر در مسیر انتخابی",
+    "ثبت خودارزیابی دانش‌آموز از میزان شناختش نسبت به مسیرهای تحصیلی"
+  ],
+  "achievement": [
+    "شناخت بهتر مسیرهای تحصیلی دوره دوم متوسطه، درک تفاوت‌های دبیرستان و هنرستان و افزایش توانایی انتخاب مسیر متناسب با علایق، اهداف و شرایط فردی."
+  ],
+  "counselor_use": [
+    "انتخاب مسیر و رشته موردنظر دانش‌آموز، در کنار پاسخ‌های مربوط به میزان شناخت او، به مشاور کمک می‌کند دیدگاه فعلی دانش‌آموز نسبت به آینده تحصیلی‌اش را بهتر بشناسد.",
+    "همچنین مشاور می‌تواند این انتخاب را با علایق، عملکرد تحصیلی و پیشنهادهای قبلی ماجراجویی مقایسه کند و در صورت نیاز، برای رفع ابهام‌ها و تکمیل شناخت دانش‌آموز گفت‌وگو کند."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-06/study-path.jpg",
+      "width": 395,
+      "height": 590,
+      "role": "education",
+      "alt": "تصویر کتاب و مسیر تحصیلی از شیت قدم",
+      "caption": "تصویر کتاب و مسیر تحصیلی از شیت قدم",
+      "source_sheet": {
+        "file_name": "Step 6.jpg",
+        "sha256": "7989a5042d5bbda64f6b34a1d8c1ed09349c2296a5d900e3946c2caec77264d2",
+        "dimensions": [
+          20224,
+          6796
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        1250,
+        1103,
+        2169,
+        2868
+      ],
+      "post_edit_crop_px": [
+        35,
+        120,
+        430,
+        710
+      ],
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable",
+      "crop_method": "Direct crop from user-provided sheet, refined to isolate relevant visual."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-summary.css",
+  "paths": {
+    "web": "site/chapter-02-step-06.html",
+    "print_source": "site/print/chapter-02-step-06.html",
+    "pdf": "output/pdf/chapter-02-step-06.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-06/study-path.jpg",
+      "source_sheet": "Step 6.jpg",
+      "source_sha256": "7989a5042d5bbda64f6b34a1d8c1ed09349c2296a5d900e3946c2caec77264d2",
+      "source_crop_box_px": [
+        1250,
+        1103,
+        2169,
+        2868
+      ],
+      "post_edit_crop_px": [
+        35,
+        120,
+        430,
+        710
+      ],
+      "output_dimensions_px": [
+        395,
+        590
+      ],
+      "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+    }
+  ]
+}

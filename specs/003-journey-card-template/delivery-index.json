@@ -769,7 +769,7 @@
       "preview_path": "/output/pdf/chapter-01-step-08-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 3,
+      "pdf_revision": 4,
       "publication_status": "local_only",
       "content_status": "ready",
       "confirmed_figma_source": {
@@ -779,7 +779,7 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5013-2675",
         "status": "user_corrected_source_pending_visual_verification"
       },
-      "image_mode": "screenshots",
+      "image_mode": "user_sheet_crops_with_reviewed_edits",
       "qr": {
         "status": "pending_public_url",
         "encoded_url": null,
@@ -789,20 +789,23 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked; no horizontal overflow",
-        "image_viewer": "open/close/escape/focus/scroll restore checked",
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "3 placements: open, Escape, focus and scroll restored",
         "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
         "pdf_text": "complete; unclipped",
         "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
         "physical_print": "not_run",
-        "public_access": "not_run",
-        "text_zoom_200_percent": "not_run"
+        "public_access": "not_run"
       },
       "notes": [
         "2026-11-30: user revoked counselor placeholder; no counselor section or navigation item when source counselor text is absent.",
-        "2026-11-30: inspected Step 8.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
+        "2026-11-30: inspected Step 8.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content.",
+        "بازبینی شیت فصل اول: متن نمونهٔ نامرتبط از قاب‌ها حذف/کنار گذاشته شد؛ روش و هش محتوایی ثبت است.",
+        "قاب پیشنهاد محتوا فقط پس از تعویض نام شغل نمونه به متن عمومی رشته‌های موردعلاقه استفاده شد."
       ],
       "counselor_status": "omitted_no_source_text",
       "figma_sources": [
@@ -819,17 +822,40 @@
           "id": "screen-1",
           "role": "student-watching-field-introduction",
           "path": "site/assets/journey/chapter-01-step-08/study-search.png",
+          "alt": "تصویر همراه ویدیوی آشنایی با رشته‌ها",
+          "caption": "تصویر همراه ویدیوی آشنایی با رشته‌ها",
           "source_sheet": "Step 8.jpg",
-          "source_sheet_sha256": "7e3d5856d1c6dbc1d5149b791749671514034c20d4db2be6ba9230f047a9ca07",
+          "source_sha256": "7e3d5856d1c6dbc1d5149b791749671514034c20d4db2be6ba9230f047a9ca07",
           "source_crop_box_px": [
             2300,
             1370,
             3170,
             1890
           ],
-          "review_status": "user_sheet_crop_reviewed_textless_crop"
+          "method": null,
+          "review_status": "user_sheet_crop_reviewed_textless_crop",
+          "rendered_output_sha256": "704e18392b94324399e647bf4b437e0cc459e45f1dae6a70d997e1c87674fbca"
+        },
+        {
+          "id": "screen-2",
+          "role": "recommended-media-screen",
+          "path": "site/assets/journey/chapter-01-step-08/study-search-screen-clean.png",
+          "alt": "صفحهٔ پیشنهاد ویدیو، کتاب، فیلم و مقاله برای آشنایی با رشته‌های موردعلاقه؛ گزینه‌ها انتخاب‌نشده‌اند",
+          "caption": "نمای پیشنهاد محتوای آشنایی با رشته‌ها",
+          "source_sheet": "Step 8.jpg",
+          "source_sha256": "7e3d5856d1c6dbc1d5149b791749671514034c20d4db2be6ba9230f047a9ca07",
+          "source_crop_box_px": [
+            2224,
+            1040,
+            3224,
+            3536
+          ],
+          "method": "ImageGen edit of a full mobile screen crop; replaced the two sample job names with general field wording and kept all dropdowns unselected.",
+          "review_status": "imagegen_edited_sample_job_text_removed_visual_reviewed",
+          "rendered_output_sha256": "6cfbcd7a1eedb3f302a147cec403a93e9ffb02af00dee87e71f3d716d7335276"
         }
-      ]
+      ],
+      "crop_manifest_path": "/content/chapter-01-step-08.json#crop_manifest"
     },
     {
       "id": "chapter-01-step-09",

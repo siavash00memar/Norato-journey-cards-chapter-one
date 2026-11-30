@@ -336,7 +336,7 @@
       "preview_path": "/output/pdf/chapter-01-step-04-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 2,
+      "pdf_revision": 4,
       "publication_status": "local_only",
       "content_status": "ready",
       "figma_sources": [
@@ -353,16 +353,16 @@
         {
           "id": "priorities",
           "role": "priorities",
-          "local_path": "site/assets/journey/chapter-01-step-04/priorities-sheet.png",
-          "alt": "صفحهٔ نمونهٔ اولویت‌بندی شغل‌ها در طرح اپ نوراتو",
-          "caption": "نمای اولویت‌بندی در طرح اپ",
+          "local_path": "site/assets/journey/chapter-01-step-04/priorities-edited.png",
+          "alt": "نمای ویرایش‌شدهٔ اولویت‌بندی شغل‌ها در طرح اپ؛ گزینه‌های پزشکی، مهندسی کامپیوتر و آموزگاری",
+          "caption": "نمونهٔ نمایشی اولویت‌بندی شغل‌ها، با متن اصلاح‌شده",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-3715",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4214:3715",
-          "width": 720,
-          "height": 1300,
+          "width": 933,
+          "height": 1685,
           "exported_at": "2026-11-30",
-          "review_status": "visually_reviewed_user_sheet_crop",
+          "review_status": "edited_design_example_imagegen_text_corrected",
           "source_sheet": {
             "file_name": "Step 4.jpg",
             "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
@@ -379,7 +379,18 @@
             688,
             6040,
             3288
-          ]
+          ],
+          "edited_from": {
+            "source_file": "Step 4.jpg",
+            "source_crop_box_px": [
+              4600,
+              688,
+              6040,
+              3288
+            ],
+            "method": "OpenAI imagegen replaced only repeated sample occupation labels with three distinct neutral career labels; layout and remaining UI preserved to best effort; reconstructed screen example, not live app or student data."
+          },
+          "rendered_output_sha256": "a645cc81225840faa2f4f4fbf1b5fbbed008649e85776eb36eb4910197e5ae44"
         },
         {
           "id": "backpack-video",
@@ -415,16 +426,16 @@
         {
           "id": "skills",
           "role": "skills",
-          "local_path": "site/assets/journey/chapter-01-step-04/skills-sheet.png",
-          "alt": "صفحهٔ ارزیابی داشته‌ها و مهارت‌ها در طرح اپ نوراتو",
-          "caption": "نمای ارزیابی داشته‌های کوله‌پشتی",
+          "local_path": "site/assets/journey/chapter-01-step-04/skills-edited.png",
+          "alt": "نمای ویرایش‌شدهٔ فرم خودارزیابی نیازمندی‌های کوله‌پشتی با امتیازهای خالی",
+          "caption": "نمونهٔ نمایشی خودارزیابی، بدون امتیاز یا پاسخ شخصی",
           "source_url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4214-9546",
           "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
           "node_id": "4214:9546",
-          "width": 720,
-          "height": 1300,
+          "width": 933,
+          "height": 1685,
           "exported_at": "2026-11-30",
-          "review_status": "visually_reviewed_user_sheet_crop",
+          "review_status": "edited_design_example_imagegen_text_corrected",
           "source_sheet": {
             "file_name": "Step 4.jpg",
             "sha256": "bddb5d28ebebc9639a586008a9957bbc21a408dc58af30abc8a0ea90185090cd",
@@ -441,7 +452,18 @@
             688,
             12352,
             3288
-          ]
+          ],
+          "edited_from": {
+            "source_file": "Step 4.jpg",
+            "source_crop_box_px": [
+              10912,
+              688,
+              12352,
+              3288
+            ],
+            "method": "OpenAI imagegen removed personal sample-rating statements, cleared all filled stars, and replaced repeated draft card labels with a neutral field label; screen example only, not student data."
+          },
+          "rendered_output_sha256": "c2821197121b64844562570c9d0f672b656e268822c621b82b83c6246135bc19"
         }
       ],
       "qr": {
@@ -453,22 +475,23 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked",
-        "image_viewer": "4 placements: touch open, Escape close, focus and scroll restored",
+        "web_viewports": "8 digitally checked: 320–1440px",
+        "image_viewer": "4 placements: open, Escape close, focus/scroll restored",
         "navigation": "four destinations and reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
-        "pdf_render": "visually_checked",
+        "pdf_render": "visually_checked_after_image_cleanup",
         "physical_print": "not_run",
         "public_access": "not_run",
         "text_zoom_200_percent": "not_run",
-        "web_render": "mobile and desktop captured; mobile visually reviewed"
+        "web_render": "390px and desktop full-page captured and reviewed"
       },
       "notes": [
         "All supplied paragraphs preserved verbatim. Introduction, activity headings and takeaways summarize supplied content.",
         "User-provided step number takes precedence over different Figma section numbering. Screenshots depict the design, not a live app.",
         "Consultation frame 4256:20457 contains Lorem Ipsum; the fourth activity intentionally has no screenshot. Repeated job/skill labels in selected frames are design examples, not student data.",
-        "2026-11-30: three crops from user-supplied Step 4.jpg replace earlier images. Backpack introduction, sample job priorities and skill ratings selected. Consultation output contains Lorem Ipsum and is excluded; consultation activity stays text-only. Loading and feedback screens are excluded. Repeated job labels and skill ratings are design examples, not real student results."
+        "2026-11-30: three crops from user-supplied Step 4.jpg replace earlier images. Backpack introduction, sample job priorities and skill ratings selected. Consultation output contains Lorem Ipsum and is excluded; consultation activity stays text-only. Loading and feedback screens are excluded. Repeated job labels and skill ratings are design examples, not real student results.",
+        "2026-11-30: screenshot cleanup: priority rows now show distinct illustrative occupations and self-assessment stars are empty; personal sample feedback and repeated draft items were removed. Both screens were edited with imagegen and reviewed as design examples, not student records. This alters the displayed composition from the source sheet; source and edited-output hashes are documented."
       ],
       "confirmed_figma_source": {
         "step": 4,
@@ -477,7 +500,8 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=4195-3627",
         "status": "matched_to_user_supplied_step_04_sheet"
       },
-      "image_mode": "screenshots"
+      "image_mode": "screenshots",
+      "counselor_status": "included_source_text"
     },
     {
       "id": "chapter-01-step-05",

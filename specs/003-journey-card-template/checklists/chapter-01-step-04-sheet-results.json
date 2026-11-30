@@ -3,77 +3,75 @@
   "viewports": [
     {
       "width": 320,
-      "height": 568,
-      "navBottom": 568,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 568,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 360,
-      "height": 640,
-      "navBottom": 640,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 640,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 375,
-      "height": 667,
-      "navBottom": 667,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 667,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 390,
-      "height": 844,
-      "navBottom": 844,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 844,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 430,
-      "height": 932,
-      "navBottom": 932,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 932,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 600,
-      "height": 1000,
-      "navBottom": 1000,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 1000,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 850,
-      "height": 1000,
-      "navBottom": 815,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 815,
+      "images": true,
+      "sections": 4
     },
     {
       "width": 1440,
-      "height": 1000,
-      "navBottom": 885.15625,
       "overflow": false,
-      "imagesLoaded": true,
-      "activities": 4
+      "navBottom": 885.15625,
+      "images": true,
+      "sections": 4
     }
   ],
-  "checks": {
-    "paragraphs": "all supplied paragraphs present verbatim",
-    "download": "correct step PDF",
-    "imageViewer": "all 4 images: touch open, Escape close, focus/scroll restored",
-    "navigation": "four destinations active and not hidden under sticky bar",
-    "reducedMotion": "instant navigation",
-    "runtimeErrors": []
+  "sourceCopy": "complete",
+  "navigation": "4 sections",
+  "counselor": "included",
+  "imageViewer": "4 placements: open, Escape, focus and scroll restored",
+  "reducedMotion": "instant navigation",
+  "runtimeErrors": [],
+  "pdf": {
+    "size_mm": [
+      148,
+      210
+    ],
+    "pages": 1,
+    "paragraphs_complete": true,
+    "render": "visually reviewed"
   },
-  "date": "2026-11-30",
-  "source": "user-provided Step 4.jpg"
+  "physical_print": "not run"
 }

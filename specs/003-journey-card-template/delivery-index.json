@@ -1679,6 +1679,102 @@
         "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
       ]
+    },
+    {
+      "id": "chapter-02-step-08",
+      "chapter": 2,
+      "step": 8,
+      "title": "ویژگی‌ها و توانایی‌های من",
+      "web_path": "/site/chapter-02-step-08.html",
+      "pdf_path": "/output/pdf/chapter-02-step-08.pdf",
+      "print_source_path": "/site/print/chapter-02-step-08.html",
+      "preview_path": "/output/pdf/chapter-02-step-08-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready",
+      "confirmed_figma_source": null,
+      "image_mode": "user_sheet_crops",
+      "counselor_content": "included_from_source",
+      "figma_sources": [],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "reflection",
+          "path": "site/assets/journey/chapter-02-step-08/self-reflection.png",
+          "alt": "تصویر دوربین دوچشمی",
+          "caption": "تصویر دوربین دوچشمی؛ قاب تصویری بدون متن",
+          "source_sheet": "Step 8.jpg",
+          "source_sha256": "9d90287fff4ea3570778e31e410d2e5b9020c6fe46abe9cab51c88916b237d94",
+          "source_crop_box_px": [
+            556,
+            901,
+            2110,
+            2474
+          ],
+          "post_edit_crop_px": [
+            15,
+            0,
+            505,
+            526
+          ],
+          "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+          "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+        },
+        {
+          "id": "screen-2",
+          "role": "window",
+          "path": "site/assets/journey/chapter-02-step-08/johari-window.png",
+          "alt": "چهارخانه پنجره جوهری بدون ویژگی‌های واردشده",
+          "caption": "چهارخانه پنجره جوهری بدون ویژگی‌های واردشده",
+          "source_sheet": "Step 8.jpg",
+          "source_sha256": "9d90287fff4ea3570778e31e410d2e5b9020c6fe46abe9cab51c88916b237d94",
+          "source_crop_box_px": [
+            12995,
+            1232,
+            14433,
+            1960
+          ],
+          "post_edit_crop_px": [
+            28,
+            185,
+            460,
+            590
+          ],
+          "method": "Direct crop from user-provided sheet; generic 2x2 labels retained, all response fields and sample traits omitted.",
+          "review_status": "four_empty_johari_quadrants_only_no_trait_values"
+        }
+      ],
+      "crop_manifest_path": "/content/chapter-02-step-08.json#crop_manifest",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "2 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
+        "user_test": "not_run",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      },
+      "notes": [
+        "دامنه عمومی هنوز از سوی کاربر تعیین نشده؛ QR نهایی ساخته نشده است.",
+        "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
+        "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد.",
+        "چهارخانهٔ جوهری بدون نمونه‌ویژگی یا تفسیر تکمیلی نگه داشته شد."
+      ]
     }
   ]
 }

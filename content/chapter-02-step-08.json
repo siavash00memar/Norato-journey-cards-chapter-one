@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-08",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 8,
+    "label": "قدم ۸"
+  },
+  "title": "ویژگی‌ها و توانایی‌های من",
+  "intro": "به پرسش‌هایی درباره ویژگی‌های مثبت خود پاسخ می‌دهد.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "شناخت ویژگی‌های مثبت از نگاه خود",
+      "body": [
+        "دانش‌آموز در این قدم، به پرسش‌هایی درباره ویژگی‌های مثبت خود پاسخ می‌دهد و از میان ویژگی‌های مطرح‌شده، مواردی را که در خود می‌بیند انتخاب می‌کند."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "مقایسه با نگاه خانواده",
+      "body": [
+        "سپس چند ویژگی مثبتی که پدر یا مادر درباره او بیان کرده‌اند، به دانش‌آموز نمایش داده می‌شود تا بتواند برداشت خود از ویژگی‌هایش را با نگاه خانواده در قالب پنجره جوهری (Johari window) مقایسه کند."
+      ],
+      "screenshot_id": "screen-2"
+    },
+    {
+      "id": "activity-3",
+      "title": "تأمل درباره شناخت‌های متفاوت",
+      "body": [
+        "این مقایسه فرصتی فراهم می‌کند تا دانش‌آموز متوجه شود برخی ویژگی‌هایش را هم خودش و هم دیگران می‌شناسند، درحالی‌که ممکن است ویژگی‌هایی از نگاه خودش پنهان مانده باشند یا دیگران هنوز آن‌ها را نشناخته باشند."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز درک کند خودشناسی تنها به برداشت شخصی ما از خودمان محدود نمی‌شود و نگاه دیگران نیز می‌تواند جنبه‌های تازه‌ای از ویژگی‌هایمان را آشکار کند.",
+    "همچنین با مقایسه این دو نگاه، یاد بگیرد بازخورد دیگران را فرصتی برای شناخت بهتر خود بداند، بدون اینکه برداشت آن‌ها را حقیقتی قطعی درباره خودش تلقی کند."
+  ],
+  "output": [
+    "ثبت ویژگی‌های مثبتی که دانش‌آموز در خود می‌شناسد",
+    "مشاهده ویژگی‌های مثبتی که والدین درباره او بیان کرده‌اند",
+    "امکان مقایسه ویژگی‌های مشترک و متفاوت از نگاه دانش‌آموز و والدین"
+  ],
+  "achievement": [
+    "شناخت عمیق‌تر ویژگی‌های مثبت خود، آگاهی از تفاوت میان خودشناسی و شناخت دیگران از ما و افزایش آمادگی برای دریافت و بررسی بازخوردهای سازنده."
+  ],
+  "counselor_use": [
+    "مقایسه ویژگی‌های انتخاب‌شده توسط دانش‌آموز و ویژگی‌های بیان‌شده از سوی والدین، به مشاور کمک می‌کند نقاط اشتراک و تفاوت میان برداشت دانش‌آموز از خود و نگاه خانواده را شناسایی کند.",
+    "این اطلاعات می‌تواند مبنایی برای گفت‌وگو درباره توانمندی‌هایی باشد که دانش‌آموز کمتر به آن‌ها توجه کرده یا ویژگی‌هایی که هنوز فرصت بروز و شناخته‌شدن آن‌ها برای دیگران فراهم نشده است."
+  ],
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-08/self-reflection.png",
+      "width": 490,
+      "height": 526,
+      "role": "reflection",
+      "alt": "تصویر دوربین دوچشمی",
+      "caption": "تصویر دوربین دوچشمی؛ قاب تصویری بدون متن",
+      "source_sheet": {
+        "file_name": "Step 8.jpg",
+        "sha256": "9d90287fff4ea3570778e31e410d2e5b9020c6fe46abe9cab51c88916b237d94",
+        "dimensions": [
+          21096,
+          6504
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        556,
+        901,
+        2110,
+        2474
+      ],
+      "post_edit_crop_px": [
+        15,
+        0,
+        505,
+        526
+      ],
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable",
+      "crop_method": "Direct crop from user-provided sheet, refined to isolate relevant visual."
+    },
+    {
+      "id": "screen-2",
+      "local_path": "site/assets/journey/chapter-02-step-08/johari-window.png",
+      "width": 1438,
+      "height": 728,
+      "role": "window",
+      "alt": "چهارخانه پنجره جوهری بدون ویژگی‌های واردشده",
+      "caption": "چهارخانه پنجره جوهری بدون ویژگی‌های واردشده",
+      "source_sheet": {
+        "file_name": "Step 8.jpg",
+        "sha256": "9d90287fff4ea3570778e31e410d2e5b9020c6fe46abe9cab51c88916b237d94",
+        "dimensions": [
+          21096,
+          6504
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        12995,
+        1232,
+        14433,
+        1960
+      ],
+      "post_edit_crop_px": [
+        28,
+        185,
+        460,
+        590
+      ],
+      "review_status": "four_empty_johari_quadrants_only_no_trait_values",
+      "crop_method": "Direct crop from user-provided sheet; generic 2x2 labels retained, all response fields and sample traits omitted."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-summary.css",
+  "paths": {
+    "web": "site/chapter-02-step-08.html",
+    "print_source": "site/print/chapter-02-step-08.html",
+    "pdf": "output/pdf/chapter-02-step-08.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند.",
+    "نمودار پنجره جوهری فقط در صورت انتخاب قاب چهارخانهٔ خالی نمایش داده می‌شود؛ هیچ ویژگی یا داده‌ای به خانه‌ها نسبت داده نشده است."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-08/self-reflection.png",
+      "source_sheet": "Step 8.jpg",
+      "source_sha256": "9d90287fff4ea3570778e31e410d2e5b9020c6fe46abe9cab51c88916b237d94",
+      "source_crop_box_px": [
+        556,
+        901,
+        2110,
+        2474
+      ],
+      "post_edit_crop_px": [
+        15,
+        0,
+        505,
+        526
+      ],
+      "output_dimensions_px": [
+        490,
+        526
+      ],
+      "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+    },
+    {
+      "asset": "site/assets/journey/chapter-02-step-08/johari-window.png",
+      "source_sheet": "Step 8.jpg",
+      "source_sha256": "9d90287fff4ea3570778e31e410d2e5b9020c6fe46abe9cab51c88916b237d94",
+      "source_crop_box_px": [
+        12995,
+        1232,
+        14433,
+        1960
+      ],
+      "post_edit_crop_px": [
+        28,
+        185,
+        460,
+        590
+      ],
+      "output_dimensions_px": [
+        1438,
+        728
+      ],
+      "method": "Direct crop from user-provided sheet; generic 2x2 labels retained, all response fields and sample traits omitted.",
+      "review_status": "four_empty_johari_quadrants_only_no_trait_values"
+    }
+  ]
+}

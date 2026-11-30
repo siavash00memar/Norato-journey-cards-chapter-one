@@ -863,9 +863,9 @@
       "preview_path": "/output/pdf/chapter-01-step-08-preview.png",
       "public_url": null,
       "pdf_public_url": null,
-      "pdf_revision": 2,
+      "pdf_revision": 3,
       "publication_status": "local_only",
-      "content_status": "ready_with_requested_image_placeholders",
+      "content_status": "ready",
       "confirmed_figma_source": {
         "step": 8,
         "node_id": "5013:2675",
@@ -873,7 +873,7 @@
         "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5013-2675",
         "status": "user_corrected_source_pending_visual_verification"
       },
-      "image_mode": "placeholder",
+      "image_mode": "screenshots",
       "qr": {
         "status": "pending_public_url",
         "encoded_url": null,
@@ -883,22 +883,47 @@
         "print_scan_test": "not_run"
       },
       "checks": {
-        "web_viewports": "8 digitally checked",
-        "image_viewer": "not applicable: user requested non-interactive gray placeholders",
-        "navigation": "3 destinations checked at 8 viewports",
+        "web_viewports": "8 digitally checked; no horizontal overflow",
+        "image_viewer": "open/close/escape/focus/scroll restore checked",
+        "navigation": "4 destinations and reduced motion checked",
         "pdf_size": "148x210mm",
         "pdf_pages": 1,
-        "pdf_render": "visually_checked_after_counselor_removal",
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
         "physical_print": "not_run",
         "public_access": "not_run",
         "text_zoom_200_percent": "not_run"
       },
       "notes": [
-        "2026-11-29: User explicitly requested gray image placeholders; existing screenshot provenance retained as history and not displayed. Corrected Figma mapping is authoritative; re-verification awaits image replacement.",
-        "All supplied educational copy retained; introductions and activity headings added for navigation.",
-        "2026-11-30 user instruction: omit missing counselor section, including navigation and PDF; no substitute copy."
+        "2026-11-30: user revoked counselor placeholder; no counselor section or navigation item when source counselor text is absent.",
+        "2026-11-30: inspected Step 8.jpg and selected only contextual image crops without sample grades, Lorem Ipsum, or prefilled student choices. A missing per-activity image is intentional where the sheet only offered sample content."
       ],
-      "counselor_status": "omitted_no_source_text"
+      "counselor_status": "omitted_no_source_text",
+      "figma_sources": [
+        {
+          "step": 8,
+          "node_id": "5013:2675",
+          "file_key": "DFlMeVZgJPfpbfjTlNxMvI",
+          "url": "https://www.figma.com/design/DFlMeVZgJPfpbfjTlNxMvI/?node-id=5013-2675",
+          "status": "matched_to_user_corrected_step_link"
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "student-watching-field-introduction",
+          "path": "site/assets/journey/chapter-01-step-08/study-search.png",
+          "source_sheet": "Step 8.jpg",
+          "source_sheet_sha256": "7e3d5856d1c6dbc1d5149b791749671514034c20d4db2be6ba9230f047a9ca07",
+          "source_crop_box_px": [
+            2300,
+            1370,
+            3170,
+            1890
+          ],
+          "review_status": "user_sheet_crop_reviewed_textless_crop"
+        }
+      ]
     },
     {
       "id": "chapter-01-step-09",

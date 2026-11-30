@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "id": "chapter-02-step-04",
+  "chapter": {
+    "number": 2,
+    "label": "فصل دوم"
+  },
+  "step": {
+    "number": 4,
+    "label": "قدم ۴"
+  },
+  "title": "حرف بزن! مهارت گفت‌وگو را بیاموزیم",
+  "intro": "یاد می‌گیرد چگونه دیدگاه‌ها و خواسته‌های خود را بیان کند.",
+  "activities": [
+    {
+      "id": "activity-1",
+      "title": "ورود به دوره «حرف بزن!»",
+      "body": [
+        "دانش‌آموز پس از شناخت سبک ارتباطی خود در قدم قبلی، وارد دوره آموزشی «حرف بزن!» می‌شود."
+      ],
+      "screenshot_id": null
+    },
+    {
+      "id": "activity-2",
+      "title": "یادگیری و تمرین گفت‌وگوی مؤثر",
+      "body": [
+        "در این دوره، با محتوای آموزشی و تمرین‌های مرتبط با گفت‌وگوی مؤثر آشنا می‌شود و یاد می‌گیرد چگونه دیدگاه‌ها و خواسته‌های خود را بیان کند، به صحبت‌های دیگران گوش دهد و در موقعیت‌های مختلف ارتباط سازنده‌تری برقرار کند."
+      ],
+      "screenshot_id": null
+    }
+  ],
+  "purpose": [
+    "هدف این است که دانش‌آموز از مرحله شناخت سبک ارتباطی خود فراتر برود و مهارت‌های لازم برای گفت‌وگوی مؤثر را بیاموزد.",
+    "این آموزش‌ها او را برای گفت‌وگو درباره موضوعات مهم زندگی، به‌ویژه تصمیم‌های تحصیلی و شغلی، آماده می‌کنند تا بتواند ضمن بیان نظرات خود، دیدگاه‌های دیگران را نیز بشنود و درک کند."
+  ],
+  "output": [
+    "تکمیل دوره آموزشی «حرف بزن!»",
+    "انجام فعالیت‌ها و تمرین‌های آموزشی دوره"
+  ],
+  "achievement": [
+    "آشنایی با اصول گفت‌وگوی مؤثر و تقویت مهارت‌هایی مانند بیان محترمانه دیدگاه‌ها، گوش‌دادن به دیگران و مدیریت گفت‌وگو در شرایط اختلاف‌نظر.",
+    "دانش‌آموز برای به‌کارگیری این آموخته‌ها در گفت‌وگوی واقعی با خانواده در قدم بعدی آماده می‌شود."
+  ],
+  "counselor_use": null,
+  "counselor_placeholder": null,
+  "confirmed_figma_source": null,
+  "figma_sources": [],
+  "image_mode": "screenshots",
+  "hero_screenshot_id": "screen-1",
+  "screenshots": [
+    {
+      "id": "screen-1",
+      "local_path": "site/assets/journey/chapter-02-step-04/conversation-course.jpg",
+      "width": 377,
+      "height": 204,
+      "role": "video",
+      "alt": "قاب ویدیوی دوره",
+      "caption": "قاب ویدیوی دوره؛ نوار عنوان نمونه حذف شده",
+      "source_sheet": {
+        "file_name": "Step 4.jpg",
+        "sha256": "b6f978c02bf2ddac1f9e83fe4a9bf3b05e88e43e3240042cc211f67e62c4dd5a",
+        "dimensions": [
+          32768,
+          5434
+        ],
+        "provided_by": "user",
+        "received_at": "2026-11-30"
+      },
+      "source_crop_box_px": [
+        2919,
+        149,
+        4170,
+        2383
+      ],
+      "post_edit_crop_px": [
+        43,
+        184,
+        420,
+        388
+      ],
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable",
+      "crop_method": "Direct crop from user-provided sheet, refined to isolate relevant visual."
+    }
+  ],
+  "pdf_revision": 1,
+  "print_stylesheet": "journey-card-summary.css",
+  "paths": {
+    "web": "site/chapter-02-step-04.html",
+    "print_source": "site/print/chapter-02-step-04.html",
+    "pdf": "output/pdf/chapter-02-step-04.pdf"
+  },
+  "content_status": "ready",
+  "notes": [
+    "محتوای منبع فصل دوم؛ لینک فیگما برای این فصل در ورودی موجود نبود.",
+    "تصاویر فقط از شیت کاربر انتخاب شده‌اند؛ قاب‌های دارای متن نمونه، دادهٔ فردی یا نتیجهٔ آزمایشی حذف یا محدود شده‌اند."
+  ],
+  "crop_manifest": [
+    {
+      "asset": "site/assets/journey/chapter-02-step-04/conversation-course.jpg",
+      "source_sheet": "Step 4.jpg",
+      "source_sha256": "b6f978c02bf2ddac1f9e83fe4a9bf3b05e88e43e3240042cc211f67e62c4dd5a",
+      "source_crop_box_px": [
+        2919,
+        149,
+        4170,
+        2383
+      ],
+      "post_edit_crop_px": [
+        43,
+        184,
+        420,
+        388
+      ],
+      "output_dimensions_px": [
+        377,
+        204
+      ],
+      "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+      "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+    }
+  ]
+}

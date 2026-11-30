@@ -1391,6 +1391,78 @@
         "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
         "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
       ]
+    },
+    {
+      "id": "chapter-02-step-04",
+      "chapter": 2,
+      "step": 4,
+      "title": "حرف بزن! مهارت گفت‌وگو را بیاموزیم",
+      "web_path": "/site/chapter-02-step-04.html",
+      "pdf_path": "/output/pdf/chapter-02-step-04.pdf",
+      "print_source_path": "/site/print/chapter-02-step-04.html",
+      "preview_path": "/output/pdf/chapter-02-step-04-preview.png",
+      "public_url": null,
+      "pdf_public_url": null,
+      "pdf_revision": 1,
+      "publication_status": "local_only",
+      "content_status": "ready",
+      "confirmed_figma_source": null,
+      "image_mode": "user_sheet_crops",
+      "counselor_content": "omitted_not_in_source",
+      "figma_sources": [],
+      "screenshots": [
+        {
+          "id": "screen-1",
+          "role": "video",
+          "path": "site/assets/journey/chapter-02-step-04/conversation-course.jpg",
+          "alt": "قاب ویدیوی دوره",
+          "caption": "قاب ویدیوی دوره؛ نوار عنوان نمونه حذف شده",
+          "source_sheet": "Step 4.jpg",
+          "source_sha256": "b6f978c02bf2ddac1f9e83fe4a9bf3b05e88e43e3240042cc211f67e62c4dd5a",
+          "source_crop_box_px": [
+            2919,
+            149,
+            4170,
+            2383
+          ],
+          "post_edit_crop_px": [
+            43,
+            184,
+            420,
+            388
+          ],
+          "method": "Direct crop from user-provided sheet, refined to isolate relevant visual.",
+          "review_status": "user_sheet_crop_reviewed; sample text/results excluded where applicable"
+        }
+      ],
+      "crop_manifest_path": "/content/chapter-02-step-04.json#crop_manifest",
+      "qr": {
+        "status": "pending_public_url",
+        "encoded_url": null,
+        "svg": null,
+        "png": null,
+        "decode_test": "not_run",
+        "print_scan_test": "not_run"
+      },
+      "checks": {
+        "web_viewports": "8 digitally checked; no horizontal overflow or runtime errors",
+        "image_viewer": "1 placements: open, Escape, focus and scroll restored",
+        "navigation": "4 destinations and reduced motion checked",
+        "source_copy": "complete",
+        "pdf_size": "148x210mm",
+        "pdf_pages": 1,
+        "pdf_text": "complete; unclipped",
+        "pdf_render": "visually_checked",
+        "text_zoom_200_percent": "not_run",
+        "user_test": "not_run",
+        "physical_print": "not_run",
+        "public_access": "not_run"
+      },
+      "notes": [
+        "دامنه عمومی هنوز از سوی کاربر تعیین نشده؛ QR نهایی ساخته نشده است.",
+        "منبع فیگما برای فصل دوم در ورودی موجود نبود؛ شیت‌های کاربر منبع تصویر هستند.",
+        "بررسی دیجیتال جای آزمون چاپ فیزیکی یا کاربر را نمی‌گیرد."
+      ]
     }
   ]
 }
